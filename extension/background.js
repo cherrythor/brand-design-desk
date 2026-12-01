@@ -6,6 +6,17 @@
 
 const DASH = 'https://cherrythor.github.io/brand-design-desk/';
 
+// Adds a "Brand Design Desk" bookmark to the bookmarks bar once (on install/reload), unless one exists.
+chrome.runtime.onInstalled.addListener(async () => {
+  try {
+    const found = await chrome.bookmarks.search({ url: DASH });
+    if (found.length) return;
+    const [root] = await chrome.bookmarks.getTree();
+    const bar = root.children.find(n => n.folderType === 'bookmarks-bar') || root.children[0];
+    await chrome.bookmarks.create({ parentId: bar.id, title: 'Brand Design Desk', url: DASH, index: 0 });
+  } catch (e) { /* bookmarks unavailable: nothing to do */ }
+});
+
 chrome.action.onClicked.addListener(async () => {
   const [t] = await chrome.tabs.query({ url: DASH + '*' });
   if (t) { await chrome.tabs.update(t.id, { active: true }); await chrome.windows.update(t.windowId, { focused: true }); }
