@@ -1262,27 +1262,33 @@
  "categories": [
   {
    "id": "branding",
-   "name": "Branding"
+   "name": "Branding",
+   "color": "#FFE1D2"
   },
   {
    "id": "graphic",
-   "name": "Graphic & Type"
+   "name": "Graphic & Type",
+   "color": "#E1E6FF"
   },
   {
    "id": "space",
-   "name": "Space & Architecture"
+   "name": "Space & Architecture",
+   "color": "#ECE6DA"
   },
   {
    "id": "art",
-   "name": "Art & Culture"
+   "name": "Art & Culture",
+   "color": "#FBDDEE"
   },
   {
    "id": "product",
-   "name": "Product & Tech"
+   "name": "Product & Tech",
+   "color": "#D9EEF6"
   },
   {
    "id": "korea",
-   "name": "Korea"
+   "name": "Korea",
+   "color": "#FFF0B3"
   }
  ],
  "brief": {

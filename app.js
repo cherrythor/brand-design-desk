@@ -53,6 +53,8 @@ function alertCount() {
 }
 let moreNews = false;
 let newsCat = 'all';
+const catColor = id => ((N.categories || []).find(c => c.id === id) || {}).color || '';
+const catPill = id => id ? `<button type="button" class="catpill" data-ncat="${esc(id)}" style="background:${esc(catColor(id))}">${esc(catName(id))}</button>` : '';
 const catName = id => ((N.categories || []).find(c => c.id === id) || {}).name || '';
 function renderNav(activeId) {
   const all = N.items;
@@ -64,12 +66,12 @@ function renderNav(activeId) {
   const picks = ((N.brief || {}).picks || []).map(id => all.find(x => x.id === id)).filter(Boolean).slice(0, 3);
   if (picks.length) h += `<div class="card card--picks"><div class="picks__head">Recommended</div>${picks.map(it => `<a class="pick${(S.readNews || {})[it.id] ? ' is-read' : ''}" href="#n/${it.id}" title="${esc(it.headline || it.title.en)}"><img src="${esc(it.thumb)}" alt="" loading="lazy"><span>${esc(it.headline || it.title.en)}</span></a>`).join('')}</div>`;
   const cats = (N.categories || []).filter(c => all.some(it => it.category === c.id));
-  if (cats.length) h += `<div class="newscats">${[{ id: 'all', name: 'All' }, ...cats].map(c => `<button type="button" class="chip${newsCat === c.id ? ' is-on' : ''}" data-ncat="${c.id}">${esc(c.name)}${c.id === 'all' ? '' : ` <span>${all.filter(it => it.category === c.id).length}</span>`}</button>`).join('')}</div>`;
+  if (cats.length) h += `<div class="newscats">${[{ id: 'all', name: 'All' }, ...cats].map(c => `<button type="button" class="chip${newsCat === c.id ? ' is-on' : ''}" data-ncat="${c.id}"${c.color && newsCat !== c.id ? ` style="background:${esc(c.color)}"` : ''}>${esc(c.name)}${c.id === 'all' ? '' : ` <span>${all.filter(it => it.category === c.id).length}</span>`}</button>`).join('')}</div>`;
   items.forEach((it, i) => {
     const read = (S.readNews || {})[it.id];
     h += `<a class="card${read ? ' is-read' : ''}${it.id === activeId ? ' is-active' : ''}${i >= 4 && !moreNews ? ' m-hide' : ''}" href="#n/${it.id}">
       <div class="card__img"><img src="${esc(it.thumb)}" alt="" loading="lazy"></div>
-      <div class="card__body"><div class="card__meta">${it.category ? `<b>${esc(catName(it.category))}</b> · ` : ''}${esc(it.sources.map(s => s.outlet).join(' · '))} · ${fmt(it.date)}</div><div class="card__title" lang="${esc(it.headlineLang || 'en')}">${esc(it.headline || it.title.en)}</div><span class="ko why">${esc(it.why || it.title.ko)}</span>${(it.lens || []).length ? `<span class="lens">${it.lens.map(esc).join(' · ')}</span>` : ''}</div>
+      <div class="card__body"><div class="card__meta">${it.category ? `<b class="cattag" style="background:${esc(catColor(it.category))}">${esc(catName(it.category))}</b> ` : ''}${esc(it.sources.map(s => s.outlet).join(' · '))} · ${fmt(it.date)}</div><div class="card__title" lang="${esc(it.headlineLang || 'en')}">${esc(it.headline || it.title.en)}</div><span class="ko why">${esc(it.why || it.title.ko)}</span>${(it.lens || []).length ? `<span class="lens">${it.lens.map(esc).join(' · ')}</span>` : ''}</div>
       ${read ? '' : '<span class="dot" title="Unread"></span>'}</a>`;
   });
   if (!moreNews && items.length > 4) h += `<button class="card card--more" id="moreNews" type="button">More news · ${items.length - 4}</button>`;
@@ -261,7 +263,7 @@ async function renderNews(id) {
   $('#content').innerHTML = `<div class="stack">
     <div class="pcard"><div class="hero__img"><img src="${esc(n.images[0])}" alt=""></div></div>
     <div class="pcard"><div class="text">
-      <div class="labelrow"><p class="label">${esc(n.sources.map(s => s.outlet).join(' · '))} · ${fmt(n.date)} · ${esc(catName(n.category) || (n.kind === 'rebrand' ? 'Rebrand' : 'Design practice'))}</p>${langTog()}</div>
+      <div class="labelrow"><p class="label">${esc(n.sources.map(s => s.outlet).join(' · '))} · ${fmt(n.date)}</p><span class="labelrow__r">${catPill(n.category)}${langTog()}</span></div>
       <h1 lang="${esc(n.headlineLang || 'en')}"${h1cls(n.headline || n.title.en)}>${esc(n.headline || n.title.en)}</h1>${n.why ? `<p class="why-line"><span class="mute">Why it matters</span> ${esc(n.why)}</p>` : `<span class="ko ko--title">${esc(n.title.ko)}</span>`}
       <h3 class="h3--gap">What happened</h3>${bi(n.happened)}
     </div></div>

@@ -281,3 +281,8 @@ body.en-off .text .e-sub{display:none}
 body.en-off .text ul{gap:14px}
 @media (max-width:760px){.text h1.h1--long{font-size:21px}}
 .srcitem.is-open .framewrap{border-top:1px solid rgba(0,0,0,.06)}
+/* category colours */
+.chip.is-on{background:#000}
+.labelrow__r{display:inline-flex;align-items:center;gap:8px;flex:none}
+.catpill{border:0;font:inherit;font-size:11px;height:28px;padding:0 12px;border-radius:28px;color:var(--ink);cursor:pointer}
+.cattag{display:inline-block;font-weight:400;font-size:11px;line-height:18px;padding:0 7px;border-radius:18px;margin-right:4px;color:var(--ink)}
