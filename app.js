@@ -52,7 +52,6 @@ function alertCount() {
   return unread + P.projects.filter(isNew).length;
 }
 let moreNews = false;
-const PRIORITY = ['koto', 'portorocha', 'sdl', 'wolffolins', 'pentagram']; // also P.priority
 let newsCat = 'all';
 const catName = id => ((N.categories || []).find(c => c.id === id) || {}).name || '';
 function renderNav(activeId) {
@@ -61,17 +60,9 @@ function renderNav(activeId) {
   const n = alertCount();
   let h = `<div class="card card--info"><div class="info__text"><div>Design news</div><div class="mute">Sources checked ${fmt(N.checked)}</div></div>
     <button class="pill pill--white" id="alertsBtn" type="button">Alerts <span class="mute">${n}</span></button></div>`;
-  const b = N.brief;
-  if (b) {
-    const link = l => { if (l.href) return `<a href="${esc(l.href)}">${esc(l.label)}</a>`; const id = l.id || l; const it = all.find(x => x.id === id); return it ? `<a href="#n/${it.id}">${esc(l.label || it.title.en)}</a>` : ''; };
-    const prio = P.projects.filter(p => PRIORITY.includes(p.studio) && isRecent(p)).length;
-    h += `<div class="card card--brief"><div class="brief">
-      <p class="brief__label">Today’s brief · ${fmt(b.date)} <span>· written for this dashboard</span></p>
-      <p class="brief__k">Signal</p><p class="brief__t">${esc(b.signal.ko)}${(b.signalLinks || []).length ? ` <span class="brief__links">→ ${b.signalLinks.map(link).filter(Boolean).join(' · ')}</span>` : ''}</p>
-      ${b.watch ? `<p class="brief__k">Watch</p><p class="brief__t">${esc(b.watch.ko)}${b.watchLink ? ` <a class="brief__more" href="${esc(b.watchLink)}">→</a>` : ''}</p>` : ''}
-      <p class="brief__k">Projects</p><p class="brief__t">${prio ? `Koto · PORTO ROCHA · SDL · Wolff Olins · Pentagram 새 작업 <button type="button" class="brief__btn" data-allnew>${prio}개</button>` : '우선 에이전시 5곳의 최근 30일 새 작업 없음'}</p>
-    </div></div>`;
-  }
+  // Three picks from today's news, shown as small square thumbnails.
+  const picks = ((N.brief || {}).picks || []).map(id => all.find(x => x.id === id)).filter(Boolean).slice(0, 3);
+  if (picks.length) h += `<div class="card card--picks">${picks.map(it => `<a class="pick${(S.readNews || {})[it.id] ? ' is-read' : ''}" href="#n/${it.id}" title="${esc(it.headline || it.title.en)}"><img src="${esc(it.thumb)}" alt="" loading="lazy"><span>${esc(it.headline || it.title.en)}</span></a>`).join('')}</div>`;
   const cats = (N.categories || []).filter(c => all.some(it => it.category === c.id));
   if (cats.length) h += `<div class="newscats">${[{ id: 'all', name: 'All' }, ...cats].map(c => `<button type="button" class="chip${newsCat === c.id ? ' is-on' : ''}" data-ncat="${c.id}">${esc(c.name)}${c.id === 'all' ? '' : ` <span>${all.filter(it => it.category === c.id).length}</span>`}</button>`).join('')}</div>`;
   items.forEach((it, i) => {
@@ -83,6 +74,9 @@ function renderNav(activeId) {
   });
   if (!moreNews && items.length > 4) h += `<button class="card card--more" id="moreNews" type="button">More news · ${items.length - 4}</button>`;
   $('#newsCards').innerHTML = h;
+  const np = P.projects.filter(p => isRecent(p) && !(S.read || {})[p.id]).length;
+  const sa = $('#showAll'); let bd = sa.querySelector('.pbadge'); if (!bd) { bd = document.createElement('span'); bd.className = 'pbadge'; sa.appendChild(bd); }
+  bd.textContent = np; bd.hidden = !np; sa.title = np ? `${np} new project${np > 1 ? 's' : ''}` : '';
   $('#navFoot').textContent = '';
 }
 

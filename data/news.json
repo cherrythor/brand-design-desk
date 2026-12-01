@@ -494,24 +494,10 @@
   ],
   "brief": {
     "date": "2026-12-01",
-    "signal": {
-      "ko": "기호보다 글자로: Base Design은 Visa 워드마크를 한 글자도 바꾸지 않고 그 안에서 새 V를 꺼냈고, Polène은 럭셔리의 산세리프 대문자 공식 대신 세리프 워드마크를 택했다.",
-      "en": "Letters over symbols: Base Design pulled a new V out of Visa’s untouched wordmark; Polène chose a serif wordmark over luxury’s sans-serif capitals."
-    },
-    "signalLinks": [
-      {
-        "href": "#p/base-visa",
-        "label": "Visa"
-      },
-      {
-        "id": "polene",
-        "label": "Polène"
-      }
-    ],
-    "watch": {
-      "ko": "SDL의 Haglöfs 리브랜딩은 매장·디지털·제품 접점이 앞으로 1년에 걸쳐 순차 공개된다.",
-      "en": "SDL’s Haglöfs rebrand rolls out across retail, digital and product over the next year."
-    },
-    "watchLink": "#p/sdl-hagloefs"
+    "picks": [
+      "young-barbican",
+      "polene",
+      "makers-mark"
+    ]
   }
 }
