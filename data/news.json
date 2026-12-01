@@ -329,86 +329,6 @@
       ]
     },
     {
-      "id": "visa",
-      "region": "global",
-      "kind": "rebrand",
-      "date": "2026-11-24",
-      "title": {
-        "en": "Base Design found Visa’s new symbol inside the wordmark it didn’t touch",
-        "ko": "Visa는 워드마크를 건드리지 않고, 그 안에서 새 심볼을 꺼냈다"
-      },
-      "thumb": "https://m.itsnicethat.com/original_images/16_PRESS_Visa.jpg?class=w1080",
-      "sources": [
-        {
-          "outlet": "It’s Nice That",
-          "date": "2026-11-24",
-          "url": "https://www.itsnicethat.com/articles/base-design-visa-brand-refresh-graphic-design-project-241126",
-          "embed": true,
-          "lang": "en"
-        },
-        {
-          "outlet": "Creative Boom",
-          "date": "2026-11-24",
-          "url": "https://www.creativeboom.com/news/visa-has-a-new-look-by-base-design-so-whats-actually-changed/",
-          "embed": true,
-          "lang": "en"
-        }
-      ],
-      "outletSummary": {
-        "outlet": "Creative Boom",
-        "text": "Base Design has refreshed Visa without touching the famous wordmark."
-      },
-      "happened": {
-        "en": "After nearly two years, Base Design refreshed Visa’s global identity with a standalone ‘V’ symbol, a horizontal graphic system and a bespoke typeface made with Displaay. The goal: more noticeable and appealing to younger audiences without losing trust.",
-        "ko": "베이스 디자인이 약 2년에 걸쳐 Visa의 글로벌 아이덴티티를 리프레시했다. 독립 ‘V’ 심볼, 가로형 그래픽 시스템, Displaay와 만든 전용 서체가 핵심이다. 신뢰는 지키면서 더 눈에 띄고 젊은 층에게 매력적으로 보이는 것이 목표였다."
-      },
-      "changed": [
-        {
-          "en": "A standalone V keeps the wingtip from the wordmark; it replaces the 2021 tricolour flag symbol and is meant mainly for app icons, motion and some cards.",
-          "ko": "독립 V 심볼은 워드마크의 윙팁을 그대로 가져왔다. 2021년의 삼색 깃발 심볼을 대체하며, 주로 앱 아이콘·모션·일부 카드에 쓴다."
-        },
-        {
-          "en": "Visa Sans: six weights with italics, 115 languages, narrow proportions and angles from the logo — its own V drops the wingtip.",
-          "ko": "Visa Sans: 6가지 굵기와 이탤릭, 115개 언어 지원. 로고에서 온 좁은 비례와 기울기를 쓰지만, 서체의 V에는 윙팁을 넣지 않았다."
-        },
-        {
-          "en": "A ‘progress bar’ device, from the blue and gold bands of older logos, always moves left to right and can crop the wordmark at its edge.",
-          "ko": "옛 로고의 파랑·금색 띠에서 온 ‘프로그레스 바’는 항상 왼쪽에서 오른쪽으로 움직이고, 가장자리에서 워드마크를 잘라내기도 한다."
-        },
-        {
-          "en": "Tiered use: restrained for banking partners and Visa Infinite (an elevated line), more colour and motion for social; a transparent bar for B2B.",
-          "ko": "사용 단계를 나눴다. 금융 파트너와 Visa Infinite는 절제(고급스러운 선), 소셜은 컬러와 모션을 더하고, B2B에서는 투명한 바를 쓴다."
-        },
-        {
-          "en": "Blue and yellow unchanged with new supporting colours; a new transaction sound, ‘the ding’.",
-          "ko": "파랑과 노랑은 그대로 두고 보조색을 추가했다. 결제 성공 시 새 사운드 ‘딩’을 넣었다."
-        }
-      ],
-      "notice": {
-        "en": "A textbook ‘mine the archive’ refresh: every new asset (V, bar, type angle) is extracted from existing equity, so the change reads as continuity. The deliberate inconsistency — Visa Sans’s V has no wingtip — keeps the symbol special. Worth copying when a client’s wordmark is untouchable.",
-        "ko": "‘아카이브에서 캐내는’ 리프레시의 교과서다. V, 바, 서체 각도 등 새 자산이 모두 기존 자산에서 나와서 변화가 연속으로 읽힌다. 서체 V에 윙팁을 일부러 빼서 심볼을 특별하게 남긴 점도 눈여겨볼 만하다. 워드마크를 건드릴 수 없는 클라이언트에게 그대로 참고할 만하다."
-      },
-      "debate": {
-        "en": "It’s Nice That frames Visa’s challenge as relevance rather than recognition, and quotes the designers avoiding trendy colour so the brand doesn’t look like it’s trying too hard. Creative Boom agrees it’s clever use of Visa’s own archive, but notes the changes are so subtle most people won’t notice — which it suggests is the point.",
-        "ko": "잇츠 나이스 댓은 Visa의 과제를 ‘인지도’가 아니라 ‘시의성’으로 보고, 애쓰는 것처럼 보이지 않으려고 유행색을 피했다는 디자이너의 말을 전한다. 크리에이티브 붐도 아카이브를 영리하게 썼다고 보지만, 변화가 너무 미묘해 대부분은 알아채지 못할 것이고 그게 바로 의도일 거라고 짚는다."
-      },
-      "images": [
-        "https://m.itsnicethat.com/original_images/16_PRESS_Visa.jpg?class=w1080",
-        "https://m.itsnicethat.com/original_images/09_PRESS_Visa_STATIC_ALT.png?class=w1080",
-        "https://m.itsnicethat.com/original_images/Visa_BaseNYC_2026_Typography-4.png?class=w1080",
-        "https://m.itsnicethat.com/original_images/06_PRESS_Visa.png?class=w1080",
-        "https://m.itsnicethat.com/original_images/01_PRESS_Visa.png?class=w1080"
-      ],
-      "why": "워드마크는 그대로, 새 자산은 모두 기존 자산에서 캐낸 리프레시 교과서",
-      "headline": "To V or not to V? Base Design refreshes Visa’s global identity with new symbol and typeface",
-      "headlineLang": "en",
-      "category": "branding",
-      "lens": [
-        "Branding",
-        "Trend"
-      ]
-    },
-    {
       "id": "zero-verve",
       "region": "global",
       "kind": "trend",
@@ -575,12 +495,12 @@
   "brief": {
     "date": "2026-12-01",
     "signal": {
-      "ko": "기호보다 글자로: Visa는 손대지 않은 워드마크 안에서 새 심볼을 꺼냈고, Polène은 럭셔리의 산세리프 대문자 공식 대신 세리프 워드마크를 택했다.",
-      "en": "Letters over symbols: Visa found its new mark inside the wordmark it kept; Polène chose a serif wordmark over luxury’s sans-serif capitals."
+      "ko": "기호보다 글자로: Base Design은 Visa 워드마크를 한 글자도 바꾸지 않고 그 안에서 새 V를 꺼냈고, Polène은 럭셔리의 산세리프 대문자 공식 대신 세리프 워드마크를 택했다.",
+      "en": "Letters over symbols: Base Design pulled a new V out of Visa’s untouched wordmark; Polène chose a serif wordmark over luxury’s sans-serif capitals."
     },
     "signalLinks": [
       {
-        "id": "visa",
+        "href": "#p/base-visa",
         "label": "Visa"
       },
       {

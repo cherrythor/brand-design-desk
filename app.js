@@ -52,7 +52,7 @@ function alertCount() {
   return unread + P.projects.filter(isNew).length;
 }
 let moreNews = false;
-const PRIORITY = ['koto', 'portorocha', 'sdl', 'wolffolins', 'pentagram'];
+const PRIORITY = ['koto', 'portorocha', 'sdl', 'wolffolins', 'pentagram']; // also P.priority
 let newsCat = 'all';
 const catName = id => ((N.categories || []).find(c => c.id === id) || {}).name || '';
 function renderNav(activeId) {
@@ -63,7 +63,7 @@ function renderNav(activeId) {
     <button class="pill pill--white" id="alertsBtn" type="button">Alerts <span class="mute">${n}</span></button></div>`;
   const b = N.brief;
   if (b) {
-    const link = l => { const id = l.id || l; const it = all.find(x => x.id === id); return it ? `<a href="#n/${it.id}">${esc(l.label || it.title.en)}</a>` : ''; };
+    const link = l => { if (l.href) return `<a href="${esc(l.href)}">${esc(l.label)}</a>`; const id = l.id || l; const it = all.find(x => x.id === id); return it ? `<a href="#n/${it.id}">${esc(l.label || it.title.en)}</a>` : ''; };
     const prio = P.projects.filter(p => PRIORITY.includes(p.studio) && isRecent(p)).length;
     h += `<div class="card card--brief"><div class="brief">
       <p class="brief__label">Today’s brief · ${fmt(b.date)} <span>· written for this dashboard</span></p>

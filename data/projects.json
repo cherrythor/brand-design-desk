@@ -1,7 +1,7 @@
 {
   "checked": "2026-12-01",
   "target": {
-    "global": 33,
+    "global": 41,
     "asia": 27
   },
   "studios": [
@@ -142,6 +142,15 @@
       "work": "https://okgocorp.com/works",
       "short": "OKGO",
       "color": "#FFE3E3"
+    },
+    {
+      "id": "basedesign",
+      "name": "Base Design",
+      "region": "global",
+      "work": "https://www.basedesign.com/",
+      "short": "Base",
+      "color": "#FFF0C7",
+      "note": "Offices incl. BaseNYC; project list on the homepage, case studies at /projects/<slug>"
     }
   ],
   "projects": [
@@ -3346,6 +3355,443 @@
       "lang": "en",
       "headline": null,
       "headlineLang": null
+    },
+    {
+      "id": "base-visa",
+      "studio": "basedesign",
+      "brand": "Visa",
+      "title": "Visa",
+      "url": "https://www.basedesign.com/projects/visa",
+      "date": {
+        "published": null,
+        "basis": "Base Design page shows no date; press dates below",
+        "press": [
+          {
+            "outlet": "It’s Nice That",
+            "date": "2026-11-24",
+            "url": "https://www.itsnicethat.com/articles/base-design-visa-brand-refresh-graphic-design-project-241126"
+          },
+          {
+            "outlet": "Creative Boom",
+            "date": "2026-11-24",
+            "url": "https://www.creativeboom.com/news/visa-has-a-new-look-by-base-design-so-whats-actually-changed/"
+          }
+        ]
+      },
+      "sum": {
+        "en": "A new V, a Progress Bar and Visa Sans — without changing a single letter of the wordmark.",
+        "ko": "새 V 심볼, 프로그레스 바, Visa Sans. 그리고 워드마크는 한 글자도 바꾸지 않았다."
+      },
+      "context": {
+        "en": "Under its positioning “Champion of Everyday Progress”, Visa wanted new energy without losing the recognition that is its biggest asset. Across hundreds of markets the system had hit its limits: creative teams needed freedom without fragmentation. BaseNYC built the new identity with the Visa team.",
+        "ko": "‘Champion of Everyday Progress’라는 포지셔닝 아래, 비자는 가장 큰 자산인 인지도를 잃지 않으면서 새 에너지가 필요했다. 수백 개 시장에서 기존 시스템은 한계에 와 있었고, 크리에이티브 팀에는 흩어지지 않는 자유가 필요했다. BaseNYC가 비자 팀과 함께 새 아이덴티티를 만들었다."
+      },
+      "decisions": [
+        {
+          "en": "The wordmark stays exactly as it is; change happens around it.",
+          "ko": "워드마크는 그대로 두고, 변화는 그 주변에서 일어나게 했다."
+        },
+        {
+          "en": "The V becomes a standalone symbol that carries recognition into digital spaces.",
+          "ko": "V를 독립 심볼로 떼어 내 디지털 공간에서도 인지도를 이어 가게 했다."
+        },
+        {
+          "en": "The Progress Bar, drawn from Visa’s graphic heritage, expresses forward momentum.",
+          "ko": "비자의 그래픽 유산에서 가져온 ‘프로그레스 바’가 앞으로 나아가는 움직임을 표현한다."
+        },
+        {
+          "en": "Visa Sans, a custom typeface made with Displaay Type Foundry, extends the wordmark’s character into a full vocabulary.",
+          "ko": "Displaay와 만든 전용 서체 Visa Sans로 워드마크의 성격을 하나의 어휘 체계로 넓혔다."
+        },
+        {
+          "en": "Three levels — core, extended, stretched — let the brand dial personality up or down, with colour, photography and motion following.",
+          "ko": "코어·확장·스트레치 세 단계로 개성의 강도를 조절하고, 컬러·사진·모션이 이를 따른다."
+        }
+      ],
+      "images": [
+        "https://basedesign2.imgix.net/images/vimeo-1248087656-thumbnail_2026-11-19-140311_wczq.jpg",
+        "https://basedesign2.imgix.net/images/Visa_BaseNYC_2026_OOH-1.png",
+        "https://basedesign2.imgix.net/images/Visa_BaseNYC_2026_Lifestyle-1_2026-11-19-161826_vfty.png",
+        "https://basedesign2.imgix.net/images/vimeo-1248087601-thumbnail.jpg",
+        "https://basedesign2.imgix.net/images/Visa_BaseNYC_2026_Lifestyle-2.png",
+        "https://basedesign2.imgix.net/images/Visa_BaseNYC_2026_Lifestyle-3.png"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": "Everywhere in the world. Everywhere in our lives.",
+      "headlineLang": "en"
+    },
+    {
+      "id": "base-thehyundai",
+      "studio": "basedesign",
+      "brand": "The Hyundai",
+      "title": "The Hyundai Hi",
+      "titleKo": "더현대 하이",
+      "url": "https://www.basedesign.com/projects/-the-hyundai-hi",
+      "date": {
+        "published": null,
+        "basis": "Base Design project page shows no date",
+        "press": []
+      },
+      "sum": {
+        "en": "The Hyundai’s app “HiHi”: discover, collect, share — with a glossy gem instead of search and compare.",
+        "ko": "더현대의 앱 ‘하이하이’: 검색·비교 대신 발견·수집·공유, 그 중심에 반짝이는 ‘젬’."
+      },
+      "context": {
+        "en": "Korean e-commerce runs on speed, price and mobile, which risked flattening premium retail. Ten years after naming and shaping The Hyundai, BaseNYC returned to carry its hospitality and curation into the phone, leading naming, brand and digital strategy, identity, art direction and UI/UX.",
+        "ko": "한국 이커머스는 속도·가격·모바일 경쟁이라 프리미엄 백화점이 그대로 들어가면 평범해질 위험이 있었다. 10년 전 더현대의 이름과 브랜드를 만든 BaseNYC가 다시 맡아, 백화점의 환대와 큐레이션을 휴대폰 안으로 옮겼다. 네이밍, 브랜드·디지털 전략, 아이덴티티, 아트 디렉션, UI/UX를 이끌었다."
+      },
+      "decisions": [
+        {
+          "en": "Name “HiHi”: a greeting twice over — hospitality made audible in two syllables.",
+          "ko": "이름 ‘하이하이’: 인사를 두 번 하는 말로, 환대를 두 음절에 담았다."
+        },
+        {
+          "en": "Not search and compare but discover, collect, share.",
+          "ko": "검색·비교가 아니라 발견·수집·공유를 핵심 경험으로 잡았다."
+        },
+        {
+          "en": "The “gem”, a tactile glossy icon, is collected while browsing 3,000 brands and shapes the feed.",
+          "ko": "촉감 있는 반짝이는 아이콘 ‘젬’을 3,000개 브랜드를 둘러보며 모으고, 그 젬이 피드를 만든다."
+        },
+        {
+          "en": "Brands appear as shop-in-shops and curated rooms; a “Me Space” lets users build a room of their own.",
+          "ko": "브랜드는 숍인숍과 큐레이션 룸으로 보이고, ‘Me Space’에서 나만의 방을 꾸민다."
+        },
+        {
+          "en": "The in-house team ran with the system — gem-collection ads, live streams, a TV stylist show; 700,000 users in the first month.",
+          "ko": "내부 팀이 이 언어로 젬 컬렉션 광고, 라이브, TV 스타일리스트 서바이벌까지 만들었고, 첫 달 사용자 70만 명을 모았다."
+        }
+      ],
+      "images": [
+        "https://basedesign2.imgix.net/images/vimeo-1207410618-thumbnail_2026-07-30-131101_hbir.jpg",
+        "https://basedesign2.imgix.net/images/Hihi_BaseNYC_2026_OOH_01_2026-07-06-194923_qdud.png",
+        "https://basedesign2.imgix.net/images/Hihi_BaseNYC_2026_Campaign_Placeholder_2026-07-06-160242_puep.png",
+        "https://basedesign2.imgix.net/images/Hihi_BaseNYC_2026_MobileIcon.png",
+        "https://basedesign2.imgix.net/images/Hihi_BaseNYC_2026_PinkBag_2026-07-06-185547_ckck.png",
+        "https://basedesign2.imgix.net/images/Pink_Bubble_Phone_0706.png"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": "Browsing as leisure, shopping as joy.",
+      "headlineLang": "en"
+    },
+    {
+      "id": "base-mocala",
+      "studio": "basedesign",
+      "brand": "MOCA LA",
+      "title": "MOCA LA",
+      "url": "https://www.basedesign.com/projects/moca-la",
+      "date": {
+        "published": null,
+        "basis": "Base Design project page shows no date",
+        "press": []
+      },
+      "sum": {
+        "en": "MOCA’s 1984 logo shapes move to the bottom of the phone and become the website’s navigation.",
+        "ko": "1984년 MOCA 로고의 원과 사각형을 휴대폰 화면 아래로 내려 웹사이트 내비게이션으로 썼다."
+      },
+      "context": {
+        "en": "MOCA LA, founded by artists in 1979, has kept one constant: the circle, square and triangle logo by Chermayeff & Geismar from 1984. Instead of reinventing the identity for digital, Base Design pushed how far the existing one could go, so the site gets out of the art’s way.",
+        "ko": "1979년 예술가들이 세운 MOCA LA에는 변하지 않은 것이 하나 있다. 1984년 체르마예프 앤 가이스마가 만든 원·사각형·삼각형 로고다. 베이스 디자인은 디지털용으로 아이덴티티를 새로 만드는 대신 기존 로고를 어디까지 밀어붙일 수 있는지 실험해, 사이트가 작품을 가리지 않게 했다."
+      },
+      "decisions": [
+        {
+          "en": "The circle and square from the logo sit at the bottom of the phone screen, near the thumb, as navigation.",
+          "ko": "로고의 원과 사각형을 엄지가 닿는 화면 아래로 옮겨 내비게이션으로 썼다."
+        },
+        {
+          "en": "The shapes open menus, mark content, identify locations and create continuity across pages.",
+          "ko": "두 도형이 메뉴를 열고, 콘텐츠를 표시하고, 장소를 구분하고, 페이지 간 연결을 만든다."
+        },
+        {
+          "en": "Less hierarchy, fewer detours, more art.",
+          "ko": "위계를 줄이고 우회로를 없애 작품이 더 보이게 했다."
+        },
+        {
+          "en": "No new visual language was added — the old one simply had more to say.",
+          "ko": "새 시각 언어를 더하지 않고, 기존 로고가 가진 가능성을 끌어냈다."
+        }
+      ],
+      "images": [
+        "https://basedesign2.imgix.net/images/vimeo-1224943032-thumbnail_2026-09-08-151200_ynvq.jpg",
+        "https://basedesign2.imgix.net/images/vimeo-1224946755-thumbnail.jpg",
+        "https://basedesign2.imgix.net/images/vimeo-1224950096-thumbnail.jpg",
+        "https://basedesign2.imgix.net/images/vimeo-1224953775-thumbnail_2026-09-08-151433_eeko.jpg",
+        "https://basedesign2.imgix.net/images/vimeo-1224962486-thumbnail.jpg"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": "Geometry becomes navigation. Identity becomes interface.",
+      "headlineLang": "en"
+    },
+    {
+      "id": "koto-instagram",
+      "studio": "koto",
+      "brand": "Instagram",
+      "title": "Instagram",
+      "url": "https://koto.com/projects/instagram",
+      "date": {
+        "published": "2026",
+        "basis": "Year shown on Koto project page",
+        "press": []
+      },
+      "sum": {
+        "en": "Instagram’s wordmark redrawn — every change matters, yet too much change risks losing everything.",
+        "ko": "인스타그램 워드마크를 다시 그렸다. 모든 변화가 중요하지만, 너무 바꾸면 전부를 잃는 작업."
+      },
+      "context": {
+        "en": "Over fifteen years Instagram grew into a cultural platform while its wordmark stayed largely untouched and constrained. Koto, with the Instagram design team and type designer Jeremy Mickel, created a wordmark that works as a marquee global asset alongside the glyph and across new apps like Instants and Edits.",
+        "ko": "15년 동안 인스타그램은 문화 플랫폼으로 커졌지만 워드마크는 거의 그대로였고 쓰임이 제한적이었다. 코토는 인스타그램 디자인팀, 서체 디자이너 제레미 미켈과 함께 글리프와 나란히, 그리고 Instants·Edits 같은 새 앱에서도 쓰일 대표 자산으로 워드마크를 새로 만들었다."
+      },
+      "decisions": [
+        {
+          "en": "The brief: preserve familiarity and equity while building a closer relationship with the glyph.",
+          "ko": "과제: 익숙함과 자산은 지키면서 글리프와의 관계를 더 가깝게 만드는 것."
+        },
+        {
+          "en": "Hundreds of variations studied handwriting, calligraphic gesture and human imperfection.",
+          "ko": "손글씨, 캘리그래피 동세, 사람 손의 불완전함을 연구하며 수백 가지 변형을 만들었다."
+        },
+        {
+          "en": "The process was calibration: how much can change and still be remembered?",
+          "ko": "‘얼마나 바꿔도 기억될까’를 맞추는 보정 작업으로 진행했다."
+        },
+        {
+          "en": "The simplified ‘r’ in the ‘gr’ ligature was refined to recall the original script.",
+          "ko": "‘gr’ 합자의 단순한 ‘r’을 원래 스크립트를 떠올리도록 다듬었다."
+        },
+        {
+          "en": "The goal was a mark that feels authored, not merely optimised.",
+          "ko": "최적화된 결과가 아니라 ‘누군가 쓴’ 느낌이 나는 마크를 목표로 했다."
+        }
+      ],
+      "images": [
+        "https://i.vimeocdn.com/video/2192040691-58aacd1c26bee81f4e2b1e643138350cd7aff16924e9c14e76faebfee50e2454-d_1280",
+        "https://cdn.sanity.io/images/sbsn7wuy/production/bbfbcb0d8f8f8bdbfcc3199c2633fb923bde8704-2160x1296.jpg",
+        "https://cdn.sanity.io/images/sbsn7wuy/production/319a5f7a94688bf4f58631c57fd444a377a93221-3840x2160.jpg",
+        "https://i.vimeocdn.com/video/2192029777-d468c7cfeed85248964c4f7aabf7eb84e9bac79dc942913afd31466b83e85e8a-d_1280"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": "A new mark with old memories",
+      "headlineLang": "en"
+    },
+    {
+      "id": "pr-gemini",
+      "studio": "portorocha",
+      "brand": "Gemini",
+      "title": "Gemini",
+      "url": "https://www.portorocha.com/gemini",
+      "date": {
+        "published": null,
+        "basis": "PORTO ROCHA project page shows no date",
+        "press": []
+      },
+      "sum": {
+        "en": "Reclaiming the Spark: Gemini made “the Google magic” for a new generation, not generic AI language.",
+        "ko": "스파크를 되찾다: 흔한 AI 언어가 된 기호를 다시 의미 있게, 제미나이를 ‘구글의 마법’으로."
+      },
+      "context": {
+        "en": "Gemini, formerly Bard, faced a category where once-innovative codes had become generic AI language, just as AI moved from invisible infrastructure to an everyday partner. PORTO ROCHA framed Gemini as the magic connecting the Google ecosystem, distinct yet integrated.",
+        "ko": "바드에서 이름을 바꾼 제미나이는, 한때 혁신적이던 표현이 흔한 AI 언어가 된 시장에 있었다. 마침 AI가 보이지 않는 인프라에서 일상의 파트너로 바뀌던 시점이었다. 포르투 로샤는 제미나이를 구글 생태계를 잇는 ‘마법’으로 정의해, 구별되면서도 구글 안에 자연스럽게 녹아들게 했다."
+      },
+      "decisions": [
+        {
+          "en": "Charge: make Gemini “the Google Magic for a new generation”.",
+          "ko": "과제: 제미나이를 ‘새 세대를 위한 구글의 마법’으로 만들기."
+        },
+        {
+          "en": "The now-ubiquitous Spark is reclaimed as an invitation to explore.",
+          "ko": "이제 AI의 상징처럼 흔해진 스파크를 ‘탐색으로의 초대’로 되살렸다."
+        },
+        {
+          "en": "Immersive motion activates the Spark to start exploration and reveal content.",
+          "ko": "몰입형 모션으로 스파크가 탐색을 시작하고 콘텐츠를 드러내게 했다."
+        },
+        {
+          "en": "Layouts turn chaos into clarity; colour makes Gemini’s presence felt across Google.",
+          "ko": "레이아웃은 복잡함을 명료하게, 컬러는 구글 전반에서 제미나이의 존재감을 만든다."
+        }
+      ],
+      "images": [
+        "https://images.prismic.io/portorocha/aQKdEbpReVYa30Vg_PORTOROCHA_Gemini_01.jpg",
+        "https://images.prismic.io/portorocha/aQKdMLpReVYa30Vh_PORTOROCHA_Gemini_02.jpg",
+        "https://images.prismic.io/portorocha/aQKdMrpReVYa30Vi_PORTOROCHA_Gemini_03.jpg",
+        "https://images.prismic.io/portorocha/aQKdd7pReVYa30Vl_PORTOROCHA_Gemini_04.jpg"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": "Ushering in a new era for Google",
+      "headlineLang": "en"
+    },
+    {
+      "id": "sdl-jlindeberg",
+      "studio": "sdl",
+      "brand": "J.Lindeberg",
+      "title": "J.Lindeberg",
+      "url": "https://www.stockholmdesignlab.se/work/j-lindeberg",
+      "date": {
+        "published": null,
+        "basis": "SDL project page shows no date",
+        "press": []
+      },
+      "sum": {
+        "en": "Fashion vs sport: SDL turns J.Lindeberg’s contradiction into energy, with a new bridge symbol and custom type.",
+        "ko": "패션과 스포츠의 모순을 에너지로: 다리 심볼을 새로 다듬고 전용 서체를 만들었다."
+      },
+      "context": {
+        "en": "Founded in 1996, J.Lindeberg sits between the refined world of fashion and the raw pulse of sport. SDL explored that in-between space — structure meeting spontaneity — to shape a new direction that supports growth across retail, product, packaging and communication.",
+        "ko": "1996년 설립된 J.린드버그는 정제된 패션과 날것의 스포츠 사이에 있다. SDL은 구조와 즉흥이 만나는 그 사이 공간을 파고들어, 매장·제품·패키지·커뮤니케이션 전반의 성장을 받쳐 줄 새 방향을 잡았다."
+      },
+      "decisions": [
+        {
+          "en": "Duality is framed as a source of energy, not division.",
+          "ko": "이중성을 분열이 아니라 에너지의 원천으로 정의했다."
+        },
+        {
+          "en": "The iconic bridge symbol was updated to anchor a holistic visual world.",
+          "ko": "상징인 ‘다리’ 심볼을 다듬어 전체 시각 세계의 중심으로 삼았다."
+        },
+        {
+          "en": "Custom typeface J. Lindeberg ROM developed with Dinamo Typefaces.",
+          "ko": "Dinamo와 전용 서체 J. Lindeberg ROM을 개발했다."
+        },
+        {
+          "en": "The JL Club House (April 2025), designed with Showmakers, follows the new identity concept.",
+          "ko": "2025년 4월 문을 연 JL 클럽하우스는 Showmakers와 함께 새 아이덴티티 콘셉트로 설계했다."
+        },
+        {
+          "en": "FW24 communication moves beyond literal sport/fashion cues to a product-focused, progressive language.",
+          "ko": "FW24 커뮤니케이션은 스포츠·패션의 뻔한 표현을 넘어 제품 중심의 진보적인 언어로 풀었다."
+        }
+      ],
+      "images": [
+        "https://cdn.sanity.io/images/6uvtz1ot/production/6af6c522783b2c75d29e04ba4db8a3474bcc484b-2896x1629.png",
+        "https://cdn.sanity.io/images/6uvtz1ot/production/eb0272e80facdbac12f53aa536752d3d80c2493d-2896x1930.png",
+        "https://cdn.sanity.io/images/6uvtz1ot/production/f2e3c23112522083fc9b8b9eaa36021b551be931-2404x1352.png",
+        "https://cdn.sanity.io/images/6uvtz1ot/production/0491b1197f044ac1aac0b3ef4266b15e4c5b4163-1420x1774.png",
+        "https://cdn.sanity.io/images/6uvtz1ot/production/4c741be135215b041c862114b1acfc834a43075f-1416x874.png"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": "From Swedish staple to global fashion icon",
+      "headlineLang": "en",
+      "video": {
+        "type": "mp4",
+        "src": "https://stream.mux.com/m3sPeLkV6agGyPs024Eb8IvbO2rVcG14eCyeGsHIf00SI/high.mp4"
+      }
+    },
+    {
+      "id": "sdl-sana",
+      "studio": "sdl",
+      "brand": "Sana",
+      "title": "Sana",
+      "url": "https://www.stockholmdesignlab.se/work/sana-labs",
+      "date": {
+        "published": null,
+        "basis": "SDL project page shows no date",
+        "press": []
+      },
+      "sum": {
+        "en": "An AI learning company positioned against traditional e-learning, with backlit silhouettes and gradient light.",
+        "ko": "전통 e러닝과 선을 그은 AI 학습 기업. 역광 실루엣과 빛의 그라데이션으로 표현했다."
+      },
+      "context": {
+        "en": "Sana applies AI and learning science to personalise learning for large organisations, with teams from Google AI, Spotify, Imperial College and BCG Gamma. SDL worked with Sana’s design, product, marketing and management teams on a brand strategy and identity meant to disrupt a very traditional e-learning sector.",
+        "ko": "사나는 AI와 학습과학으로 기업의 학습을 개인화하는 회사로, 구글 AI·스포티파이·임페리얼 칼리지·BCG 감마 출신이 모여 있다. SDL은 사나의 디자인·제품·마케팅·경영진과 함께, 보수적인 e러닝 시장을 흔들 브랜드 전략과 아이덴티티를 만들었다."
+      },
+      "decisions": [
+        {
+          "en": "Typography developed with Letters from Sweden.",
+          "ko": "타이포그래피는 Letters from Sweden과 함께 만들었다."
+        },
+        {
+          "en": "A colour palette with specific colours tuned for digital use.",
+          "ko": "디지털 화면에 맞춰 따로 조정한 색을 포함한 컬러 팔레트를 짰다."
+        },
+        {
+          "en": "Studio backgrounds and light gradients built from the identity colour scale.",
+          "ko": "아이덴티티 컬러 스케일을 섞어 스튜디오 배경과 빛 그라데이션을 만들었다."
+        },
+        {
+          "en": "Backlight turns people into silhouettes for abstraction where needed.",
+          "ko": "필요할 때는 역광으로 인물을 실루엣으로 만들어 추상적으로 표현했다."
+        },
+        {
+          "en": "A social system designed for brand building and referrals to web, podcasts and events.",
+          "ko": "소셜 시스템은 브랜드 구축과 웹·팟캐스트·이벤트로의 유입을 목표로 설계했다."
+        }
+      ],
+      "images": [
+        "https://cdn.sanity.io/images/6uvtz1ot/production/9c846ab0f41a8d72dbef07b3ae818c14f3a42ad0-1920x1080.jpg",
+        "https://cdn.sanity.io/images/6uvtz1ot/production/c72956547a134a7d334e8189b12da6e633a684e3-2560x1706.jpg",
+        "https://cdn.sanity.io/images/6uvtz1ot/production/8891c8ff73043433d27b254657ca2fd58fb83efe-2560x2150.jpg",
+        "https://cdn.sanity.io/images/6uvtz1ot/production/e9a2e2d965163e0ace032e6620e3395ea2ee7680-2560x1583.jpg",
+        "https://cdn.sanity.io/images/6uvtz1ot/production/d18c6d6c50164a034e51b6a38cc1c3d1b49d0b69-2000x1333.jpg"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": "Learning made human",
+      "headlineLang": "en"
+    },
+    {
+      "id": "wo-benefit",
+      "studio": "wolffolins",
+      "brand": "Benefit",
+      "title": "Benefit Cosmetics",
+      "url": "https://www.wolffolins.com/work/benefit",
+      "date": {
+        "published": null,
+        "basis": "Wolff Olins project page shows no date",
+        "press": []
+      },
+      "sum": {
+        "en": "“Ignite Joy”: Benefit’s parent brand gets Memphis-inspired cheekiness — shapes that build a face.",
+        "ko": "‘Ignite Joy’: 멤피스에서 영감을 받은 장난기, 볼·눈·눈썹·입술로 얼굴을 조합하는 그래픽."
+      },
+      "context": {
+        "en": "Founded in San Francisco in 1976 as The Face Place by twin sisters Jean and Jane Ford, Benefit is now the world’s #1 brow brand under LVMH, yet many customers didn’t know the brand behind the bestsellers. Wolff Olins defined its purpose and strengthened the parent brand’s expression.",
+        "ko": "1976년 샌프란시스코에서 쌍둥이 자매 진·제인 포드가 ‘The Face Place’로 시작한 베네피트는 지금 LVMH 산하의 세계 1위 브로우 브랜드다. 하지만 많은 소비자가 베스트셀러 뒤의 브랜드를 몰랐고, 울프올린스가 브랜드의 목적을 정의하고 모 브랜드의 표현을 강화했다."
+      },
+      "decisions": [
+        {
+          "en": "Purpose “Ignite Joy” — beauty should lift people up.",
+          "ko": "브랜드 목적 ‘Ignite Joy’: 아름다움은 사람을 끌어올려야 한다."
+        },
+        {
+          "en": "Inspired by the playful irreverence of the Memphis Group, the existing identity was modernised rather than replaced.",
+          "ko": "멤피스 그룹의 장난스러운 반항기에서 영감을 받아, 기존 아이덴티티를 버리지 않고 현대화했다."
+        },
+        {
+          "en": "The logo can abbreviate, reshuffle and even wink; pink gets presence and attitude.",
+          "ko": "로고는 줄이고, 섞고, 윙크까지 하며, 핑크는 색 견본을 넘어 태도를 가진 색이 됐다."
+        },
+        {
+          "en": "Graphic shapes form an adaptable set of cheeks, eyes, brows and lips — a nod to The Face Place and the twin founders.",
+          "ko": "볼·눈·눈썹·입술 모양의 그래픽으로 얼굴을 조합한다. ‘The Face Place’와 쌍둥이 창업자에 대한 오마주다."
+        },
+        {
+          "en": "Verbal identity: the “Fun-Loving Beauty Genius”.",
+          "ko": "버벌 아이덴티티는 ‘Fun-Loving Beauty Genius’로 정했다."
+        }
+      ],
+      "images": [
+        "https://images.ctfassets.net/4rnblstkg79m/6VrijO31f8kTQSFQRbJw0Q/6d3e4dc2b2be0b67433ccfb070e1d112/WolffOlins_BenefitCosmetics_04.jpg",
+        "https://images.ctfassets.net/4rnblstkg79m/3h6Xcmcxx948IEbbEEfNPT/a9682fba8335743c68f325fc52e57e92/WolffOlins_BenefitCosmetics_10.jpg",
+        "https://images.ctfassets.net/4rnblstkg79m/6yXnnLeVtjMIWyPNIYUdbr/f4e73abe9c8b5e92b48d4d1f5c1eb0fe/WolffOlins_BenefitCosmetics_08.jpg"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": "Blazing new trails in beauty",
+      "headlineLang": "en"
     }
+  ],
+  "priority": [
+    "koto",
+    "portorocha",
+    "sdl",
+    "wolffolins",
+    "pentagram"
   ]
 }
