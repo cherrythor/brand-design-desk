@@ -28,6 +28,13 @@ function isNew(p) {
   const f = (S.firstSeen || {})[p.id];
   return !!f && f !== 'baseline' && daysBetween(f, new Date().toISOString().slice(0,10)) <= 14;
 }
+// "New" on thumbnails: the newest full date (studio publish or press report) is within the last 30 days.
+// Year- or month-only dates can't be checked, so they never count.
+function isRecent(p) {
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul' }).format(new Date());
+  const ds = [p.date.published, ...(p.date.press || []).map(x => x && x.date)].filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d || ''));
+  return ds.some(d => d <= today && daysBetween(d, today) <= 30);
+}
 function dateLine(p) {
   const out = [];
   if (p.date.published) out.push(`Published ${fmt(p.date.published)}`);
@@ -54,7 +61,7 @@ function renderNav(activeId) {
     const read = (S.readNews || {})[it.id];
     h += `<a class="card${read ? ' is-read' : ''}${it.id === activeId ? ' is-active' : ''}${i >= 4 && !moreNews ? ' m-hide' : ''}" href="#n/${it.id}">
       <div class="card__img"><img src="${esc(it.thumb)}" alt="" loading="lazy"></div>
-      <div class="card__body"><div class="card__meta">${esc(it.sources.map(s => s.outlet).join(' · '))} · ${fmt(it.date)}</div><div class="card__title">${esc(it.title.en)}</div><span class="ko">${esc(it.title.ko)}</span></div>
+      <div class="card__body"><div class="card__meta">${esc(it.sources.map(s => s.outlet).join(' · '))} · ${fmt(it.date)}</div><div class="card__title" lang="${esc(it.headlineLang || 'en')}">${esc(it.headline || it.title.en)}</div><span class="ko why">${esc(it.why || it.title.ko)}</span></div>
       ${read ? '' : '<span class="dot" title="Unread"></span>'}</a>`;
   });
   if (!moreNews && items.length > 4) h += `<button class="card card--more" id="moreNews" type="button">More news · ${items.length - 4}</button>`;
@@ -105,8 +112,8 @@ function card(p, i, opts = {}) {
   const ratio = opts.big ? (i % 2 ? '16/10' : '3/2') : RATIOS[i % RATIOS.length];
   return {
     href: '#p/' + p.id, big: !!opts.big, cls: (S.read || {})[p.id] ? 'is-read' : '',
-    html: `<div class="m-img" style="aspect-ratio:${ratio}">${badge(st)}<img src="${esc(p.images[0])}" alt="" loading="lazy"></div>
-      <div class="m-cap"><span class="m-title">${esc(p.title)}</span>${isNew(p) ? '<span class="new">New</span>' : ''}
+    html: `<div class="m-img" style="aspect-ratio:${ratio}">${badge(st, p)}<img src="${esc(p.images[0])}" alt="" loading="lazy"></div>
+      <div class="m-cap"><span class="m-title">${esc(p.title)}</span>
       ${p.headline ? `<span class="m-desc" lang="${esc(p.headlineLang || 'en')}">${esc(p.headline)}</span>` : `<span class="m-desc">${esc(p.sum.ko)}</span>`}</div>`
   };
 }
@@ -119,8 +126,8 @@ function renderHome() {
   const list = sorted(), hero = list[0];
   const st = byStudio[hero.studio];
   $('#content').innerHTML = `
-  <a class="pcard hero" href="#p/${hero.id}"><div class="hero__img">${badge(st)}<img src="${esc(hero.images[0])}" alt=""></div>
-    <div class="hero__cap"><div><p class="label">Latest confirmed project${isNew(hero) ? '<span class="new">New</span>' : ''}</p><h2>${esc(hero.title)}</h2><p class="hero__head" lang="${esc(hero.headline ? hero.headlineLang : 'ko')}">${esc(hero.headline || hero.sum.ko)}</p><span class="mute">${esc(dateLine(hero))}</span></div></div></a>
+  <a class="pcard hero" href="#p/${hero.id}"><div class="hero__img">${badge(st, hero)}<img src="${esc(hero.images[0])}" alt=""></div>
+    <div class="hero__cap"><div><p class="label">Latest confirmed project</p><h2>${esc(hero.title)}</h2><p class="hero__head" lang="${esc(hero.headline ? hero.headlineLang : 'ko')}">${esc(hero.headline || hero.sum.ko)}</p><span class="mute">${esc(dateLine(hero))}</span></div></div></a>
   <p class="sect">Earlier work from followed studios <span class="mute">· ${list.length - 1}</span></p>
   <div class="masonry" id="homeGrid"></div>`;
   layoutHome();
@@ -131,7 +138,7 @@ function renderHome() {
 const bi = (t) => `<p class="k-main">${esc(t.ko)}</p><p class="e-sub" lang="en">${esc(t.en)}</p>`;
 const biLi = (t) => `<li><span class="k-main">${esc(t.ko)}</span><span class="e-sub" lang="en">${esc(t.en)}</span></li>`;
 const LANG = { en: ['English', '영어 원문'], ko: ['한국어', '한국어 원문'] };
-const badge = (st) => `<span class="badge" style="background:${esc(st.color || '#eee')}">${esc(st.short || st.name)}</span>`;
+const badge = (st, p) => `<span class="badges"><span class="badge" style="background:${esc(st.color || '#eee')}">${esc(st.short || st.name)}</span>${p && isRecent(p) ? '<span class="badge badge--new">New</span>' : ''}</span>`;
 async function frameable(url, fallback) {
   const r = await ext('frameable', url);
   if (r) return r;
@@ -191,7 +198,7 @@ async function renderNews(id) {
     <div class="pcard"><div class="hero__img"><img src="${esc(n.images[0])}" alt=""></div></div>
     <div class="pcard"><div class="text">
       <p class="label">${esc(n.sources.map(s => s.outlet).join(' · '))} · ${fmt(n.date)} · ${n.kind === 'rebrand' ? 'Rebrand' : 'Design practice'}</p>
-      <h1>${esc(n.title.en)}</h1><span class="ko ko--title">${esc(n.title.ko)}</span>
+      <h1 lang="${esc(n.headlineLang || 'en')}">${esc(n.headline || n.title.en)}</h1>${n.why ? `<p class="why-line"><span class="mute">왜 봐야 하나</span> ${esc(n.why)}</p>` : `<span class="ko ko--title">${esc(n.title.ko)}</span>`}
       ${n.outletSummary ? `<blockquote class="outlet" lang="${esc((n.sources.find(s => s.outlet === n.outletSummary.outlet) || {}).lang || 'en')}">“${esc(n.outletSummary.text)}”<small>매체가 쓴 요약 · Outlet’s own summary — ${esc(n.outletSummary.outlet)}</small></blockquote>` : ''}
       <h3>무슨 일이 있었나 · What happened <span class="mute">— 대시보드 요약</span></h3>${bi(n.happened)}
     </div></div>
@@ -250,7 +257,7 @@ function renderAll() {
 function renderStudios() {
   const newP = P.projects.filter(isNew), unread = N.items.filter(n => !(S.readNews || {})[n.id]);
   $('#alertList').innerHTML = (newP.length || unread.length) ? `<p class="sheet__label">New projects · ${newP.length}</p>${newP.map(p => `<a class="srow" href="#p/${p.id}"><span>${esc(p.title)} <span class="mute">· ${esc(byStudio[p.studio].name)}</span></span><span class="new">New</span></a>`).join('') || '<p class="sheet__note">None since your last visit.</p>'}
-    <p class="sheet__label">Unread news · ${unread.length}</p>${unread.map(n => `<a class="srow" href="#n/${n.id}"><span>${esc(n.title.en)}</span></a>`).join('')}` : '<p class="sheet__note">You are all caught up.</p>';
+    <p class="sheet__label">Unread news · ${unread.length}</p>${unread.map(n => `<a class="srow" href="#n/${n.id}"><span>${esc(n.headline || n.title.en)}</span></a>`).join('')}` : '<p class="sheet__note">You are all caught up.</p>';
   const counts = {}; P.projects.forEach(p => counts[p.studio] = (counts[p.studio] || 0) + 1);
   $('#studioList').innerHTML = P.studios.map(s => `<div class="srow"><div><a href="${esc(s.work)}" target="_blank" rel="noopener">${esc(s.name)}</a> <span class="mute">· ${counts[s.id] || 0} in view</span>${s.note ? `<span class="ko">${esc(s.note)}</span>` : ''}</div>
     <button class="switch" role="switch" aria-checked="${(S.alerts || {})[s.id] !== false}" data-studio="${s.id}" aria-label="Alerts for ${esc(s.name)}"></button></div>`).join('');

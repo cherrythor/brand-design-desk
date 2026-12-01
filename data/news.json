@@ -1,607 +1,637 @@
 {
- "checked": "2026-12-01",
- "brandNew": {
-  "subscriberFeedConnected": false
- },
- "items": [
-  {
-   "id": "young-barbican",
-   "region": "global",
-   "kind": "rebrand",
-   "date": "2026-11-30",
-   "title": {
-    "en": "Fluoro borrows sale-sign type to make the Barbican feel unpolished on purpose",
-    "ko": "일부러 덜 다듬은 브랜딩: 할인 간판 글씨를 빌린 영 바비칸"
-   },
-   "thumb": "https://m.itsnicethat.com/original_images/fluoro-young-barnican-graphic-design-itsnicethat-9.png?class=w1080",
-   "sources": [
-    {
-     "outlet": "It’s Nice That",
-     "date": "2026-11-30",
-     "url": "https://www.itsnicethat.com/articles/fluoro-young-barbican-graphic-design-project-301126",
-     "embed": true,
-     "lang": "en"
-    }
-   ],
-   "outletSummary": null,
-   "happened": {
-    "en": "Creative agency Fluoro© redesigned Young Barbican, the Barbican’s free membership for 16–29-year-olds, with a loud, saturated ‘neo-kitsch’ identity. A hero film, ‘A Day at the Barbican’, uses the brutalist building as a playful backdrop for young visitors.",
-    "ko": "크리에이티브 에이전시 Fluoro©가 바비칸 센터의 16~29세 무료 멤버십 ‘영 바비칸’을 시끄럽고 채도 높은 ‘네오 키치’ 아이덴티티로 다시 만들었다. 메인 영상 ‘바비칸에서의 하루’는 브루탈리즘 건물을 젊은 관객의 놀이터로 보여준다."
-   },
-   "changed": [
-    {
-     "en": "Type: heavy white block lettering inside spiky starburst bubbles, borrowed from old-school sale signage.",
-     "ko": "서체: 옛날 할인 간판에서 빌린, 뾰족한 별 모양 말풍선 속 굵은 흰 블록 글씨."
-    },
-    {
-     "en": "Colour: over-saturated pink, orange, yellow and blue in gradients and stripes.",
-     "ko": "컬러: 과포화된 핑크·오렌지·옐로·블루를 그라데이션과 줄무늬로."
-    },
-    {
-     "en": "The name sits small, in lowercase, at the poster edge — the graphics do the shouting, not the logo.",
-     "ko": "이름은 포스터 가장자리에 작은 소문자로만 둔다. 소리치는 건 로고가 아니라 그래픽이다."
-    },
-    {
-     "en": "Real young visitors photographed around ‘cultural fingerprints’, plus mock cards like ‘film buff’ and ‘art lover’.",
-     "ko": "‘문화적 지문’을 주제로 실제 젊은 관객을 찍었고, ‘영화광’, ‘미술 애호가’ 같은 가짜 회원 카드를 만들었다."
-    },
-    {
-     "en": "The film is shot analogue-style, its soundtrack built from sounds recorded inside the Barbican.",
-     "ko": "영상은 아날로그풍으로 찍었고, 사운드트랙은 바비칸 안에서 녹음한 소리로 만들었다."
-    }
-   ],
-   "notice": {
-    "en": "The bet is that young audiences distrust polish, so the identity deliberately looks cheap in a knowing way. Worth noting how little work the logo does: the system is carried by a borrowed vernacular (sale signage) rather than a mark — a useful option when an institution’s main brand can’t move.",
-    "ko": "젊은 관객은 매끈한 마케팅을 믿지 않는다는 판단 아래, 의도적으로 ‘싸 보이게’ 만들었다. 로고가 거의 일을 하지 않는다는 점이 눈여겨볼 만하다. 시스템을 끌고 가는 건 마크가 아니라 빌려온 생활 언어(할인 간판)다. 모 브랜드를 건드릴 수 없는 기관에서 쓸 만한 선택지다."
-   },
-   "images": [
-    "https://m.itsnicethat.com/original_images/fluoro-young-barnican-graphic-design-itsnicethat-9.png?class=w1080",
-    "https://m.itsnicethat.com/original_images/fluoro-young-barnican-graphic-design-itsnicethat-11.png?class=w1080",
-    "https://m.itsnicethat.com/original_images/fluoro-young-barnican-graphic-design-itsnicethat-5.png?class=w1080",
-    "https://m.itsnicethat.com/original_images/fluoro-young-barnican-graphic-design-itsnicethat-12.png?class=w1080"
-   ]
+  "checked": "2026-12-01",
+  "brandNew": {
+    "subscriberFeedConnected": false
   },
-  {
-   "id": "insomnia-cookies",
-   "region": "global",
-   "kind": "rebrand",
-   "date": "2026-11-30",
-   "title": {
-    "en": "&Walsh turns Insomnia’s moon logo into a photo of a bitten cookie",
-    "ko": "로고를 사진으로 바꾸다: 반쯤 먹은 쿠키가 된 인섬니아의 달"
-   },
-   "thumb": "https://media.creativeboom.com/3399bbe8-20c8-4aaa-9e05-c79f2a9aa7d4/conversions/b5cfbb160c34255a1b2eb1105f7a6293270746d4-medium.webp",
-   "sources": [
+  "items": [
     {
-     "outlet": "Creative Boom",
-     "date": "2026-11-19",
-     "url": "https://www.creativeboom.com/news/walsh-takes-a-bite-out-of-the-moon-for-insomnia-cookies/",
-     "embed": true,
-     "lang": "en"
+      "id": "young-barbican",
+      "region": "global",
+      "kind": "rebrand",
+      "date": "2026-11-30",
+      "title": {
+        "en": "Fluoro borrows sale-sign type to make the Barbican feel unpolished on purpose",
+        "ko": "일부러 덜 다듬은 브랜딩: 할인 간판 글씨를 빌린 영 바비칸"
+      },
+      "thumb": "https://m.itsnicethat.com/original_images/fluoro-young-barnican-graphic-design-itsnicethat-9.png?class=w1080",
+      "sources": [
+        {
+          "outlet": "It’s Nice That",
+          "date": "2026-11-30",
+          "url": "https://www.itsnicethat.com/articles/fluoro-young-barbican-graphic-design-project-301126",
+          "embed": true,
+          "lang": "en"
+        }
+      ],
+      "outletSummary": null,
+      "happened": {
+        "en": "Creative agency Fluoro© redesigned Young Barbican, the Barbican’s free membership for 16–29-year-olds, with a loud, saturated ‘neo-kitsch’ identity. A hero film, ‘A Day at the Barbican’, uses the brutalist building as a playful backdrop for young visitors.",
+        "ko": "크리에이티브 에이전시 Fluoro©가 바비칸 센터의 16~29세 무료 멤버십 ‘영 바비칸’을 시끄럽고 채도 높은 ‘네오 키치’ 아이덴티티로 다시 만들었다. 메인 영상 ‘바비칸에서의 하루’는 브루탈리즘 건물을 젊은 관객의 놀이터로 보여준다."
+      },
+      "changed": [
+        {
+          "en": "Type: heavy white block lettering inside spiky starburst bubbles, borrowed from old-school sale signage.",
+          "ko": "서체: 옛날 할인 간판에서 빌린, 뾰족한 별 모양 말풍선 속 굵은 흰 블록 글씨."
+        },
+        {
+          "en": "Colour: over-saturated pink, orange, yellow and blue in gradients and stripes.",
+          "ko": "컬러: 과포화된 핑크·오렌지·옐로·블루를 그라데이션과 줄무늬로."
+        },
+        {
+          "en": "The name sits small, in lowercase, at the poster edge — the graphics do the shouting, not the logo.",
+          "ko": "이름은 포스터 가장자리에 작은 소문자로만 둔다. 소리치는 건 로고가 아니라 그래픽이다."
+        },
+        {
+          "en": "Real young visitors photographed around ‘cultural fingerprints’, plus mock cards like ‘film buff’ and ‘art lover’.",
+          "ko": "‘문화적 지문’을 주제로 실제 젊은 관객을 찍었고, ‘영화광’, ‘미술 애호가’ 같은 가짜 회원 카드를 만들었다."
+        },
+        {
+          "en": "The film is shot analogue-style, its soundtrack built from sounds recorded inside the Barbican.",
+          "ko": "영상은 아날로그풍으로 찍었고, 사운드트랙은 바비칸 안에서 녹음한 소리로 만들었다."
+        }
+      ],
+      "notice": {
+        "en": "The bet is that young audiences distrust polish, so the identity deliberately looks cheap in a knowing way. Worth noting how little work the logo does: the system is carried by a borrowed vernacular (sale signage) rather than a mark — a useful option when an institution’s main brand can’t move.",
+        "ko": "젊은 관객은 매끈한 마케팅을 믿지 않는다는 판단 아래, 의도적으로 ‘싸 보이게’ 만들었다. 로고가 거의 일을 하지 않는다는 점이 눈여겨볼 만하다. 시스템을 끌고 가는 건 마크가 아니라 빌려온 생활 언어(할인 간판)다. 모 브랜드를 건드릴 수 없는 기관에서 쓸 만한 선택지다."
+      },
+      "images": [
+        "https://m.itsnicethat.com/original_images/fluoro-young-barnican-graphic-design-itsnicethat-9.png?class=w1080",
+        "https://m.itsnicethat.com/original_images/fluoro-young-barnican-graphic-design-itsnicethat-11.png?class=w1080",
+        "https://m.itsnicethat.com/original_images/fluoro-young-barnican-graphic-design-itsnicethat-5.png?class=w1080",
+        "https://m.itsnicethat.com/original_images/fluoro-young-barnican-graphic-design-itsnicethat-12.png?class=w1080"
+      ],
+      "why": "로고 대신 빌려온 생활 언어(할인 간판)가 시스템을 끌고 가는 사례",
+      "headline": "Fluoro©’s bold refresh of Young Barbican demystifies the brutalist staple and brings audiences closer to culture",
+      "headlineLang": "en"
     },
     {
-     "outlet": "Brand New",
-     "date": "2026-11-30",
-     "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_insomnia_cookies_by_walsh.php",
-     "subscriber": true,
-     "embed": false,
-     "lang": "en"
+      "id": "insomnia-cookies",
+      "region": "global",
+      "kind": "rebrand",
+      "date": "2026-11-30",
+      "title": {
+        "en": "&Walsh turns Insomnia’s moon logo into a photo of a bitten cookie",
+        "ko": "로고를 사진으로 바꾸다: 반쯤 먹은 쿠키가 된 인섬니아의 달"
+      },
+      "thumb": "https://media.creativeboom.com/3399bbe8-20c8-4aaa-9e05-c79f2a9aa7d4/conversions/b5cfbb160c34255a1b2eb1105f7a6293270746d4-medium.webp",
+      "sources": [
+        {
+          "outlet": "Creative Boom",
+          "date": "2026-11-19",
+          "url": "https://www.creativeboom.com/news/walsh-takes-a-bite-out-of-the-moon-for-insomnia-cookies/",
+          "embed": true,
+          "lang": "en"
+        },
+        {
+          "outlet": "Brand New",
+          "date": "2026-11-30",
+          "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_insomnia_cookies_by_walsh.php",
+          "subscriber": true,
+          "embed": false,
+          "lang": "en"
+        },
+        {
+          "outlet": "Dieline",
+          "date": null,
+          "url": "https://thedieline.com/walsh-gives-insomnia-cookies-a-fresh-new-look-that-highlights-what-already-makes-the-brand-great-the-cookies/",
+          "embed": true,
+          "lang": "en"
+        }
+      ],
+      "outletSummary": null,
+      "happened": {
+        "en": "&Walsh refreshed the late-night bakery’s identity around one promise, “Always Warm”. The cookie-moon stays, but the drawn version is replaced by a photograph of a half-eaten chocolate chunk cookie, rolled out across campaigns, digital, print and packaging.",
+        "ko": "&Walsh가 심야 베이커리 인섬니아 쿠키의 아이덴티티를 ‘Always Warm’이라는 약속 하나로 정리했다. 쿠키 달은 유지했지만, 그림 대신 반쯤 먹은 초콜릿 청크 쿠키 사진으로 바꿨고, 캠페인·디지털·인쇄·패키지 전반에 적용했다."
+      },
+      "changed": [
+        {
+          "en": "The moon device becomes a photographic crescent — a bitten cookie.",
+          "ko": "달 모양 장치가 사진으로 된 초승달, 즉 한 입 베어 문 쿠키가 됐다."
+        },
+        {
+          "en": "Rounded, chunky type by Julio Zukerman.",
+          "ko": "훌리오 주커먼이 만든 둥글고 두툼한 서체."
+        },
+        {
+          "en": "Late-night purple with cookie-dough browns.",
+          "ko": "심야의 보라에 쿠키 반죽 같은 브라운."
+        },
+        {
+          "en": "Purple boxes, including pizza-style boxes, carry the moon and stars.",
+          "ko": "피자 박스형을 포함한 보라색 박스에 달과 별을 넣었다."
+        },
+        {
+          "en": "A tiered photo system: mostly warm and appetising, with a few campaigns allowed to go more graphic.",
+          "ko": "사진은 단계별로 운영한다. 대부분은 따뜻하고 먹음직스럽게, 일부 캠페인만 더 그래픽하게."
+        }
+      ],
+      "notice": {
+        "en": "A photographic logo is a real trade-off: instant appetite appeal, but harder at small sizes, in one colour and in emboss. Check how the system falls back when the photo can’t be used — that is where most ‘photo logo’ projects quietly add a drawn secondary mark.",
+        "ko": "사진 로고는 확실한 트레이드오프다. 식욕은 바로 자극하지만, 작은 크기·단색·엠보싱에서는 약하다. 사진을 쓸 수 없을 때 시스템이 어떻게 대체하는지 확인할 필요가 있다. 사진 로고 프로젝트 대부분이 그 자리에 슬쩍 그린 보조 마크를 둔다."
+      },
+      "debate": {
+        "en": "Creative Boom reads the photographic logo as a bold move that suits a simple promise. Brand New’s full review is subscriber-only and is not connected here, so its assessment isn’t summarised.",
+        "ko": "크리에이티브 붐은 사진 로고를 단순한 약속에 어울리는 과감한 선택으로 본다. Brand New 리뷰 본문은 구독자 전용이고 여기에 연결되지 않아, 평가 내용은 요약하지 않았다."
+      },
+      "images": [
+        "https://media.creativeboom.com/3399bbe8-20c8-4aaa-9e05-c79f2a9aa7d4/conversions/b5cfbb160c34255a1b2eb1105f7a6293270746d4-medium.webp",
+        "https://media.creativeboom.com/b0a83434-eede-4a82-ae10-dac2643b81fa/conversions/58b13777996010f8fb5ab99f52aa5a85f78a2c48-medium.webp",
+        "https://media.creativeboom.com/73aa8a3c-571b-498e-b58e-fca5abf39c7e/conversions/c46dd76303895822cff39af005271a636105b865-medium.webp",
+        "https://media.creativeboom.com/485abed7-75ad-49f5-92ca-2dbdfa9cab21/conversions/de2370499ece3b6a5976bb15ae6c46c5e921d8e6-medium.webp",
+        "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/11/insomnia_cookies_logo_before_after.png"
+      ],
+      "why": "사진 로고의 득실 — 식욕은 잡지만 작은 크기·단색에선 약하다",
+      "headline": "&Walsh takes a bite out of the moon for Insomnia Cookies",
+      "headlineLang": "en"
     },
     {
-     "outlet": "Dieline",
-     "date": null,
-     "url": "https://thedieline.com/walsh-gives-insomnia-cookies-a-fresh-new-look-that-highlights-what-already-makes-the-brand-great-the-cookies/",
-     "embed": true,
-     "lang": "en"
+      "id": "hyundai-marine-csr",
+      "region": "kr",
+      "kind": "rebrand",
+      "date": "2026-11-30",
+      "title": {
+        "en": "One ‘H’ grid ties eleven CSR programmes together at Hyundai Marine",
+        "ko": "H 하나에서 출발해 11개 사회공헌 프로그램을 묶다, 현대해상"
+      },
+      "thumb": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/11/27171029/20261127081028-20261127_081028.jpg",
+      "sources": [
+        {
+          "outlet": "Design+",
+          "date": "2026-11-30",
+          "url": "https://design.co.kr/article/183416/",
+          "embed": true,
+          "lang": "ko"
+        }
+      ],
+      "outletSummary": {
+        "outlet": "Design+",
+        "text": "H에서 출발한 CSR 통합 디자인 시스템"
+      },
+      "happened": {
+        "en": "Hyundai Marine’s brand redesign task force and studio FRONT KIT built one visual language for seven children’s programmes and four community programmes, giving its CSR work a single identity while keeping each programme’s purpose distinct.",
+        "ko": "현대해상 브랜드 리디자인 TF와 스튜디오 프론트킷이 아동 프로그램 7개와 지역사회 프로그램 4개를 하나의 시각 언어로 묶었다. CSR 활동 전체에 하나의 정체성을 주면서도 각 프로그램의 목적은 구분되게 했다."
+      },
+      "changed": [
+        {
+          "en": "Children’s programmes: face-based mascots on a shared round-face proportion; head shapes and expressions vary by programme.",
+          "ko": "아동 프로그램: 같은 둥근 얼굴 비례 위에 만든 얼굴형 마스코트. 머리 모양과 표정은 프로그램마다 다르다."
+        },
+        {
+          "en": "Community programmes: symbols on a 1:1 square grid with a shared texture.",
+          "ko": "지역사회 프로그램: 1:1 정사각 그리드 위의 심볼에 공통 텍스처를 입혔다."
+        },
+        {
+          "en": "Wordmarks in Korean and English derived from where the straight and curved strokes of the Hyundai Marine ‘H’ meet, tuned to sit beside the parent wordmark.",
+          "ko": "국·영문 워드마크는 현대해상 H 심볼의 직선과 곡선이 만나는 지점에서 끌어냈고, 모 브랜드 워드마크 옆에 놓일 비례로 조정했다."
+        },
+        {
+          "en": "Colour and motifs flex per programme; the core structure stays fixed.",
+          "ko": "컬러와 모티프는 프로그램별로 바뀌고, 핵심 구조는 고정된다."
+        },
+        {
+          "en": "Rolled out to signature rules, uniforms, stickers, badges, membership cards, posters and certificates.",
+          "ko": "시그니처 규정, 유니폼, 스티커, 배지, 멤버십 카드, 포스터, 수료증에 적용했다."
+        }
+      ],
+      "notice": {
+        "en": "A clean example of a two-family endorsement system: one family built on faces, one on a square grid, both tied back to the parent through a single stroke detail of the ‘H’. Useful reference for any client with many small programmes that must look related but not identical.",
+        "ko": "두 갈래 인증(endorsement) 체계의 깔끔한 예다. 한쪽은 얼굴, 한쪽은 정사각 그리드로 만들고, 둘 다 H의 획 하나로 모 브랜드와 연결했다. 서로 닮았지만 똑같지 않아야 하는 작은 프로그램이 많은 클라이언트에게 좋은 레퍼런스다."
+      },
+      "images": [
+        "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/11/27171029/20261127081028-20261127_081028.jpg"
+      ],
+      "why": "작은 프로그램 11개를 H 획 하나로 묶은 인증 체계 레퍼런스",
+      "headline": "하나의 ‘마음’으로 묶은 사회공헌, 현대해상 CSR 브랜드 리뉴얼",
+      "headlineLang": "ko"
+    },
+    {
+      "id": "polene",
+      "region": "global",
+      "kind": "trend",
+      "date": "2026-11-27",
+      "title": {
+        "en": "Why Polène chose a serif wordmark when luxury defaults to sans capitals",
+        "ko": "럭셔리의 산세리프 대문자 공식 대신, 폴렌은 왜 세리프를 택했나"
+      },
+      "thumb": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/why-violaine-j%C3%A9r%C3%A9my-gave-leather-goods-house-pol%C3%A8ne-a-serif-wordmark/Pole%CC%80ne-Violaine-Je%CC%81re%CC%81my-01.jpg",
+      "sources": [
+        {
+          "outlet": "The Brand Identity",
+          "date": "2026-11-27",
+          "url": "https://the-brandidentity.com/project/why-violaine-jérémy-gave-leather-goods-house-polène-a-serif-wordmark",
+          "embed": false,
+          "lang": "en"
+        }
+      ],
+      "outletSummary": null,
+      "happened": {
+        "en": "Paris duo Violaine & Jérémy redesigned the leather goods house Polène — logo, monogram, pattern, typefaces and colour — ahead of its first jewellery and accessories launch in 2023. In 2024 L Catterton took a minority stake.",
+        "ko": "파리의 듀오 비올렌 & 제레미가 2023년 첫 주얼리·액세서리 출시를 앞두고 가죽 브랜드 폴렌의 로고, 모노그램, 패턴, 서체, 컬러를 다시 디자인했다. 2024년 L 카터턴이 소수 지분을 인수했다."
+      },
+      "changed": [
+        {
+          "en": "Custom uppercase serif lettering replaces the sans capitals common in luxury.",
+          "ko": "럭셔리에서 흔한 산세리프 대문자 대신 맞춤 대문자 세리프 레터링을 썼다."
+        },
+        {
+          "en": "Dozens of drawings to tune proportion, spacing and stroke weight for embossing in leather and engraving in metal hardware at small sizes.",
+          "ko": "작은 크기의 가죽 엠보싱과 금속 장식 각인에 맞도록, 수십 번 그려가며 비례·간격·획 두께를 조정했다."
+        },
+        {
+          "en": "A script ‘P’ monogram with serifs echoing the wordmark softens the formal logo.",
+          "ko": "워드마크와 같은 세리프를 단 필기체 ‘P’ 모노그램으로 딱딱한 로고를 부드럽게 했다."
+        },
+        {
+          "en": "Type: Canela (Light, Thin), Cormorant Garamond Light and Sackers Gothic Medium.",
+          "ko": "서체: Canela(Light, Thin), Cormorant Garamond Light, Sackers Gothic Medium."
+        },
+        {
+          "en": "Leather browns plus sky, grass and terracotta used sparingly; shopfronts vary but the lettering never does.",
+          "ko": "가죽 브라운에 하늘·풀·테라코타를 아껴 썼다. 매장 외관은 제각각이어도 레터링은 절대 바뀌지 않는다."
+        }
+      ],
+      "notice": {
+        "en": "The interesting decision is production-led: the wordmark was drawn for emboss and engraving first, screen second. When the logo’s main life is pressed into material, stroke contrast and counters need testing at the smallest physical size before any brand presentation.",
+        "ko": "흥미로운 건 생산이 결정을 이끌었다는 점이다. 워드마크를 화면보다 엠보싱과 각인을 먼저 생각하고 그렸다. 로고가 주로 소재에 눌려 쓰인다면, 브랜드 발표 전에 획 대비와 속공간을 가장 작은 실물 크기에서 먼저 검증해야 한다."
+      },
+      "images": [
+        "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/why-violaine-j%C3%A9r%C3%A9my-gave-leather-goods-house-pol%C3%A8ne-a-serif-wordmark/Pole%CC%80ne-Violaine-Je%CC%81re%CC%81my-01.jpg"
+      ],
+      "why": "엠보싱·각인을 먼저 생각하고 그린 워드마크 — 실물 크기 검증의 중요성",
+      "headline": "Why Violaine & Jérémy gave leather goods house Polène a serif wordmark",
+      "headlineLang": "en"
+    },
+    {
+      "id": "carling",
+      "region": "global",
+      "kind": "rebrand",
+      "date": "2026-11-25",
+      "title": {
+        "en": "BrandOpus gives Carling a football-shirt crest",
+        "ko": "축구 엠블럼 문법을 빌린 칼링의 새 배지"
+      },
+      "thumb": "https://media.creativeboom.com/f6aa6eac-7dda-41b3-997d-a41dcdf1e682/conversions/de97a73f620dcebf314348496caa0af8558efc08-medium.webp",
+      "sources": [
+        {
+          "outlet": "Creative Boom",
+          "date": "2026-11-25",
+          "url": "https://www.creativeboom.com/news/carlings-new-identity-is-a-badge-of-belonging-inspired-by-football-clubs/",
+          "embed": true,
+          "lang": "en"
+        }
+      ],
+      "outletSummary": null,
+      "happened": {
+        "en": "BrandOpus refreshed Carling around a football-style badge, rolling out across supermarkets, convenience stores, pubs and bars, to reinforce ‘bringing mates together’ and the brand’s Burton brewing heritage.",
+        "ko": "브랜드오퍼스가 축구 엠블럼 형태의 배지를 중심으로 칼링을 리프레시했다. 마트·편의점·펍·바 전반에 적용하며 ‘친구들을 모으는 맥주’라는 목적과 버턴 양조 유산을 강조한다."
+      },
+      "changed": [
+        {
+          "en": "Crest modelled on shirt badges: the historic Carling Brewery and Burton Bridge framed by barley, with a Black Label banner across the middle.",
+          "ko": "유니폼 배지를 본뜬 문장(紋章): 옛 칼링 양조장과 버턴 다리를 보리 이삭으로 감싸고, 가운데에 블랙 라벨 띠를 둘렀다."
+        },
+        {
+          "en": "“The Carling Brewery” and “Burton-upon-Trent” run around the badge edge.",
+          "ko": "배지 가장자리를 따라 ‘The Carling Brewery’와 ‘Burton-upon-Trent’가 돈다."
+        },
+        {
+          "en": "Founder Thomas Carling’s signature on can and glass; the pint glass adds embossed Burton lettering near the base.",
+          "ko": "캔과 잔에 창업자 토머스 칼링의 서명을 넣었고, 파인트 잔 아랫부분에는 버턴 글자를 양각했다."
+        },
+        {
+          "en": "Murals and stadium assets adapt to each club’s colours.",
+          "ko": "벽화와 경기장 에셋은 구단마다 그 팀의 컬러에 맞춘다."
+        }
+      ],
+      "notice": {
+        "en": "Borrowing a category’s visual grammar (club crests) instead of beer codes lets the badge flex per club without losing ownership. The risk is generic heraldry — the specific landmarks (brewery, bridge) are what keep it Carling’s.",
+        "ko": "맥주의 문법 대신 다른 분야의 시각 문법(구단 엠블럼)을 빌려서, 브랜드 소유권을 잃지 않고 구단마다 변형할 수 있게 했다. 위험은 흔한 문장 디자인이 되는 것인데, 양조장과 다리라는 구체적인 지명이 칼링만의 것으로 지켜준다."
+      },
+      "images": [
+        "https://media.creativeboom.com/f6aa6eac-7dda-41b3-997d-a41dcdf1e682/conversions/de97a73f620dcebf314348496caa0af8558efc08-medium.webp",
+        "https://media.creativeboom.com/2f24d3a9-db8c-4681-81a9-8cb7cfe7c027/conversions/15f320e3888d27aff4754b7485c444d205528723-medium.webp",
+        "https://media.creativeboom.com/916a5cc0-4c58-412a-8547-ecdfca80fcae/conversions/e135487862b0004e83b6b0b9e8eef04d2cf6cdd7-medium.webp",
+        "https://media.creativeboom.com/0c5ae3fa-201a-4d30-a0d0-302ea835d1ad/conversions/4e8469c884d8da977beede0f9f1f582f33ed10ea-medium.webp"
+      ],
+      "why": "다른 분야 문법(구단 엠블럼)을 빌려 브랜드를 지키면서 변형하는 법",
+      "headline": "Carling’s new identity is a badge of belonging inspired by its football ties",
+      "headlineLang": "en"
+    },
+    {
+      "id": "visa",
+      "region": "global",
+      "kind": "rebrand",
+      "date": "2026-11-24",
+      "title": {
+        "en": "Base Design found Visa’s new symbol inside the wordmark it didn’t touch",
+        "ko": "Visa는 워드마크를 건드리지 않고, 그 안에서 새 심볼을 꺼냈다"
+      },
+      "thumb": "https://m.itsnicethat.com/original_images/16_PRESS_Visa.jpg?class=w1080",
+      "sources": [
+        {
+          "outlet": "It’s Nice That",
+          "date": "2026-11-24",
+          "url": "https://www.itsnicethat.com/articles/base-design-visa-brand-refresh-graphic-design-project-241126",
+          "embed": true,
+          "lang": "en"
+        },
+        {
+          "outlet": "Creative Boom",
+          "date": "2026-11-24",
+          "url": "https://www.creativeboom.com/news/visa-has-a-new-look-by-base-design-so-whats-actually-changed/",
+          "embed": true,
+          "lang": "en"
+        }
+      ],
+      "outletSummary": {
+        "outlet": "Creative Boom",
+        "text": "Base Design has refreshed Visa without touching the famous wordmark."
+      },
+      "happened": {
+        "en": "After nearly two years, Base Design refreshed Visa’s global identity with a standalone ‘V’ symbol, a horizontal graphic system and a bespoke typeface made with Displaay. The goal: more noticeable and appealing to younger audiences without losing trust.",
+        "ko": "베이스 디자인이 약 2년에 걸쳐 Visa의 글로벌 아이덴티티를 리프레시했다. 독립 ‘V’ 심볼, 가로형 그래픽 시스템, Displaay와 만든 전용 서체가 핵심이다. 신뢰는 지키면서 더 눈에 띄고 젊은 층에게 매력적으로 보이는 것이 목표였다."
+      },
+      "changed": [
+        {
+          "en": "A standalone V keeps the wingtip from the wordmark; it replaces the 2021 tricolour flag symbol and is meant mainly for app icons, motion and some cards.",
+          "ko": "독립 V 심볼은 워드마크의 윙팁을 그대로 가져왔다. 2021년의 삼색 깃발 심볼을 대체하며, 주로 앱 아이콘·모션·일부 카드에 쓴다."
+        },
+        {
+          "en": "Visa Sans: six weights with italics, 115 languages, narrow proportions and angles from the logo — its own V drops the wingtip.",
+          "ko": "Visa Sans: 6가지 굵기와 이탤릭, 115개 언어 지원. 로고에서 온 좁은 비례와 기울기를 쓰지만, 서체의 V에는 윙팁을 넣지 않았다."
+        },
+        {
+          "en": "A ‘progress bar’ device, from the blue and gold bands of older logos, always moves left to right and can crop the wordmark at its edge.",
+          "ko": "옛 로고의 파랑·금색 띠에서 온 ‘프로그레스 바’는 항상 왼쪽에서 오른쪽으로 움직이고, 가장자리에서 워드마크를 잘라내기도 한다."
+        },
+        {
+          "en": "Tiered use: restrained for banking partners and Visa Infinite (an elevated line), more colour and motion for social; a transparent bar for B2B.",
+          "ko": "사용 단계를 나눴다. 금융 파트너와 Visa Infinite는 절제(고급스러운 선), 소셜은 컬러와 모션을 더하고, B2B에서는 투명한 바를 쓴다."
+        },
+        {
+          "en": "Blue and yellow unchanged with new supporting colours; a new transaction sound, ‘the ding’.",
+          "ko": "파랑과 노랑은 그대로 두고 보조색을 추가했다. 결제 성공 시 새 사운드 ‘딩’을 넣었다."
+        }
+      ],
+      "notice": {
+        "en": "A textbook ‘mine the archive’ refresh: every new asset (V, bar, type angle) is extracted from existing equity, so the change reads as continuity. The deliberate inconsistency — Visa Sans’s V has no wingtip — keeps the symbol special. Worth copying when a client’s wordmark is untouchable.",
+        "ko": "‘아카이브에서 캐내는’ 리프레시의 교과서다. V, 바, 서체 각도 등 새 자산이 모두 기존 자산에서 나와서 변화가 연속으로 읽힌다. 서체 V에 윙팁을 일부러 빼서 심볼을 특별하게 남긴 점도 눈여겨볼 만하다. 워드마크를 건드릴 수 없는 클라이언트에게 그대로 참고할 만하다."
+      },
+      "debate": {
+        "en": "It’s Nice That frames Visa’s challenge as relevance rather than recognition, and quotes the designers avoiding trendy colour so the brand doesn’t look like it’s trying too hard. Creative Boom agrees it’s clever use of Visa’s own archive, but notes the changes are so subtle most people won’t notice — which it suggests is the point.",
+        "ko": "잇츠 나이스 댓은 Visa의 과제를 ‘인지도’가 아니라 ‘시의성’으로 보고, 애쓰는 것처럼 보이지 않으려고 유행색을 피했다는 디자이너의 말을 전한다. 크리에이티브 붐도 아카이브를 영리하게 썼다고 보지만, 변화가 너무 미묘해 대부분은 알아채지 못할 것이고 그게 바로 의도일 거라고 짚는다."
+      },
+      "images": [
+        "https://m.itsnicethat.com/original_images/16_PRESS_Visa.jpg?class=w1080",
+        "https://m.itsnicethat.com/original_images/09_PRESS_Visa_STATIC_ALT.png?class=w1080",
+        "https://m.itsnicethat.com/original_images/Visa_BaseNYC_2026_Typography-4.png?class=w1080",
+        "https://m.itsnicethat.com/original_images/06_PRESS_Visa.png?class=w1080",
+        "https://m.itsnicethat.com/original_images/01_PRESS_Visa.png?class=w1080"
+      ],
+      "why": "워드마크는 그대로, 새 자산은 모두 기존 자산에서 캐낸 리프레시 교과서",
+      "headline": "To V or not to V? Base Design refreshes Visa’s global identity with new symbol and typeface",
+      "headlineLang": "en"
+    },
+    {
+      "id": "zero-verve",
+      "region": "global",
+      "kind": "trend",
+      "date": "2026-11-24",
+      "title": {
+        "en": "How Verve stepped out of the dark-mode AI look for Zero",
+        "ko": "비슷해 보이는 AI 브랜드들 사이에서, Zero는 다크 모드를 버렸다"
+      },
+      "thumb": "https://media.creativeboom.com/71373e03-610f-44a4-bf7b-507b07366b0f/conversions/1e2a4b6d2fb84495aff5e11c5c54b0610bbdacc0-medium.webp",
+      "sources": [
+        {
+          "outlet": "Creative Boom",
+          "date": "2026-11-24",
+          "url": "https://www.creativeboom.com/news/whats-the-answer-to-a-sea-of-lookalike-ai-brands-a-fossilised-typewriter-a-flight-delay-and-some-hand-drawn-cave-art-of-course/",
+          "embed": true,
+          "lang": "en"
+        }
+      ],
+      "outletSummary": {
+        "outlet": "Creative Boom",
+        "text": "Amsterdam agency Verve finds a refreshingly different way to brand Helsinki startup Zero."
+      },
+      "happened": {
+        "en": "Amsterdam agency Verve rebranded Zero, a Helsinki AI-native CRM. The idea came from a fossilised typewriter seen at an Amos Rex exhibition during a flight delay: Zero is framed as an extinction event, legacy CRM as Stone Age relics.",
+        "ko": "암스테르담 에이전시 버브가 헬싱키의 AI 기반 CRM 스타트업 Zero를 리브랜딩했다. 비행 지연 중 아모스 렉스 전시에서 본 화석 타자기가 출발점이었다. Zero를 ‘대멸종 사건’으로, 기존 CRM을 석기시대 유물로 그렸다."
+      },
+      "changed": [
+        {
+          "en": "Keeps Zero’s yellow — owned by no competitor — with oxblood and soft blue instead of the dark-mode look of AI rivals.",
+          "ko": "경쟁사 누구도 쓰지 않는 Zero의 옐로를 지키고, AI 경쟁사들의 다크 모드 대신 옥스블러드와 연한 블루를 짝지었다."
+        },
+        {
+          "en": "Type: Install by Calame.Bureau.",
+          "ko": "서체: Calame.Bureau의 Install."
+        },
+        {
+          "en": "Kevin Lebon hand-drew Neolithic landscapes, cave drawings and fossil tools; Figma Weave then generated more scenes in the same art direction.",
+          "ko": "케빈 르봉이 신석기 풍경, 동굴 벽화, 화석 도구를 손으로 그렸고, 이후 Figma Weave로 같은 아트 디렉션의 장면을 더 생성했다."
+        },
+        {
+          "en": "Character ‘Zorb’: a glowing object with a dot-matrix face that shows moods through cave-inscription force fields.",
+          "ko": "캐릭터 ‘조브’: 도트 매트릭스 얼굴을 한 빛나는 물체로, 동굴 문자 같은 역장으로 감정을 표현한다."
+        },
+        {
+          "en": "Campaign line: “Make CRM history”.",
+          "ko": "캠페인 문구: ‘Make CRM history’."
+        }
+      ],
+      "notice": {
+        "en": "Two transferable moves: pick the colour the category avoids (warm yellow vs. dark mode), and anchor the look in a hand-made source before using AI to scale it, so generated assets inherit a human style rather than the tool’s default.",
+        "ko": "가져다 쓸 수 있는 선택이 두 가지다. 업계가 피하는 색을 고를 것(다크 모드 대신 따뜻한 옐로), 그리고 손으로 만든 원본으로 스타일을 먼저 정한 뒤 AI로 확장할 것. 그래야 생성된 에셋이 도구의 기본값이 아닌 사람의 스타일을 물려받는다."
+      },
+      "images": [
+        "https://media.creativeboom.com/71373e03-610f-44a4-bf7b-507b07366b0f/conversions/1e2a4b6d2fb84495aff5e11c5c54b0610bbdacc0-medium.webp",
+        "https://media.creativeboom.com/01798636-dc36-4d03-b002-b36da2a76fdc/conversions/b71bf05a12e63dd5cf7c46657c953728128c4129-medium.webp",
+        "https://media.creativeboom.com/20763915-3df7-41e7-963a-e44d86b3d7b7/conversions/0312dec59a330a9a01e8a8851e1b708b8d18cca5-medium.webp",
+        "https://media.creativeboom.com/ac96b18e-0163-4111-af36-4f4553fb2e1e/conversions/5896eb6b12aed6664f49430e2b3578836962f0d8-medium.webp",
+        "https://media.creativeboom.com/d355dcde-7dfa-4311-b282-7c9a257729ff/conversions/42bf54b935d184a393ec90d6c1322d5baf371b97-medium.webp"
+      ],
+      "why": "AI 브랜드의 다크 모드 공식을 피하고, 손 원본으로 스타일을 먼저 정한 방법",
+      "headline": "What’s the answer to a sea of lookalike AI brands? A fossilised typewriter, a flight delay and hand-drawn cave art",
+      "headlineLang": "en"
+    },
+    {
+      "id": "naver-membership",
+      "region": "kr",
+      "kind": "rebrand",
+      "date": "2026-11-24",
+      "title": {
+        "en": "Naver drops the plus and goes all green",
+        "ko": "네이버 멤버십, 플러스를 빼고 초록으로 통일"
+      },
+      "thumb": "https://designcompass.org/wp-content/uploads/2026/11/Naver-Drops-the-Plus-1-web-thumbnail-819x1024.jpg",
+      "sources": [
+        {
+          "outlet": "Design Compass",
+          "date": "2026-11-24",
+          "url": "https://designcompass.org/2026/11/24/naver-membership-logo-redesign/",
+          "embed": true,
+          "lang": "ko"
+        }
+      ],
+      "outletSummary": null,
+      "happened": {
+        "en": "From 1 December, ‘Naver Plus Membership’ becomes ‘Naver Membership’, dropping the plus from name and logo. New logos were posted in Naver’s help centre on 17 November; no designer is named. Fees and benefits are unchanged.",
+        "ko": "12월 1일부터 ‘네이버플러스 멤버십’이 ‘네이버 멤버십’으로 바뀌며, 이름과 로고에서 플러스가 빠진다. 새 로고는 11월 17일 고객센터에 먼저 공개됐고, 디자이너는 밝혀지지 않았다. 요금과 혜택은 그대로다."
+      },
+      "changed": [
+        {
+          "en": "The three-segment badge is replaced by a green N outside the badge, next to ‘멤버십’ on light green.",
+          "ko": "세 칸짜리 배지 대신, 연한 초록 바탕에 배지 밖으로 나온 초록 N과 ‘멤버십’을 나란히 놓았다."
+        },
+        {
+          "en": "Green, sky blue and blue unify into one green; benefit logos move from purple badges to dark green type.",
+          "ko": "초록·하늘·파랑을 초록 하나로 통일했고, 혜택 로고는 보라 배지에서 짙은 초록 글자로 바뀌었다."
+        },
+        {
+          "en": "Each benefit name is set large under a small membership logo; ‘Super Special Offer’ becomes ‘Membership Super Discount’.",
+          "ko": "혜택마다 작은 멤버십 로고 아래 혜택명을 크게 쓴다. ‘슈퍼 특가’는 ‘멤버십 슈퍼 할인’으로 바뀌었다."
+        }
+      ],
+      "notice": {
+        "en": "A naming fix doing brand-architecture work: removing ‘plus’ moves the subscription from a sub-brand to a plain descriptor under the master brand, and the benefit names now carry the hierarchy. Watch whether partner benefits keep their own colours over time.",
+        "ko": "이름 정리가 브랜드 아키텍처 역할을 한다. ‘플러스’를 빼면서 구독 서비스가 서브 브랜드에서 마스터 브랜드 아래의 설명어로 내려왔고, 위계는 혜택명이 맡는다. 제휴 혜택들이 앞으로도 자기 색을 지킬지 지켜볼 만하다."
+      },
+      "images": [
+        "https://designcompass.org/wp-content/uploads/2026/11/Naver-Drops-the-Plus-1-web-thumbnail-819x1024.jpg",
+        "https://designcompass.org/wp-content/uploads/2026/11/Naver-Drops-the-Plus-3-scaled.jpg",
+        "https://designcompass.org/wp-content/uploads/2026/11/Naver-Drops-the-Plus-4-scaled.jpg"
+      ],
+      "why": "이름에서 ‘플러스’를 뺀 것만으로 브랜드 위계가 정리된 사례",
+      "headline": "네이버 멤버십, 로고에서 플러스를 빼고 초록색으로 통일",
+      "headlineLang": "ko"
+    },
+    {
+      "id": "nubank-nusans",
+      "region": "kr",
+      "kind": "rebrand",
+      "date": "2026-11-24",
+      "project": "koto-nubank",
+      "title": {
+        "en": "Koto stretches the curve of ‘nu’ into a 32-style typeface",
+        "ko": "로고의 두 글자에서 32가지 서체를 만든 누뱅크"
+      },
+      "thumb": "https://designcompass.org/wp-content/uploads/2026/11/Nubank-From-Logo-to-Type-2-web-thumbnail-819x1024.jpg",
+      "sources": [
+        {
+          "outlet": "Design Compass",
+          "date": "2026-11-24",
+          "url": "https://designcompass.org/2026/11/24/nubank-rebrand-nu-sans/",
+          "embed": true,
+          "lang": "ko"
+        }
+      ],
+      "outletSummary": null,
+      "happened": {
+        "en": "Design Compass covers Koto New York’s rebrand of Brazilian digital bank Nubank, which aims to make personal, teen and business products read as one brand. Nu Sans arrived in March 2026 and the full design launched on 10 June.",
+        "ko": "디자인 나침반이 코토 뉴욕팀의 누뱅크 리브랜딩을 다뤘다. 개인·10대·사업자 상품이 하나의 브랜드로 읽히게 하는 것이 목표다. 전용 서체 Nu Sans는 2026년 3월, 전체 디자인은 6월 10일 공개됐다."
+      },
+      "changed": [
+        {
+          "en": "The interlocking curve of ‘n’ and ‘u’ is extended across 32 weights and widths over 14 months.",
+          "ko": "n과 u가 맞물리는 곡선을 14개월에 걸쳐 굵기·폭 32종으로 확장했다."
+        },
+        {
+          "en": "Display for ads and headlines, Text for transaction history and long notices; tabular figures keep amounts aligned.",
+          "ko": "광고·제목용 디스플레이와 거래 내역·긴 공지용 텍스트를 나눴고, 고정폭 숫자로 금액을 정렬했다."
+        },
+        {
+          "en": "White ‘nu’ in a purple square as default, for partner screens Nubank can’t control.",
+          "ko": "배경을 통제할 수 없는 제휴 화면을 위해, 보라 사각형 속 흰 ‘nu’를 기본 로고로 삼았다."
+        },
+        {
+          "en": "Ultravioleta: deep purple with brown and sand, heavier strokes, more white space — same typeface.",
+          "ko": "울트라비올레타: 같은 서체를 쓰되, 딥 퍼플에 브라운·샌드, 더 굵은 획과 넓은 여백으로 구분한다."
+        }
+      ],
+      "notice": {
+        "en": "One logo detail becomes the whole type system — and that system, not colour, is what lets very different products still read as one bank. Also note the published-vs-reported gap: launched in June, covered here in late November.",
+        "ko": "로고의 작은 디테일 하나가 서체 시스템 전체가 됐다. 서로 아주 다른 상품을 한 은행으로 읽히게 하는 건 컬러가 아니라 이 서체 시스템이다. 공개(6월)와 보도(11월 말) 사이의 시차도 참고."
+      },
+      "images": [
+        "https://designcompass.org/wp-content/uploads/2026/11/Nubank-From-Logo-to-Type-2-web-thumbnail-819x1024.jpg"
+      ],
+      "why": "로고의 작은 곡선 하나가 서체 시스템 전체로 확장된 과정",
+      "headline": "누뱅크, 로고의 두 글자로 전용 서체를 만들다",
+      "headlineLang": "ko"
+    },
+    {
+      "id": "makers-mark",
+      "region": "global",
+      "kind": "rebrand",
+      "date": "2026-11-20",
+      "title": {
+        "en": "Turner Duckworth swaps a drawn drip for marks pressed in real wax",
+        "ko": "그린 왁스 대신 진짜 왁스로 찍은 마크, 메이커스 마크"
+      },
+      "thumb": "https://media.creativeboom.com/65f8dd88-f665-4abf-95d5-848b03d684fd/conversions/0ef587610e5bdbb9f78a89327392488f0b39a74d-medium.webp",
+      "sources": [
+        {
+          "outlet": "Creative Boom",
+          "date": "2026-11-19",
+          "url": "https://www.creativeboom.com/news/turner-duckworth-dips-makers-marks-new-identity-in-red-wax/",
+          "embed": true,
+          "lang": "en"
+        },
+        {
+          "outlet": "Dieline",
+          "date": null,
+          "url": "https://thedieline.com/turner-duckworth-londons-makers-mark-update-celebrates-the-brands-wax-dipped-handmade-tradition/",
+          "embed": true,
+          "lang": "en"
+        },
+        {
+          "outlet": "Design Compass",
+          "date": "2026-11-20",
+          "url": "https://designcompass.org/2026/11/20/makers-mark-red-wax-brand-identity/",
+          "embed": true,
+          "lang": "ko"
+        }
+      ],
+      "outletSummary": null,
+      "happened": {
+        "en": "Turner Duckworth London created a new global identity for Maker’s Mark, launched 17 November. Its graphic marks were made by dipping and pressing wheat stalks, oak rings and plants from Star Hill Farm into red wax — replacing the drawn drip the same agency introduced in 2021.",
+        "ko": "터너 덕워스 런던이 메이커스 마크의 새 글로벌 아이덴티티를 11월 17일 공개했다. 그래픽 마크는 스타 힐 농장의 밀 줄기, 참나무 나이테, 식물을 붉은 왁스에 담그고 눌러서 만들었다. 같은 에이전시가 2021년에 그린 왁스 방울 그래픽을 대체한다."
+      },
+      "changed": [
+        {
+          "en": "Real wax-pressed marks replace an illustrated drip.",
+          "ko": "그림으로 그린 왁스 방울 대신 실제 왁스로 찍은 마크를 쓴다."
+        },
+        {
+          "en": "Custom typography based on co-founder Margie Samuels’ handwriting.",
+          "ko": "공동 창업자 마지 새뮤얼스의 손글씨를 바탕으로 한 전용 타이포그래피."
+        },
+        {
+          "en": "New photography and an updated palette, rolling out across digital, social, advertising, retail and events in the US, China, Australia and the UK.",
+          "ko": "새 사진과 업데이트된 팔레트를 미국·중국·호주·영국의 디지털, 소셜, 광고, 매장, 이벤트에 적용 중이다."
+        }
+      ],
+      "notice": {
+        "en": "The packaging ritual (hand-dipping each bottle) becomes the method for making the graphics — so the identity is literally produced by the brand’s signature asset. Coverage doesn’t show how the marks sit on the bottle itself; check the label system before citing it as a packaging reference.",
+        "ko": "병을 하나하나 손으로 담그는 포장 의식이 그래픽을 만드는 방법이 됐다. 아이덴티티를 브랜드의 대표 자산이 직접 만들어낸 셈이다. 다만 보도에는 이 마크가 병 위에 어떻게 놓이는지 나오지 않으니, 패키지 레퍼런스로 쓰기 전에 라벨 체계를 확인할 필요가 있다."
+      },
+      "debate": {
+        "en": "Creative Boom reads it as the natural next step from the 2021 drip — the brand now uses the real thing. Design Compass (Korean) frames it the same way: the bottle-top wax extended into a full graphic system. No outlet raised criticism.",
+        "ko": "크리에이티브 붐은 2021년 왁스 방울에서 이어지는 자연스러운 다음 단계, 즉 이제 ‘진짜’를 쓰게 됐다고 본다. 디자인 나침반도 병목의 왁스를 그래픽 시스템으로 확장했다는 같은 관점이다. 비판적 시각을 낸 매체는 없었다."
+      },
+      "images": [
+        "https://media.creativeboom.com/65f8dd88-f665-4abf-95d5-848b03d684fd/conversions/0ef587610e5bdbb9f78a89327392488f0b39a74d-medium.webp",
+        "https://media.creativeboom.com/5dd95288-2e3c-488a-886b-3a3b9ade0dad/conversions/ea9cd8a6eadc0edab8db975a313e0479555e4266-medium.webp",
+        "https://media.creativeboom.com/01427703-2c5d-434b-a270-ddaad20b3ce8/conversions/86dfb5ad04afe46b0c323599fc87a57c64c94c7e-medium.webp",
+        "https://media.creativeboom.com/f29240bf-ce90-4613-a1f7-1e5d199a5f2d/conversions/7e0a21298f0387acf8c9eba7a1d963b9810da0e9-medium.webp",
+        "https://media.creativeboom.com/8864c282-2825-4a3d-83f4-c0eab09f93f3/conversions/db4d4ee72739e2b3fdd00e93d32e29541ea5179c-medium.webp"
+      ],
+      "why": "포장 의식(손으로 담그는 왁스)이 그래픽 제작 방법이 된 사례",
+      "headline": "Turner Duckworth dips Maker’s Mark’s new identity in red wax",
+      "headlineLang": "en"
     }
-   ],
-   "outletSummary": null,
-   "happened": {
-    "en": "&Walsh refreshed the late-night bakery’s identity around one promise, “Always Warm”. The cookie-moon stays, but the drawn version is replaced by a photograph of a half-eaten chocolate chunk cookie, rolled out across campaigns, digital, print and packaging.",
-    "ko": "&Walsh가 심야 베이커리 인섬니아 쿠키의 아이덴티티를 ‘Always Warm’이라는 약속 하나로 정리했다. 쿠키 달은 유지했지만, 그림 대신 반쯤 먹은 초콜릿 청크 쿠키 사진으로 바꿨고, 캠페인·디지털·인쇄·패키지 전반에 적용했다."
-   },
-   "changed": [
-    {
-     "en": "The moon device becomes a photographic crescent — a bitten cookie.",
-     "ko": "달 모양 장치가 사진으로 된 초승달, 즉 한 입 베어 문 쿠키가 됐다."
-    },
-    {
-     "en": "Rounded, chunky type by Julio Zukerman.",
-     "ko": "훌리오 주커먼이 만든 둥글고 두툼한 서체."
-    },
-    {
-     "en": "Late-night purple with cookie-dough browns.",
-     "ko": "심야의 보라에 쿠키 반죽 같은 브라운."
-    },
-    {
-     "en": "Purple boxes, including pizza-style boxes, carry the moon and stars.",
-     "ko": "피자 박스형을 포함한 보라색 박스에 달과 별을 넣었다."
-    },
-    {
-     "en": "A tiered photo system: mostly warm and appetising, with a few campaigns allowed to go more graphic.",
-     "ko": "사진은 단계별로 운영한다. 대부분은 따뜻하고 먹음직스럽게, 일부 캠페인만 더 그래픽하게."
-    }
-   ],
-   "notice": {
-    "en": "A photographic logo is a real trade-off: instant appetite appeal, but harder at small sizes, in one colour and in emboss. Check how the system falls back when the photo can’t be used — that is where most ‘photo logo’ projects quietly add a drawn secondary mark.",
-    "ko": "사진 로고는 확실한 트레이드오프다. 식욕은 바로 자극하지만, 작은 크기·단색·엠보싱에서는 약하다. 사진을 쓸 수 없을 때 시스템이 어떻게 대체하는지 확인할 필요가 있다. 사진 로고 프로젝트 대부분이 그 자리에 슬쩍 그린 보조 마크를 둔다."
-   },
-   "debate": {
-    "en": "Creative Boom reads the photographic logo as a bold move that suits a simple promise. Brand New’s full review is subscriber-only and is not connected here, so its assessment isn’t summarised.",
-    "ko": "크리에이티브 붐은 사진 로고를 단순한 약속에 어울리는 과감한 선택으로 본다. Brand New 리뷰 본문은 구독자 전용이고 여기에 연결되지 않아, 평가 내용은 요약하지 않았다."
-   },
-   "images": [
-    "https://media.creativeboom.com/3399bbe8-20c8-4aaa-9e05-c79f2a9aa7d4/conversions/b5cfbb160c34255a1b2eb1105f7a6293270746d4-medium.webp",
-    "https://media.creativeboom.com/b0a83434-eede-4a82-ae10-dac2643b81fa/conversions/58b13777996010f8fb5ab99f52aa5a85f78a2c48-medium.webp",
-    "https://media.creativeboom.com/73aa8a3c-571b-498e-b58e-fca5abf39c7e/conversions/c46dd76303895822cff39af005271a636105b865-medium.webp",
-    "https://media.creativeboom.com/485abed7-75ad-49f5-92ca-2dbdfa9cab21/conversions/de2370499ece3b6a5976bb15ae6c46c5e921d8e6-medium.webp",
-    "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/11/insomnia_cookies_logo_before_after.png"
-   ]
-  },
-  {
-   "id": "hyundai-marine-csr",
-   "region": "kr",
-   "kind": "rebrand",
-   "date": "2026-11-30",
-   "title": {
-    "en": "One ‘H’ grid ties eleven CSR programmes together at Hyundai Marine",
-    "ko": "H 하나에서 출발해 11개 사회공헌 프로그램을 묶다, 현대해상"
-   },
-   "thumb": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/11/27171029/20261127081028-20261127_081028.jpg",
-   "sources": [
-    {
-     "outlet": "Design+",
-     "date": "2026-11-30",
-     "url": "https://design.co.kr/article/183416/",
-     "embed": true,
-     "lang": "ko"
-    }
-   ],
-   "outletSummary": {
-    "outlet": "Design+",
-    "text": "H에서 출발한 CSR 통합 디자인 시스템"
-   },
-   "happened": {
-    "en": "Hyundai Marine’s brand redesign task force and studio FRONT KIT built one visual language for seven children’s programmes and four community programmes, giving its CSR work a single identity while keeping each programme’s purpose distinct.",
-    "ko": "현대해상 브랜드 리디자인 TF와 스튜디오 프론트킷이 아동 프로그램 7개와 지역사회 프로그램 4개를 하나의 시각 언어로 묶었다. CSR 활동 전체에 하나의 정체성을 주면서도 각 프로그램의 목적은 구분되게 했다."
-   },
-   "changed": [
-    {
-     "en": "Children’s programmes: face-based mascots on a shared round-face proportion; head shapes and expressions vary by programme.",
-     "ko": "아동 프로그램: 같은 둥근 얼굴 비례 위에 만든 얼굴형 마스코트. 머리 모양과 표정은 프로그램마다 다르다."
-    },
-    {
-     "en": "Community programmes: symbols on a 1:1 square grid with a shared texture.",
-     "ko": "지역사회 프로그램: 1:1 정사각 그리드 위의 심볼에 공통 텍스처를 입혔다."
-    },
-    {
-     "en": "Wordmarks in Korean and English derived from where the straight and curved strokes of the Hyundai Marine ‘H’ meet, tuned to sit beside the parent wordmark.",
-     "ko": "국·영문 워드마크는 현대해상 H 심볼의 직선과 곡선이 만나는 지점에서 끌어냈고, 모 브랜드 워드마크 옆에 놓일 비례로 조정했다."
-    },
-    {
-     "en": "Colour and motifs flex per programme; the core structure stays fixed.",
-     "ko": "컬러와 모티프는 프로그램별로 바뀌고, 핵심 구조는 고정된다."
-    },
-    {
-     "en": "Rolled out to signature rules, uniforms, stickers, badges, membership cards, posters and certificates.",
-     "ko": "시그니처 규정, 유니폼, 스티커, 배지, 멤버십 카드, 포스터, 수료증에 적용했다."
-    }
-   ],
-   "notice": {
-    "en": "A clean example of a two-family endorsement system: one family built on faces, one on a square grid, both tied back to the parent through a single stroke detail of the ‘H’. Useful reference for any client with many small programmes that must look related but not identical.",
-    "ko": "두 갈래 인증(endorsement) 체계의 깔끔한 예다. 한쪽은 얼굴, 한쪽은 정사각 그리드로 만들고, 둘 다 H의 획 하나로 모 브랜드와 연결했다. 서로 닮았지만 똑같지 않아야 하는 작은 프로그램이 많은 클라이언트에게 좋은 레퍼런스다."
-   },
-   "images": [
-    "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/11/27171029/20261127081028-20261127_081028.jpg"
-   ]
-  },
-  {
-   "id": "polene",
-   "region": "global",
-   "kind": "trend",
-   "date": "2026-11-27",
-   "title": {
-    "en": "Why Polène chose a serif wordmark when luxury defaults to sans capitals",
-    "ko": "럭셔리의 산세리프 대문자 공식 대신, 폴렌은 왜 세리프를 택했나"
-   },
-   "thumb": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/why-violaine-j%C3%A9r%C3%A9my-gave-leather-goods-house-pol%C3%A8ne-a-serif-wordmark/Pole%CC%80ne-Violaine-Je%CC%81re%CC%81my-01.jpg",
-   "sources": [
-    {
-     "outlet": "The Brand Identity",
-     "date": "2026-11-27",
-     "url": "https://the-brandidentity.com/project/why-violaine-jérémy-gave-leather-goods-house-polène-a-serif-wordmark",
-     "embed": false,
-     "lang": "en"
-    }
-   ],
-   "outletSummary": null,
-   "happened": {
-    "en": "Paris duo Violaine & Jérémy redesigned the leather goods house Polène — logo, monogram, pattern, typefaces and colour — ahead of its first jewellery and accessories launch in 2023. In 2024 L Catterton took a minority stake.",
-    "ko": "파리의 듀오 비올렌 & 제레미가 2023년 첫 주얼리·액세서리 출시를 앞두고 가죽 브랜드 폴렌의 로고, 모노그램, 패턴, 서체, 컬러를 다시 디자인했다. 2024년 L 카터턴이 소수 지분을 인수했다."
-   },
-   "changed": [
-    {
-     "en": "Custom uppercase serif lettering replaces the sans capitals common in luxury.",
-     "ko": "럭셔리에서 흔한 산세리프 대문자 대신 맞춤 대문자 세리프 레터링을 썼다."
-    },
-    {
-     "en": "Dozens of drawings to tune proportion, spacing and stroke weight for embossing in leather and engraving in metal hardware at small sizes.",
-     "ko": "작은 크기의 가죽 엠보싱과 금속 장식 각인에 맞도록, 수십 번 그려가며 비례·간격·획 두께를 조정했다."
-    },
-    {
-     "en": "A script ‘P’ monogram with serifs echoing the wordmark softens the formal logo.",
-     "ko": "워드마크와 같은 세리프를 단 필기체 ‘P’ 모노그램으로 딱딱한 로고를 부드럽게 했다."
-    },
-    {
-     "en": "Type: Canela (Light, Thin), Cormorant Garamond Light and Sackers Gothic Medium.",
-     "ko": "서체: Canela(Light, Thin), Cormorant Garamond Light, Sackers Gothic Medium."
-    },
-    {
-     "en": "Leather browns plus sky, grass and terracotta used sparingly; shopfronts vary but the lettering never does.",
-     "ko": "가죽 브라운에 하늘·풀·테라코타를 아껴 썼다. 매장 외관은 제각각이어도 레터링은 절대 바뀌지 않는다."
-    }
-   ],
-   "notice": {
-    "en": "The interesting decision is production-led: the wordmark was drawn for emboss and engraving first, screen second. When the logo’s main life is pressed into material, stroke contrast and counters need testing at the smallest physical size before any brand presentation.",
-    "ko": "흥미로운 건 생산이 결정을 이끌었다는 점이다. 워드마크를 화면보다 엠보싱과 각인을 먼저 생각하고 그렸다. 로고가 주로 소재에 눌려 쓰인다면, 브랜드 발표 전에 획 대비와 속공간을 가장 작은 실물 크기에서 먼저 검증해야 한다."
-   },
-   "images": [
-    "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/why-violaine-j%C3%A9r%C3%A9my-gave-leather-goods-house-pol%C3%A8ne-a-serif-wordmark/Pole%CC%80ne-Violaine-Je%CC%81re%CC%81my-01.jpg"
-   ]
-  },
-  {
-   "id": "carling",
-   "region": "global",
-   "kind": "rebrand",
-   "date": "2026-11-25",
-   "title": {
-    "en": "BrandOpus gives Carling a football-shirt crest",
-    "ko": "축구 엠블럼 문법을 빌린 칼링의 새 배지"
-   },
-   "thumb": "https://media.creativeboom.com/f6aa6eac-7dda-41b3-997d-a41dcdf1e682/conversions/de97a73f620dcebf314348496caa0af8558efc08-medium.webp",
-   "sources": [
-    {
-     "outlet": "Creative Boom",
-     "date": "2026-11-25",
-     "url": "https://www.creativeboom.com/news/carlings-new-identity-is-a-badge-of-belonging-inspired-by-football-clubs/",
-     "embed": true,
-     "lang": "en"
-    }
-   ],
-   "outletSummary": null,
-   "happened": {
-    "en": "BrandOpus refreshed Carling around a football-style badge, rolling out across supermarkets, convenience stores, pubs and bars, to reinforce ‘bringing mates together’ and the brand’s Burton brewing heritage.",
-    "ko": "브랜드오퍼스가 축구 엠블럼 형태의 배지를 중심으로 칼링을 리프레시했다. 마트·편의점·펍·바 전반에 적용하며 ‘친구들을 모으는 맥주’라는 목적과 버턴 양조 유산을 강조한다."
-   },
-   "changed": [
-    {
-     "en": "Crest modelled on shirt badges: the historic Carling Brewery and Burton Bridge framed by barley, with a Black Label banner across the middle.",
-     "ko": "유니폼 배지를 본뜬 문장(紋章): 옛 칼링 양조장과 버턴 다리를 보리 이삭으로 감싸고, 가운데에 블랙 라벨 띠를 둘렀다."
-    },
-    {
-     "en": "“The Carling Brewery” and “Burton-upon-Trent” run around the badge edge.",
-     "ko": "배지 가장자리를 따라 ‘The Carling Brewery’와 ‘Burton-upon-Trent’가 돈다."
-    },
-    {
-     "en": "Founder Thomas Carling’s signature on can and glass; the pint glass adds embossed Burton lettering near the base.",
-     "ko": "캔과 잔에 창업자 토머스 칼링의 서명을 넣었고, 파인트 잔 아랫부분에는 버턴 글자를 양각했다."
-    },
-    {
-     "en": "Murals and stadium assets adapt to each club’s colours.",
-     "ko": "벽화와 경기장 에셋은 구단마다 그 팀의 컬러에 맞춘다."
-    }
-   ],
-   "notice": {
-    "en": "Borrowing a category’s visual grammar (club crests) instead of beer codes lets the badge flex per club without losing ownership. The risk is generic heraldry — the specific landmarks (brewery, bridge) are what keep it Carling’s.",
-    "ko": "맥주의 문법 대신 다른 분야의 시각 문법(구단 엠블럼)을 빌려서, 브랜드 소유권을 잃지 않고 구단마다 변형할 수 있게 했다. 위험은 흔한 문장 디자인이 되는 것인데, 양조장과 다리라는 구체적인 지명이 칼링만의 것으로 지켜준다."
-   },
-   "images": [
-    "https://media.creativeboom.com/f6aa6eac-7dda-41b3-997d-a41dcdf1e682/conversions/de97a73f620dcebf314348496caa0af8558efc08-medium.webp",
-    "https://media.creativeboom.com/2f24d3a9-db8c-4681-81a9-8cb7cfe7c027/conversions/15f320e3888d27aff4754b7485c444d205528723-medium.webp",
-    "https://media.creativeboom.com/916a5cc0-4c58-412a-8547-ecdfca80fcae/conversions/e135487862b0004e83b6b0b9e8eef04d2cf6cdd7-medium.webp",
-    "https://media.creativeboom.com/0c5ae3fa-201a-4d30-a0d0-302ea835d1ad/conversions/4e8469c884d8da977beede0f9f1f582f33ed10ea-medium.webp"
-   ]
-  },
-  {
-   "id": "visa",
-   "region": "global",
-   "kind": "rebrand",
-   "date": "2026-11-24",
-   "title": {
-    "en": "Base Design found Visa’s new symbol inside the wordmark it didn’t touch",
-    "ko": "Visa는 워드마크를 건드리지 않고, 그 안에서 새 심볼을 꺼냈다"
-   },
-   "thumb": "https://m.itsnicethat.com/original_images/16_PRESS_Visa.jpg?class=w1080",
-   "sources": [
-    {
-     "outlet": "It’s Nice That",
-     "date": "2026-11-24",
-     "url": "https://www.itsnicethat.com/articles/base-design-visa-brand-refresh-graphic-design-project-241126",
-     "embed": true,
-     "lang": "en"
-    },
-    {
-     "outlet": "Creative Boom",
-     "date": "2026-11-24",
-     "url": "https://www.creativeboom.com/news/visa-has-a-new-look-by-base-design-so-whats-actually-changed/",
-     "embed": true,
-     "lang": "en"
-    }
-   ],
-   "outletSummary": {
-    "outlet": "Creative Boom",
-    "text": "Base Design has refreshed Visa without touching the famous wordmark."
-   },
-   "happened": {
-    "en": "After nearly two years, Base Design refreshed Visa’s global identity with a standalone ‘V’ symbol, a horizontal graphic system and a bespoke typeface made with Displaay. The goal: more noticeable and appealing to younger audiences without losing trust.",
-    "ko": "베이스 디자인이 약 2년에 걸쳐 Visa의 글로벌 아이덴티티를 리프레시했다. 독립 ‘V’ 심볼, 가로형 그래픽 시스템, Displaay와 만든 전용 서체가 핵심이다. 신뢰는 지키면서 더 눈에 띄고 젊은 층에게 매력적으로 보이는 것이 목표였다."
-   },
-   "changed": [
-    {
-     "en": "A standalone V keeps the wingtip from the wordmark; it replaces the 2021 tricolour flag symbol and is meant mainly for app icons, motion and some cards.",
-     "ko": "독립 V 심볼은 워드마크의 윙팁을 그대로 가져왔다. 2021년의 삼색 깃발 심볼을 대체하며, 주로 앱 아이콘·모션·일부 카드에 쓴다."
-    },
-    {
-     "en": "Visa Sans: six weights with italics, 115 languages, narrow proportions and angles from the logo — its own V drops the wingtip.",
-     "ko": "Visa Sans: 6가지 굵기와 이탤릭, 115개 언어 지원. 로고에서 온 좁은 비례와 기울기를 쓰지만, 서체의 V에는 윙팁을 넣지 않았다."
-    },
-    {
-     "en": "A ‘progress bar’ device, from the blue and gold bands of older logos, always moves left to right and can crop the wordmark at its edge.",
-     "ko": "옛 로고의 파랑·금색 띠에서 온 ‘프로그레스 바’는 항상 왼쪽에서 오른쪽으로 움직이고, 가장자리에서 워드마크를 잘라내기도 한다."
-    },
-    {
-     "en": "Tiered use: restrained for banking partners and Visa Infinite (an elevated line), more colour and motion for social; a transparent bar for B2B.",
-     "ko": "사용 단계를 나눴다. 금융 파트너와 Visa Infinite는 절제(고급스러운 선), 소셜은 컬러와 모션을 더하고, B2B에서는 투명한 바를 쓴다."
-    },
-    {
-     "en": "Blue and yellow unchanged with new supporting colours; a new transaction sound, ‘the ding’.",
-     "ko": "파랑과 노랑은 그대로 두고 보조색을 추가했다. 결제 성공 시 새 사운드 ‘딩’을 넣었다."
-    }
-   ],
-   "notice": {
-    "en": "A textbook ‘mine the archive’ refresh: every new asset (V, bar, type angle) is extracted from existing equity, so the change reads as continuity. The deliberate inconsistency — Visa Sans’s V has no wingtip — keeps the symbol special. Worth copying when a client’s wordmark is untouchable.",
-    "ko": "‘아카이브에서 캐내는’ 리프레시의 교과서다. V, 바, 서체 각도 등 새 자산이 모두 기존 자산에서 나와서 변화가 연속으로 읽힌다. 서체 V에 윙팁을 일부러 빼서 심볼을 특별하게 남긴 점도 눈여겨볼 만하다. 워드마크를 건드릴 수 없는 클라이언트에게 그대로 참고할 만하다."
-   },
-   "debate": {
-    "en": "It’s Nice That frames Visa’s challenge as relevance rather than recognition, and quotes the designers avoiding trendy colour so the brand doesn’t look like it’s trying too hard. Creative Boom agrees it’s clever use of Visa’s own archive, but notes the changes are so subtle most people won’t notice — which it suggests is the point.",
-    "ko": "잇츠 나이스 댓은 Visa의 과제를 ‘인지도’가 아니라 ‘시의성’으로 보고, 애쓰는 것처럼 보이지 않으려고 유행색을 피했다는 디자이너의 말을 전한다. 크리에이티브 붐도 아카이브를 영리하게 썼다고 보지만, 변화가 너무 미묘해 대부분은 알아채지 못할 것이고 그게 바로 의도일 거라고 짚는다."
-   },
-   "images": [
-    "https://m.itsnicethat.com/original_images/16_PRESS_Visa.jpg?class=w1080",
-    "https://m.itsnicethat.com/original_images/09_PRESS_Visa_STATIC_ALT.png?class=w1080",
-    "https://m.itsnicethat.com/original_images/Visa_BaseNYC_2026_Typography-4.png?class=w1080",
-    "https://m.itsnicethat.com/original_images/06_PRESS_Visa.png?class=w1080",
-    "https://m.itsnicethat.com/original_images/01_PRESS_Visa.png?class=w1080"
-   ]
-  },
-  {
-   "id": "zero-verve",
-   "region": "global",
-   "kind": "trend",
-   "date": "2026-11-24",
-   "title": {
-    "en": "How Verve stepped out of the dark-mode AI look for Zero",
-    "ko": "비슷해 보이는 AI 브랜드들 사이에서, Zero는 다크 모드를 버렸다"
-   },
-   "thumb": "https://media.creativeboom.com/71373e03-610f-44a4-bf7b-507b07366b0f/conversions/1e2a4b6d2fb84495aff5e11c5c54b0610bbdacc0-medium.webp",
-   "sources": [
-    {
-     "outlet": "Creative Boom",
-     "date": "2026-11-24",
-     "url": "https://www.creativeboom.com/news/whats-the-answer-to-a-sea-of-lookalike-ai-brands-a-fossilised-typewriter-a-flight-delay-and-some-hand-drawn-cave-art-of-course/",
-     "embed": true,
-     "lang": "en"
-    }
-   ],
-   "outletSummary": {
-    "outlet": "Creative Boom",
-    "text": "Amsterdam agency Verve finds a refreshingly different way to brand Helsinki startup Zero."
-   },
-   "happened": {
-    "en": "Amsterdam agency Verve rebranded Zero, a Helsinki AI-native CRM. The idea came from a fossilised typewriter seen at an Amos Rex exhibition during a flight delay: Zero is framed as an extinction event, legacy CRM as Stone Age relics.",
-    "ko": "암스테르담 에이전시 버브가 헬싱키의 AI 기반 CRM 스타트업 Zero를 리브랜딩했다. 비행 지연 중 아모스 렉스 전시에서 본 화석 타자기가 출발점이었다. Zero를 ‘대멸종 사건’으로, 기존 CRM을 석기시대 유물로 그렸다."
-   },
-   "changed": [
-    {
-     "en": "Keeps Zero’s yellow — owned by no competitor — with oxblood and soft blue instead of the dark-mode look of AI rivals.",
-     "ko": "경쟁사 누구도 쓰지 않는 Zero의 옐로를 지키고, AI 경쟁사들의 다크 모드 대신 옥스블러드와 연한 블루를 짝지었다."
-    },
-    {
-     "en": "Type: Install by Calame.Bureau.",
-     "ko": "서체: Calame.Bureau의 Install."
-    },
-    {
-     "en": "Kevin Lebon hand-drew Neolithic landscapes, cave drawings and fossil tools; Figma Weave then generated more scenes in the same art direction.",
-     "ko": "케빈 르봉이 신석기 풍경, 동굴 벽화, 화석 도구를 손으로 그렸고, 이후 Figma Weave로 같은 아트 디렉션의 장면을 더 생성했다."
-    },
-    {
-     "en": "Character ‘Zorb’: a glowing object with a dot-matrix face that shows moods through cave-inscription force fields.",
-     "ko": "캐릭터 ‘조브’: 도트 매트릭스 얼굴을 한 빛나는 물체로, 동굴 문자 같은 역장으로 감정을 표현한다."
-    },
-    {
-     "en": "Campaign line: “Make CRM history”.",
-     "ko": "캠페인 문구: ‘Make CRM history’."
-    }
-   ],
-   "notice": {
-    "en": "Two transferable moves: pick the colour the category avoids (warm yellow vs. dark mode), and anchor the look in a hand-made source before using AI to scale it, so generated assets inherit a human style rather than the tool’s default.",
-    "ko": "가져다 쓸 수 있는 선택이 두 가지다. 업계가 피하는 색을 고를 것(다크 모드 대신 따뜻한 옐로), 그리고 손으로 만든 원본으로 스타일을 먼저 정한 뒤 AI로 확장할 것. 그래야 생성된 에셋이 도구의 기본값이 아닌 사람의 스타일을 물려받는다."
-   },
-   "images": [
-    "https://media.creativeboom.com/71373e03-610f-44a4-bf7b-507b07366b0f/conversions/1e2a4b6d2fb84495aff5e11c5c54b0610bbdacc0-medium.webp",
-    "https://media.creativeboom.com/01798636-dc36-4d03-b002-b36da2a76fdc/conversions/b71bf05a12e63dd5cf7c46657c953728128c4129-medium.webp",
-    "https://media.creativeboom.com/20763915-3df7-41e7-963a-e44d86b3d7b7/conversions/0312dec59a330a9a01e8a8851e1b708b8d18cca5-medium.webp",
-    "https://media.creativeboom.com/ac96b18e-0163-4111-af36-4f4553fb2e1e/conversions/5896eb6b12aed6664f49430e2b3578836962f0d8-medium.webp",
-    "https://media.creativeboom.com/d355dcde-7dfa-4311-b282-7c9a257729ff/conversions/42bf54b935d184a393ec90d6c1322d5baf371b97-medium.webp"
-   ]
-  },
-  {
-   "id": "naver-membership",
-   "region": "kr",
-   "kind": "rebrand",
-   "date": "2026-11-24",
-   "title": {
-    "en": "Naver drops the plus and goes all green",
-    "ko": "네이버 멤버십, 플러스를 빼고 초록으로 통일"
-   },
-   "thumb": "https://designcompass.org/wp-content/uploads/2026/11/Naver-Drops-the-Plus-1-web-thumbnail-819x1024.jpg",
-   "sources": [
-    {
-     "outlet": "Design Compass",
-     "date": "2026-11-24",
-     "url": "https://designcompass.org/2026/11/24/naver-membership-logo-redesign/",
-     "embed": true,
-     "lang": "ko"
-    }
-   ],
-   "outletSummary": null,
-   "happened": {
-    "en": "From 1 December, ‘Naver Plus Membership’ becomes ‘Naver Membership’, dropping the plus from name and logo. New logos were posted in Naver’s help centre on 17 November; no designer is named. Fees and benefits are unchanged.",
-    "ko": "12월 1일부터 ‘네이버플러스 멤버십’이 ‘네이버 멤버십’으로 바뀌며, 이름과 로고에서 플러스가 빠진다. 새 로고는 11월 17일 고객센터에 먼저 공개됐고, 디자이너는 밝혀지지 않았다. 요금과 혜택은 그대로다."
-   },
-   "changed": [
-    {
-     "en": "The three-segment badge is replaced by a green N outside the badge, next to ‘멤버십’ on light green.",
-     "ko": "세 칸짜리 배지 대신, 연한 초록 바탕에 배지 밖으로 나온 초록 N과 ‘멤버십’을 나란히 놓았다."
-    },
-    {
-     "en": "Green, sky blue and blue unify into one green; benefit logos move from purple badges to dark green type.",
-     "ko": "초록·하늘·파랑을 초록 하나로 통일했고, 혜택 로고는 보라 배지에서 짙은 초록 글자로 바뀌었다."
-    },
-    {
-     "en": "Each benefit name is set large under a small membership logo; ‘Super Special Offer’ becomes ‘Membership Super Discount’.",
-     "ko": "혜택마다 작은 멤버십 로고 아래 혜택명을 크게 쓴다. ‘슈퍼 특가’는 ‘멤버십 슈퍼 할인’으로 바뀌었다."
-    }
-   ],
-   "notice": {
-    "en": "A naming fix doing brand-architecture work: removing ‘plus’ moves the subscription from a sub-brand to a plain descriptor under the master brand, and the benefit names now carry the hierarchy. Watch whether partner benefits keep their own colours over time.",
-    "ko": "이름 정리가 브랜드 아키텍처 역할을 한다. ‘플러스’를 빼면서 구독 서비스가 서브 브랜드에서 마스터 브랜드 아래의 설명어로 내려왔고, 위계는 혜택명이 맡는다. 제휴 혜택들이 앞으로도 자기 색을 지킬지 지켜볼 만하다."
-   },
-   "images": [
-    "https://designcompass.org/wp-content/uploads/2026/11/Naver-Drops-the-Plus-1-web-thumbnail-819x1024.jpg",
-    "https://designcompass.org/wp-content/uploads/2026/11/Naver-Drops-the-Plus-3-scaled.jpg",
-    "https://designcompass.org/wp-content/uploads/2026/11/Naver-Drops-the-Plus-4-scaled.jpg"
-   ]
-  },
-  {
-   "id": "nubank-nusans",
-   "region": "kr",
-   "kind": "rebrand",
-   "date": "2026-11-24",
-   "project": "koto-nubank",
-   "title": {
-    "en": "Koto stretches the curve of ‘nu’ into a 32-style typeface",
-    "ko": "로고의 두 글자에서 32가지 서체를 만든 누뱅크"
-   },
-   "thumb": "https://designcompass.org/wp-content/uploads/2026/11/Nubank-From-Logo-to-Type-2-web-thumbnail-819x1024.jpg",
-   "sources": [
-    {
-     "outlet": "Design Compass",
-     "date": "2026-11-24",
-     "url": "https://designcompass.org/2026/11/24/nubank-rebrand-nu-sans/",
-     "embed": true,
-     "lang": "ko"
-    }
-   ],
-   "outletSummary": null,
-   "happened": {
-    "en": "Design Compass covers Koto New York’s rebrand of Brazilian digital bank Nubank, which aims to make personal, teen and business products read as one brand. Nu Sans arrived in March 2026 and the full design launched on 10 June.",
-    "ko": "디자인 나침반이 코토 뉴욕팀의 누뱅크 리브랜딩을 다뤘다. 개인·10대·사업자 상품이 하나의 브랜드로 읽히게 하는 것이 목표다. 전용 서체 Nu Sans는 2026년 3월, 전체 디자인은 6월 10일 공개됐다."
-   },
-   "changed": [
-    {
-     "en": "The interlocking curve of ‘n’ and ‘u’ is extended across 32 weights and widths over 14 months.",
-     "ko": "n과 u가 맞물리는 곡선을 14개월에 걸쳐 굵기·폭 32종으로 확장했다."
-    },
-    {
-     "en": "Display for ads and headlines, Text for transaction history and long notices; tabular figures keep amounts aligned.",
-     "ko": "광고·제목용 디스플레이와 거래 내역·긴 공지용 텍스트를 나눴고, 고정폭 숫자로 금액을 정렬했다."
-    },
-    {
-     "en": "White ‘nu’ in a purple square as default, for partner screens Nubank can’t control.",
-     "ko": "배경을 통제할 수 없는 제휴 화면을 위해, 보라 사각형 속 흰 ‘nu’를 기본 로고로 삼았다."
-    },
-    {
-     "en": "Ultravioleta: deep purple with brown and sand, heavier strokes, more white space — same typeface.",
-     "ko": "울트라비올레타: 같은 서체를 쓰되, 딥 퍼플에 브라운·샌드, 더 굵은 획과 넓은 여백으로 구분한다."
-    }
-   ],
-   "notice": {
-    "en": "One logo detail becomes the whole type system — and that system, not colour, is what lets very different products still read as one bank. Also note the published-vs-reported gap: launched in June, covered here in late November.",
-    "ko": "로고의 작은 디테일 하나가 서체 시스템 전체가 됐다. 서로 아주 다른 상품을 한 은행으로 읽히게 하는 건 컬러가 아니라 이 서체 시스템이다. 공개(6월)와 보도(11월 말) 사이의 시차도 참고."
-   },
-   "images": [
-    "https://designcompass.org/wp-content/uploads/2026/11/Nubank-From-Logo-to-Type-2-web-thumbnail-819x1024.jpg"
-   ]
-  },
-  {
-   "id": "makers-mark",
-   "region": "global",
-   "kind": "rebrand",
-   "date": "2026-11-20",
-   "title": {
-    "en": "Turner Duckworth swaps a drawn drip for marks pressed in real wax",
-    "ko": "그린 왁스 대신 진짜 왁스로 찍은 마크, 메이커스 마크"
-   },
-   "thumb": "https://media.creativeboom.com/65f8dd88-f665-4abf-95d5-848b03d684fd/conversions/0ef587610e5bdbb9f78a89327392488f0b39a74d-medium.webp",
-   "sources": [
-    {
-     "outlet": "Creative Boom",
-     "date": "2026-11-19",
-     "url": "https://www.creativeboom.com/news/turner-duckworth-dips-makers-marks-new-identity-in-red-wax/",
-     "embed": true,
-     "lang": "en"
-    },
-    {
-     "outlet": "Dieline",
-     "date": null,
-     "url": "https://thedieline.com/turner-duckworth-londons-makers-mark-update-celebrates-the-brands-wax-dipped-handmade-tradition/",
-     "embed": true,
-     "lang": "en"
-    },
-    {
-     "outlet": "Design Compass",
-     "date": "2026-11-20",
-     "url": "https://designcompass.org/2026/11/20/makers-mark-red-wax-brand-identity/",
-     "embed": true,
-     "lang": "ko"
-    }
-   ],
-   "outletSummary": null,
-   "happened": {
-    "en": "Turner Duckworth London created a new global identity for Maker’s Mark, launched 17 November. Its graphic marks were made by dipping and pressing wheat stalks, oak rings and plants from Star Hill Farm into red wax — replacing the drawn drip the same agency introduced in 2021.",
-    "ko": "터너 덕워스 런던이 메이커스 마크의 새 글로벌 아이덴티티를 11월 17일 공개했다. 그래픽 마크는 스타 힐 농장의 밀 줄기, 참나무 나이테, 식물을 붉은 왁스에 담그고 눌러서 만들었다. 같은 에이전시가 2021년에 그린 왁스 방울 그래픽을 대체한다."
-   },
-   "changed": [
-    {
-     "en": "Real wax-pressed marks replace an illustrated drip.",
-     "ko": "그림으로 그린 왁스 방울 대신 실제 왁스로 찍은 마크를 쓴다."
-    },
-    {
-     "en": "Custom typography based on co-founder Margie Samuels’ handwriting.",
-     "ko": "공동 창업자 마지 새뮤얼스의 손글씨를 바탕으로 한 전용 타이포그래피."
-    },
-    {
-     "en": "New photography and an updated palette, rolling out across digital, social, advertising, retail and events in the US, China, Australia and the UK.",
-     "ko": "새 사진과 업데이트된 팔레트를 미국·중국·호주·영국의 디지털, 소셜, 광고, 매장, 이벤트에 적용 중이다."
-    }
-   ],
-   "notice": {
-    "en": "The packaging ritual (hand-dipping each bottle) becomes the method for making the graphics — so the identity is literally produced by the brand’s signature asset. Coverage doesn’t show how the marks sit on the bottle itself; check the label system before citing it as a packaging reference.",
-    "ko": "병을 하나하나 손으로 담그는 포장 의식이 그래픽을 만드는 방법이 됐다. 아이덴티티를 브랜드의 대표 자산이 직접 만들어낸 셈이다. 다만 보도에는 이 마크가 병 위에 어떻게 놓이는지 나오지 않으니, 패키지 레퍼런스로 쓰기 전에 라벨 체계를 확인할 필요가 있다."
-   },
-   "debate": {
-    "en": "Creative Boom reads it as the natural next step from the 2021 drip — the brand now uses the real thing. Design Compass (Korean) frames it the same way: the bottle-top wax extended into a full graphic system. No outlet raised criticism.",
-    "ko": "크리에이티브 붐은 2021년 왁스 방울에서 이어지는 자연스러운 다음 단계, 즉 이제 ‘진짜’를 쓰게 됐다고 본다. 디자인 나침반도 병목의 왁스를 그래픽 시스템으로 확장했다는 같은 관점이다. 비판적 시각을 낸 매체는 없었다."
-   },
-   "images": [
-    "https://media.creativeboom.com/65f8dd88-f665-4abf-95d5-848b03d684fd/conversions/0ef587610e5bdbb9f78a89327392488f0b39a74d-medium.webp",
-    "https://media.creativeboom.com/5dd95288-2e3c-488a-886b-3a3b9ade0dad/conversions/ea9cd8a6eadc0edab8db975a313e0479555e4266-medium.webp",
-    "https://media.creativeboom.com/01427703-2c5d-434b-a270-ddaad20b3ce8/conversions/86dfb5ad04afe46b0c323599fc87a57c64c94c7e-medium.webp",
-    "https://media.creativeboom.com/f29240bf-ce90-4613-a1f7-1e5d199a5f2d/conversions/7e0a21298f0387acf8c9eba7a1d963b9810da0e9-medium.webp",
-    "https://media.creativeboom.com/8864c282-2825-4a3d-83f4-c0eab09f93f3/conversions/db4d4ee72739e2b3fdd00e93d32e29541ea5179c-medium.webp"
-   ]
-  }
- ],
- "embedCheckedOn": "2026-12-01"
+  ],
+  "embedCheckedOn": "2026-12-01"
 }
