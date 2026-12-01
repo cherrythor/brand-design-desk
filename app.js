@@ -156,7 +156,7 @@ function originalFrame(target, src, open = false) {
 }
 function mountFrame(w) {
   if (w.querySelector('iframe')) return;
-  w.innerHTML = `<iframe class="frame" src="${esc(w.dataset.src)}" referrerpolicy="no-referrer" lang="${esc(w.dataset.lang)}"></iframe><button class="frameshield" type="button">Click to scroll inside</button>`;
+  w.innerHTML = `<iframe class="frame" src="${esc(w.dataset.src)}" referrerpolicy="no-referrer" lang="${esc(w.dataset.lang)}"></iframe><button class="frameshield" type="button"><span>Click to scroll the original</span></button><button class="framedone" type="button">Done</button>`;
   w.addEventListener('mouseleave', () => w.classList.remove('is-live'));
 }
 function originalBlocked(target, src, why) {
@@ -343,7 +343,8 @@ function route() {
 document.addEventListener('click', e => {
   const t = e.target.closest('[data-toggle-orig]');
   if (t) { const card = t.closest('.orig'); const open = !card.classList.contains('is-open'); card.classList.toggle('is-open', open); t.textContent = open ? '−' : '+'; if (open) mountFrame(card.querySelector('.framewrap')); return; }
-  const sh = e.target.closest('.frameshield'); if (sh) sh.parentElement.classList.add('is-live');
+  const sh = e.target.closest('.frameshield'); if (sh) { sh.parentElement.classList.add('is-live'); return; }
+  const dn = e.target.closest('.framedone'); if (dn) dn.parentElement.classList.remove('is-live');
 });
 document.addEventListener('click', async e => {
   const b = e.target.closest('[data-split]');
