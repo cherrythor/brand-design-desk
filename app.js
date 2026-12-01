@@ -352,6 +352,11 @@ function route() {
   $('#wrapper').hidden = all; $('#allView').hidden = !all;
   if (all) { renderAll(); window.scrollTo(0, 0); return; }
   document.body.classList.toggle('is-detail', h.startsWith('p/') || h.startsWith('n/'));
+  // Old links to items that were removed or moved (e.g. a news story that became a studio project) go somewhere sensible.
+  const MOVED = { 'n/visa': 'p/base-visa', 'n/nubank-nusans': 'p/koto-nubank' };
+  if (MOVED[h]) { location.replace('#' + MOVED[h]); return; }
+  if (h.startsWith('p/') && !P.projects.some(p => p.id === h.slice(2))) { location.replace('#home'); return; }
+  if (h.startsWith('n/') && !N.items.some(n => n.id === h.slice(2))) { location.replace('#home'); return; }
   if (h.startsWith('p/')) { renderNav(); renderProject(h.slice(2)); window.scrollTo(0, 0); return; }
   if (h.startsWith('n/')) { renderNews(h.slice(2)); return; }
   if (h === 'check') { renderNav(); renderCheck(); return; }
