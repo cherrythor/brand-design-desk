@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Brand Design Desk</title>
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <div class="wrapper" id="wrapper">
@@ -23,7 +23,7 @@
     <div class="cards" id="newsCards"></div>
     <p class="nav__foot" id="navFoot"></p>
   </aside>
-  <main class="content" id="content"></main>
+  <main class="content"><a class="pill back" href="#home">← Back</a><div id="content"></div></main>
 </div>
 
 <div class="all" id="allView" hidden>
@@ -37,13 +37,15 @@
 
 <div class="sheet" id="sheet" hidden>
   <div class="sheet__panel" role="dialog" aria-label="Studios">
-    <div class="sheet__head"><span>Studios &amp; alerts</span><button class="pill pill--quiet" id="sheetClose" type="button">Done</button></div>
+    <div class="sheet__head"><span>Alerts &amp; studios</span><button class="pill pill--quiet" id="sheetClose" type="button">Done</button></div>
+    <div id="alertList"></div>
+    <p class="sheet__label">Studios</p>
     <p class="sheet__note">New-work markers appear only for studios that are switched on.<span class="ko">켜 둔 스튜디오에서만 새 작업 표시가 나타나요.</span></p>
     <div id="studioList"></div>
     <p class="sheet__note" id="sourceNote"></p>
   </div>
 </div>
 <div class="toast" id="toast" hidden></div>
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>

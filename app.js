@@ -40,36 +40,91 @@ function sorted() {
 }
 
 /* ---------- left column: news cards ---------- */
+function alertCount() {
+  const unread = N.items.filter(n => !(S.readNews || {})[n.id]).length;
+  return unread + P.projects.filter(isNew).length;
+}
+let moreNews = false;
 function renderNav(activeId) {
   const items = N.items;
-  const glob = items.filter(i => i.region === 'global').length, kr = items.length - glob;
-  let h = `<div class="card card--info"><div>Design news</div><div class="mute">${items.length} picks · ${glob} global, ${kr} Korean outlets · checked ${fmt(N.checked)}</div><span class="ko">해외 ${glob} · 국내 ${kr}</span></div>`;
-  for (const n of items) {
-    const read = (S.readNews || {})[n.id];
-    h += `<a class="card${read ? ' is-read' : ''}${n.id === activeId ? ' is-active' : ''}" href="#n/${n.id}">
-      <div class="card__img"><img src="${esc(n.thumb)}" alt="" loading="lazy"></div>
-      <div class="card__body"><div class="card__meta">${esc(n.sources.map(s => s.outlet).join(' · '))} · ${fmt(n.date)}</div><div class="card__title">${esc(n.title.en)}</div><span class="ko">${esc(n.title.ko)}</span></div>
+  const n = alertCount();
+  let h = `<div class="card card--info"><div class="info__text"><div>Design news</div><div class="mute">Sources checked ${fmt(N.checked)}</div></div>
+    <button class="pill pill--white" id="alertsBtn" type="button">Alerts <span class="mute">${n}</span></button></div>`;
+  items.forEach((it, i) => {
+    const read = (S.readNews || {})[it.id];
+    h += `<a class="card${read ? ' is-read' : ''}${it.id === activeId ? ' is-active' : ''}${i >= 4 && !moreNews ? ' m-hide' : ''}" href="#n/${it.id}">
+      <div class="card__img"><img src="${esc(it.thumb)}" alt="" loading="lazy"></div>
+      <div class="card__body"><div class="card__meta">${esc(it.sources.map(s => s.outlet).join(' · '))} · ${fmt(it.date)}</div><div class="card__title">${esc(it.title.en)}</div><span class="ko">${esc(it.title.ko)}</span></div>
       ${read ? '' : '<span class="dot" title="Unread"></span>'}</a>`;
-  }
+  });
+  if (!moreNews && items.length > 4) h += `<button class="card card--more" id="moreNews" type="button">More news · ${items.length - 4}</button>`;
   $('#newsCards').innerHTML = h;
-  $('#navFoot').innerHTML = `Content checked ${fmt(P.checked)}. Updated once a day around 09:00 KST by a scheduled task; between runs this is a snapshot.<span class="ko">콘텐츠 확인일 ${esc(P.checked)}. 매일 오전 9시 전후 예약 작업이 갱신하고, 그 사이에는 고정된 상태예요.</span>`;
+  $('#navFoot').textContent = '';
 }
 
 /* ---------- home ---------- */
-function tile(p) {
+/* Gap-free masonry: real measured heights, shortest column first.
+   A "big" card (2 columns) is placed only where two neighbouring columns can be evened out
+   by stretching the shorter column's last image, so no holes are left. Bottoms are evened at the end. */
+function masonry(box, list, cols, opt = {}) {
+  const gap = 8, W = box.clientWidth, cw = (W - gap * (cols - 1)) / cols;
+  const H = new Array(cols).fill(0), last = new Array(cols).fill(null);
+  box.innerHTML = '';
+  const stretch = (el, d) => { const im = el.querySelector('.m-img'); const h = im.getBoundingClientRect().height; im.style.aspectRatio = 'auto'; im.style.height = (h + d) + 'px'; };
+  let prevBig = false;
+  for (const it of list) {
+    const el = document.createElement('a'); el.className = 'm-item' + (it.cls ? ' ' + it.cls : ''); el.href = it.href; el.innerHTML = it.html;
+    let span = 1, c = H.indexOf(Math.min(...H));
+    if (opt.spans && it.big && cols >= 3 && !prevBig) {
+      let best = null;
+      for (let k = 0; k < cols - 1; k++) {
+        const d = Math.abs(H[k] - H[k + 1]); const lo = H[k] < H[k + 1] ? k : k + 1;
+        if (d > 140 || (d > 0 && !last[lo])) continue;
+        const top = Math.max(H[k], H[k + 1]);
+        if (!best || top < best.top) best = { k, top, d, lo };
+      }
+      if (best && best.top - Math.min(...H) <= 220) {
+        if (best.d > 0) { stretch(last[best.lo], best.d); H[best.lo] += best.d; }
+        span = 2; c = best.k;
+      }
+    }
+    const w = cw * span + gap * (span - 1), top = span === 1 ? H[c] : Math.max(H[c], H[c + 1]);
+    el.style.cssText = `left:${c * (cw + gap)}px;top:${top}px;width:${w}px`;
+    box.appendChild(el);
+    const h = el.offsetHeight;
+    for (let k = c; k < c + span; k++) { H[k] = top + h + gap; last[k] = span === 1 ? el : null; }
+    prevBig = span === 2;
+  }
+  const max = Math.max(...H);
+  if (opt.flush) H.forEach((v, k) => { const d = max - v; const el = last[k]; if (el && d > 0) { const ih = el.querySelector('.m-img').getBoundingClientRect().height; if (d < ih * 0.45) { stretch(el, d); H[k] = max; } } });
+  box.style.height = Math.max(0, Math.max(...H) - gap) + 'px';
+}
+const RATIOS = ['4/3', '3/4', '1/1', '4/5', '3/2', '5/4', '2/3'];
+function card(p, i, opts = {}) {
   const st = byStudio[p.studio];
-  return `<a class="tile${(S.read||{})[p.id] ? ' is-read' : ''}" href="#p/${p.id}"><div class="tile__img"><img src="${esc(p.images[0])}" alt="" loading="lazy"></div>
-  <div class="tile__cap"><span>${esc(p.title)}${isNew(p) ? '<span class="new">New</span>' : ''}</span> <span class="mute">${esc(st.name)}</span>${p.titleKo ? `<span class="ko">${esc(p.titleKo)}</span>` : ''}</div></a>`;
+  const ratio = opts.big ? (i % 2 ? '16/10' : '3/2') : RATIOS[i % RATIOS.length];
+  return {
+    href: '#p/' + p.id, big: !!opts.big, cls: (S.read || {})[p.id] ? 'is-read' : '',
+    html: `<div class="m-img" style="aspect-ratio:${ratio}"><img src="${esc(p.images[0])}" alt="" loading="lazy"></div>
+      <div class="m-cap"><span class="m-title">${esc(p.title)}</span>${isNew(p) ? '<span class="new">New</span>' : ''} <span class="mute">${esc(st.name)}</span>
+      ${opts.desc ? `<span class="m-desc">${esc(p.sum.en)}</span>` : (p.titleKo ? `<span class="ko">${esc(p.titleKo)}</span>` : '')}</div>`
+  };
+}
+const homeCols = () => innerWidth <= 768 ? 1 : innerWidth <= 1100 ? 2 : 3;
+function layoutHome() {
+  const box = $('#homeGrid'); if (!box) return;
+  masonry(box, sorted().slice(1).map((p, i) => card(p, i)), homeCols(), { flush: true });
 }
 function renderHome() {
-  const list = sorted(), hero = list[0], rest = list.slice(1);
+  const list = sorted(), hero = list[0];
   const st = byStudio[hero.studio];
   $('#content').innerHTML = `
   <a class="pcard hero" href="#p/${hero.id}"><div class="hero__img"><img src="${esc(hero.images[0])}" alt=""></div>
     <div class="hero__cap"><div><p class="label">Latest confirmed project${isNew(hero) ? '<span class="new">New</span>' : ''}</p><h2>${esc(hero.title)}</h2><span class="mute">${esc(st.name)} · ${esc(dateLine(hero))}</span>
     <span class="ko">${esc(hero.sum.ko)}</span></div></div></a>
-  <p class="sect">Earlier work from followed studios <span class="mute">· ${rest.length}</span><span class="ko">팔로우한 스튜디오의 이전 작업 · 날짜 확인된 순, 미확인은 뒤에</span></p>
-  <div class="grid">${rest.map(tile).join('')}</div>`;
+  <p class="sect">Earlier work from followed studios <span class="mute">· ${list.length - 1}</span></p>
+  <div class="masonry" id="homeGrid"></div>`;
+  layoutHome();
 }
 
 /* ---------- project detail ---------- */
@@ -80,7 +135,7 @@ function renderProject(id) {
   const press = p.date.press.map(x => `<a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.outlet)}${x.date ? ' · ' + fmt(x.date) : ''}</a>`).join('');
   $('#content').innerHTML = `<div class="stack">
     <div class="pcard"><div class="hero__img"><img src="${esc(p.images[0])}" alt=""></div></div>
-    <div class="pcard"><div class="text"><h1>${esc(p.title)}${p.titleKo ? ' — ' + esc(p.titleKo) : ''}</h1><span class="ko">${esc(p.sum.ko)}</span><p>${esc(p.sum.en)}</p></div>
+    <div class="pcard"><div class="text"><h1>${esc(p.title)}</h1>${p.titleKo ? `<span class="ko ko--title">${esc(p.titleKo)}</span>` : ''}<p class="lead">${esc(p.sum.en)}</p><span class="ko ko--lead">${esc(p.sum.ko)}</span></div>
       <div class="meta"><div><span>Brand</span>${esc(p.brand)}</div><div><span>Studio</span>${esc(st.name)}</div>
       <div><span>Published</span>${p.date.published ? fmt(p.date.published) : 'Not confirmed'}<span class="ko">${esc(p.date.basis)}</span></div>
       <div><span>Reported</span>${p.date.press.length ? p.date.press.map(x => `${esc(x.outlet)} ${x.date ? fmt(x.date) : ''}`).join('<br>') : '—'}</div></div>
@@ -110,7 +165,7 @@ async function renderNews(id) {
     <div class="pcard"><div class="hero__img"><img src="${esc(n.images[0])}" alt=""></div></div>
     <div class="pcard"><div class="text">
       <p class="label">${esc(n.sources.map(s => s.outlet).join(' · '))} · ${fmt(n.date)} · ${n.kind === 'rebrand' ? 'Rebrand' : 'Design practice'}</p>
-      <h1>${esc(n.title.en)}</h1><span class="ko">${esc(n.title.ko)}</span>
+      <h1>${esc(n.title.en)}</h1><span class="ko ko--title">${esc(n.title.ko)}</span>
       ${n.outletSummary ? `<blockquote class="outlet">“${esc(n.outletSummary.text)}”<small>Outlet’s own summary — ${esc(n.outletSummary.outlet)} · 매체가 쓴 요약</small></blockquote>` : ''}
       <h3>What happened · 무슨 일이 있었나 <span class="mute">— dashboard summary</span></h3><p>${esc(n.happened.en)}</p><span class="ko">${esc(n.happened.ko)}</span>
     </div></div>
@@ -159,30 +214,19 @@ function renderAll() {
     if (filter === 'new' && !isNew(p)) return false;
     return !q || (p.title + ' ' + p.brand + ' ' + st.name + ' ' + (p.titleKo || '') + ' ' + p.sum.en + ' ' + p.sum.ko).toLowerCase().includes(q);
   });
-  const box = $('#masonry'), W = Math.min(box.clientWidth, document.documentElement.clientWidth - 16), g = 8;
-  const cols = W >= 1200 ? 4 : W >= 800 ? 3 : 2, cw = (W - g * (cols - 1)) / cols;
-  const H = new Array(cols).fill(0), RG = ['3/4','1/1','3/2','4/5','16/10','2/3','5/4'], RA = ['4/3','1/1','3/4','4/3'];
-  let gi = 0, ai = 0, html = '';
-  for (const p of list) {
-    const st = byStudio[p.studio], global = st.region === 'global';
-    const span = global && cols >= 3 && gi % 4 === 0 ? 2 : 1;
-    const ratio = global ? RG[gi % RG.length] : RA[ai % RA.length];
-    global ? gi++ : ai++;
-    const [rw, rh] = ratio.split('/').map(Number), w = cw * span + g * (span - 1), h = w * rh / rw + 52;
-    let c = 0;
-    if (span === 1) c = H.indexOf(Math.min(...H));
-    else { let best = Infinity; for (let i = 0; i < cols - 1; i++) { const m = Math.max(H[i], H[i + 1]); if (m < best) { best = m; c = i; } } }
-    const top = span === 1 ? H[c] : Math.max(H[c], H[c + 1]);
-    for (let i = c; i < c + span; i++) H[i] = top + h + g;
-    html += `<a class="m-item" href="#p/${p.id}" style="left:${c * (cw + g)}px;top:${top}px;width:${w}px"><div class="m-img" style="aspect-ratio:${ratio}"><img src="${esc(p.images[0])}" alt="" loading="lazy"></div>
-      <div class="m-cap">${esc(p.title)}${isNew(p) ? '<span class="new">New</span>' : ''}<br><span class="mute">${esc(st.name)} · ${esc(p.sum.en.length > 70 ? p.sum.en.slice(0, 68) + '…' : p.sum.en)}</span></div></a>`;
-  }
-  box.style.height = Math.max(...H) + 'px';
-  box.innerHTML = html || '<p class="mute">Nothing matches.</p>';
+  const box = $('#masonry');
+  const cols = innerWidth <= 768 ? 2 : box.clientWidth >= 1200 ? 4 : 3;
+  let gi = 0;
+  const cards = list.map((p, i) => { const g = byStudio[p.studio].region === 'global'; const c = card(p, i, { desc: true, big: g && gi % 3 === 0 }); if (g) gi++; return c; });
+  if (!cards.length) { box.style.height = 'auto'; box.innerHTML = '<p class="mute">Nothing matches.</p>'; return; }
+  masonry(box, cards, cols, { spans: true, flush: true });
 }
 
 /* ---------- studios sheet ---------- */
 function renderStudios() {
+  const newP = P.projects.filter(isNew), unread = N.items.filter(n => !(S.readNews || {})[n.id]);
+  $('#alertList').innerHTML = (newP.length || unread.length) ? `<p class="sheet__label">New projects · ${newP.length}</p>${newP.map(p => `<a class="srow" href="#p/${p.id}"><span>${esc(p.title)} <span class="mute">· ${esc(byStudio[p.studio].name)}</span></span><span class="new">New</span></a>`).join('') || '<p class="sheet__note">None since your last visit.</p>'}
+    <p class="sheet__label">Unread news · ${unread.length}</p>${unread.map(n => `<a class="srow" href="#n/${n.id}"><span>${esc(n.title.en)}</span></a>`).join('')}` : '<p class="sheet__note">You are all caught up.</p>';
   const counts = {}; P.projects.forEach(p => counts[p.studio] = (counts[p.studio] || 0) + 1);
   $('#studioList').innerHTML = P.studios.map(s => `<div class="srow"><div><a href="${esc(s.work)}" target="_blank" rel="noopener">${esc(s.name)}</a> <span class="mute">· ${counts[s.id] || 0} in view</span>${s.note ? `<span class="ko">${esc(s.note)}</span>` : ''}</div>
     <button class="switch" role="switch" aria-checked="${(S.alerts || {})[s.id] !== false}" data-studio="${s.id}" aria-label="Alerts for ${esc(s.name)}"></button></div>`).join('');
@@ -210,6 +254,7 @@ function route() {
   const all = h === 'all';
   $('#wrapper').hidden = all; $('#allView').hidden = !all;
   if (all) { renderAll(); window.scrollTo(0, 0); return; }
+  document.body.classList.toggle('is-detail', h.startsWith('p/') || h.startsWith('n/'));
   if (h.startsWith('p/')) { renderNav(); renderProject(h.slice(2)); window.scrollTo(0, 0); return; }
   if (h.startsWith('n/')) { renderNews(h.slice(2)); return; }
   if (h === 'check') { renderNav(); renderCheck(); return; }
@@ -224,6 +269,9 @@ document.addEventListener('click', async e => {
     toast(r.mode === 'split' ? 'Opened in Split View · 분할 뷰로 열었어요' : r.mode === 'reused' ? 'Loaded in the right-hand pane · 오른쪽 칸에서 열었어요' : 'Split View unavailable — opened as a tab next to this one · 분할 뷰를 쓸 수 없어 옆 탭으로 열었어요');
     return;
   }
+  if (e.target.closest('#alertsBtn')) { renderStudios(); $('#sheet').hidden = false; return; }
+  if (e.target.closest('#moreNews')) { moreNews = true; renderNav(); return; }
+  if (e.target.closest('.sheet .srow[href]')) { $('#sheet').hidden = true; }
   const f = e.target.closest('[data-f]'); if (f) { filter = f.dataset.f; renderAll(); return; }
   const sw = e.target.closest('[data-studio]');
   if (sw) { const on = sw.getAttribute('aria-checked') !== 'true'; sw.setAttribute('aria-checked', on); S.alerts = { ...(S.alerts || {}), [sw.dataset.studio]: on }; await store.set({ alerts: S.alerts }); return; }
@@ -233,7 +281,7 @@ $('#studiosBtn').onclick = () => { renderStudios(); $('#sheet').hidden = false; 
 $('#sheetClose').onclick = () => { $('#sheet').hidden = true; route(); };
 $('#sheet').onclick = e => { if (e.target.id === 'sheet') { $('#sheet').hidden = true; route(); } };
 $('#q').oninput = () => renderAll();
-let rz; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (location.hash === '#all') renderAll(); }, 120); });
+let rz, lastW = innerWidth; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (innerWidth === lastW) return; lastW = innerWidth; if (location.hash === '#all') renderAll(); else layoutHome(); }, 120); });
 window.addEventListener('hashchange', route);
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && location.hash === '#all') location.hash = '#home'; });
 
