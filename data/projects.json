@@ -1,5 +1,9 @@
 {
   "checked": "2026-12-01",
+  "target": {
+    "global": 32,
+    "asia": 16
+  },
   "studios": [
     {
       "id": "pentagram",
