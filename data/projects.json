@@ -1,598 +1,1421 @@
 {
-  "checked": "2026-12-01",
-  "studios": [
-    {"id":"pentagram","name":"Pentagram","region":"global","work":"https://www.pentagram.com/work"},
-    {"id":"koto","name":"Koto","region":"global","work":"https://koto.com/work"},
-    {"id":"wolffolins","name":"Wolff Olins","region":"global","work":"https://www.wolffolins.com/work"},
-    {"id":"sdl","name":"Stockholm Design Lab","region":"global","work":"https://www.stockholmdesignlab.se/work"},
-    {"id":"further","name":"Further","region":"global","work":"https://www.further.group/work","note":"formerly DesignStudio"},
-    {"id":"saffron","name":"Saffron","region":"global","work":"https://saffron-consultants.com/work"},
-    {"id":"portorocha","name":"PORTO ROCHA","region":"global","work":"https://www.portorocha.com/all"},
-    {"id":"mother","name":"Mother Design","region":"global","work":"https://www.motherdesign.com/work"},
-    {"id":"redantler","name":"Red Antler","region":"global","work":"https://www.redantler.com/work"},
-    {"id":"plusx","name":"Plus X","region":"asia","work":"https://plus-ex.com/","note":"Official site is canvas-based; project read via Design+"},
-    {"id":"cfc","name":"CFC","region":"asia","work":"https://contentformcontext.com/work"},
-    {"id":"huskyfox","name":"HuskyFox","region":"asia","work":"https://huskyfox.com/projects"},
-    {"id":"samseoul","name":"SAM SEOUL","region":"asia","work":"https://samseoul.com/branding"},
-    {"id":"fnt","name":"studio fnt","region":"asia","work":"https://studiofnt.com/Projects"},
-    {"id":"named","name":"named","region":"asia","work":"https://named-labs.com/","note":"Official site did not load on 2026-12-01; no project added"},
-    {"id":"tomandnick","name":"Tom&Nick","region":"asia","work":"https://www.tomandnick.com/portfolio"},
-    {"id":"okgo","name":"STUDIO OKGO","region":"asia","work":"https://okgocorp.com/","note":"Official site links out to Behance only; no project added"}
-  ],
-  "projects": [
+ "checked": "2026-12-01",
+ "studios": [
+  {
+   "id": "pentagram",
+   "name": "Pentagram",
+   "region": "global",
+   "work": "https://www.pentagram.com/work"
+  },
+  {
+   "id": "koto",
+   "name": "Koto",
+   "region": "global",
+   "work": "https://koto.com/work"
+  },
+  {
+   "id": "wolffolins",
+   "name": "Wolff Olins",
+   "region": "global",
+   "work": "https://www.wolffolins.com/work"
+  },
+  {
+   "id": "sdl",
+   "name": "Stockholm Design Lab",
+   "region": "global",
+   "work": "https://www.stockholmdesignlab.se/work"
+  },
+  {
+   "id": "further",
+   "name": "Further",
+   "region": "global",
+   "work": "https://www.further.group/work",
+   "note": "formerly DesignStudio"
+  },
+  {
+   "id": "saffron",
+   "name": "Saffron",
+   "region": "global",
+   "work": "https://saffron-consultants.com/work"
+  },
+  {
+   "id": "portorocha",
+   "name": "PORTO ROCHA",
+   "region": "global",
+   "work": "https://www.portorocha.com/all"
+  },
+  {
+   "id": "mother",
+   "name": "Mother Design",
+   "region": "global",
+   "work": "https://www.motherdesign.com/work"
+  },
+  {
+   "id": "redantler",
+   "name": "Red Antler",
+   "region": "global",
+   "work": "https://www.redantler.com/work"
+  },
+  {
+   "id": "plusx",
+   "name": "Plus X",
+   "region": "asia",
+   "work": "https://plus-ex.com/",
+   "note": "Official site is canvas-based; project read via Design+"
+  },
+  {
+   "id": "cfc",
+   "name": "CFC",
+   "region": "asia",
+   "work": "https://contentformcontext.com/work"
+  },
+  {
+   "id": "huskyfox",
+   "name": "HuskyFox",
+   "region": "asia",
+   "work": "https://huskyfox.com/projects"
+  },
+  {
+   "id": "samseoul",
+   "name": "SAM SEOUL",
+   "region": "asia",
+   "work": "https://samseoul.com/branding"
+  },
+  {
+   "id": "fnt",
+   "name": "studio fnt",
+   "region": "asia",
+   "work": "https://studiofnt.com/Projects"
+  },
+  {
+   "id": "named",
+   "name": "named",
+   "region": "asia",
+   "work": "https://named-labs.com/",
+   "note": "Official site did not load on 2026-12-01; no project added"
+  },
+  {
+   "id": "tomandnick",
+   "name": "Tom&Nick",
+   "region": "asia",
+   "work": "https://www.tomandnick.com/portfolio"
+  },
+  {
+   "id": "okgo",
+   "name": "STUDIO OKGO",
+   "region": "asia",
+   "work": "https://okgocorp.com/",
+   "note": "Official site links out to Behance only; no project added"
+  }
+ ],
+ "projects": [
+  {
+   "id": "pentagram-esika",
+   "studio": "pentagram",
+   "brand": "Ésika",
+   "title": "Ésika",
+   "url": "https://www.pentagram.com/work/esika",
+   "date": {
+    "published": "2026-11-26",
+    "basis": "Pentagram news listing",
+    "press": []
+   },
+   "sum": {
+    "en": "A 1970s–80s fashion-magazine logotype and a fruit-and-berry palette lift a Latin American beauty brand.",
+    "ko": "70~80년대 패션 잡지풍 로고타입과 과일·베리 팔레트로 라틴아메리카 뷰티 브랜드의 격을 끌어올렸다."
+   },
+   "context": {
+    "en": "Ésika is a Peru-based beauty company sold through a network of independent consultants, many of them women building their own businesses. Pentagram (partner Marina Willer, London) was asked to raise the identity to the quality of the products and to make one system work across every product line.",
+    "ko": "에시카는 페루 기반 뷰티 기업으로, 독립 뷰티 컨설턴트 네트워크를 통해 판매한다. 펜타그램(파트너 마리나 윌러, 런던)은 제품 품질에 걸맞게 아이덴티티를 끌어올리고, 모든 제품 라인에 통하는 하나의 시스템을 만드는 과제를 맡았다."
+   },
+   "decisions": [
     {
-      "id":"pentagram-esika","studio":"pentagram","brand":"Ésika","title":"Ésika",
-      "url":"https://www.pentagram.com/work/esika",
-      "date":{"published":"2026-11-26","basis":"Pentagram news listing","press":[]},
-      "sum":{"en":"A 1970s–80s fashion-magazine logotype and a fruit-and-berry palette lift a Latin American beauty brand.","ko":"70~80년대 패션 잡지풍 로고타입과 과일·베리 팔레트로 라틴아메리카 뷰티 브랜드의 격을 끌어올렸다."},
-      "context":{"en":"Ésika is a Peru-based beauty company sold through a network of independent consultants, many of them women building their own businesses. Pentagram (partner Marina Willer, London) was asked to raise the identity to the quality of the products and to make one system work across every product line.","ko":"에시카는 페루 기반 뷰티 기업으로, 독립 뷰티 컨설턴트 네트워크를 통해 판매한다. 펜타그램(파트너 마리나 윌러, 런던)은 제품 품질에 걸맞게 아이덴티티를 끌어올리고, 모든 제품 라인에 통하는 하나의 시스템을 만드는 과제를 맡았다."},
-      "decisions":[
-        {"en":"Logotype: a bold uppercase mark customised from Blaze Type's Relais Display, referencing high-fashion magazines of the late 1970s and 1980s.","ko":"로고타입: Blaze Type의 Relais Display를 커스터마이즈한 굵은 대문자. 70년대 말~80년대 하이패션 잡지를 참조했다."},
-        {"en":"Secondary type: Displaay's Hellix, a variable geometric sans with enough range to flex across the portfolio.","ko":"보조 서체: Displaay의 Hellix. 가변 기하학 산세리프로, 폭넓은 스타일 덕에 제품군 전반에 맞춰 쓸 수 있다."},
-        {"en":"Colour: the signature red is kept; four fruit- and berry-inspired shades join it, with black, white, beige and occasional bright yellow.","ko":"컬러: 시그니처 레드는 유지하고, 과일·베리에서 온 네 가지 색과 블랙·화이트·베이지, 가끔 쓰는 밝은 옐로를 더했다."},
-        {"en":"Sub-brands: Colorfix (long-wear make-up) and ÉsikaPro (professional artistry) each get a distinct identity inside the system.","ko":"서브 브랜드: 롱웨어 메이크업 Colorfix와 전문가 라인 ÉsikaPro에 각각 구분되는 아이덴티티를 줬다."},
-        {"en":"Photography art-directed end to end by Pentagram, balancing aspirational and relatable with an editorial lens.","ko":"사진은 펜타그램이 준비부터 리터칭까지 직접 아트 디렉팅했다. 동경과 친근함 사이의 균형을 에디토리얼 시선으로 잡았다."}
-      ],
-      "images":[
-        "https://pentagram-production.imgix.net/d921fbc1-19df-4321-babc-579a9ff80335/MW_Esika_01B.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=150%2C0%2C2699%2C1687&w=1500&fit=crop&dpr=2&h=935&s=0e1db3ff608e8dcaab182e0493955b74",
-        "https://pentagram-production.imgix.net/f8a26db8-60f8-4502-b71a-3bb396f38ac3/MW_Esika_02C.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C2000%2C2281&w=740&dpr=2&s=effedcc0257996a3e1f71ce8d75d6061",
-        "https://pentagram-production.imgix.net/46f756b6-3422-4d63-bf81-062b5570ba94/MW_Esika_04.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3000%2C1687&w=1500&crop=1&dpr=2&fit=crop&h=844&s=935666cb9715349456a1e40166b42da2",
-        "https://pentagram-production.imgix.net/46f756b6-3422-4d63-bf81-062b5570ba94/MW_Esika_05.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C2000%2C2281&w=740&dpr=2&s=f38a21b5fdb41187d82768cf87438f41",
-        "https://pentagram-production.imgix.net/46f756b6-3422-4d63-bf81-062b5570ba94/MW_Esika_07.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3000%2C1687&w=1500&crop=1&dpr=2&fit=crop&h=844&s=b613198896caa43f865be32024d9cbd8",
-        "https://pentagram-production.imgix.net/46f756b6-3422-4d63-bf81-062b5570ba94/MW_Esika_08.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C2000%2C2281&w=740&dpr=2&s=f6a1b59660f7fc701bc6f553ce2a3207",
-        "https://pentagram-production.imgix.net/46f756b6-3422-4d63-bf81-062b5570ba94/MW_Esika_10.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3000%2C1687&w=1500&crop=1&dpr=2&fit=crop&h=844&s=9ea8e6874082465ef4eeb334c1996fdf"
-      ]
+     "en": "Logotype: a bold uppercase mark customised from Blaze Type's Relais Display, referencing high-fashion magazines of the late 1970s and 1980s.",
+     "ko": "로고타입: Blaze Type의 Relais Display를 커스터마이즈한 굵은 대문자. 70년대 말~80년대 하이패션 잡지를 참조했다."
     },
     {
-      "id":"pentagram-parker","studio":"pentagram","brand":"Parker Institute","title":"Parker Institute",
-      "url":"https://www.pentagram.com/work/parker-institute",
-      "date":{"published":"2026-11-20","basis":"Pentagram news listing","press":[]},
-      "sum":{"en":"A shorter name, the line “Cancer Ends Here”, and a square that multiplies to show a research network.","ko":"짧아진 이름, ‘Cancer Ends Here’라는 한 줄, 그리고 증식하는 사각형으로 연구 네트워크를 보여준다."},
-      "context":{"en":"The Parker Institute for Cancer Immunotherapy has spent a decade linking researchers, funders and companies. Pentagram (partner Giorgia Lupi) renamed it Parker Institute and built an identity and website to widen its base of partners.","ko":"파커 암면역치료 연구소는 10년간 연구자·후원자·기업을 연결해왔다. 펜타그램(파트너 조르지아 루피)은 이름을 ‘Parker Institute’로 줄이고, 파트너층을 넓히기 위한 아이덴티티와 웹사이트를 만들었다."},
-      "decisions":[
-        {"en":"Name cut to “Parker Institute”; tagline “Cancer Ends Here” closes every web page.","ko":"이름을 ‘Parker Institute’로 줄였다. 웹사이트의 모든 페이지는 ‘Cancer Ends Here’로 끝난다."},
-        {"en":"A condensed sans logotype paired with a bookish serif for longer reading.","ko":"압축형 산세리프 로고타입에, 긴 글을 위한 책 같은 세리프를 짝지었다."},
-        {"en":"A single square, used alone, in motion and in multiples, stands for researchers, discoveries and spin-out companies.","ko":"사각형 하나를 단독으로, 움직임으로, 여러 개로 써서 연구자·발견·창업 기업을 나타낸다."},
-        {"en":"Its model of overlapping discovery phases is drawn as a ‘ripple’ graphic that animates step by step on the site.","ko":"겹치는 연구 단계를 ‘파문’ 그래픽으로 그렸고, 웹사이트에서는 단계별로 움직이며 설명한다."}
-      ],
-      "images":[
-        "https://pentagram-production.imgix.net/4a7214ac-74ef-4dff-a8b6-03e970fac75c/WEB_03_Static.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C1920%2C1080&w=1500&crop=1&dpr=2&fit=crop&h=844&s=beb7ca6d139bddfe2bb2b0c7dd88a4e1"
-      ]
+     "en": "Secondary type: Displaay's Hellix, a variable geometric sans with enough range to flex across the portfolio.",
+     "ko": "보조 서체: Displaay의 Hellix. 가변 기하학 산세리프로, 폭넓은 스타일 덕에 제품군 전반에 맞춰 쓸 수 있다."
     },
     {
-      "id":"pentagram-philharmonia","studio":"pentagram","brand":"Philharmonia","title":"Philharmonia",
-      "url":"https://www.pentagram.com/work/philharmonia",
-      "date":{"published":null,"basis":"No date on the project page","press":[]},
-      "sum":{"en":"A stacked logo that follows the rhythm of the spoken name, refreshed for the orchestra’s 80th season.","ko":"이름을 소리 내어 읽는 리듬을 따라 쌓은 로고. 오케스트라 창단 80주년 시즌을 위한 리프레시."},
-      "context":{"en":"London’s Philharmonia, founded in 1945, wanted to mark its 80th anniversary while signalling its push for new audiences and its recording heritage. Partner Harry Pearce led the refresh.","ko":"1945년 창단한 런던 필하모니아가 80주년을 기념하면서, 새 관객 확보와 레코딩 유산을 함께 드러내고자 했다. 파트너 해리 피어스가 리프레시를 이끌었다."},
-      "decisions":[
-        {"en":"Two marks: a conventional wordmark in Dinamo’s ABC Oracle Black with a few redrawn characters, and an expressive stacked logo.","ko":"마크는 두 가지다. Dinamo의 ABC Oracle Black에 몇 글자를 다시 그린 기본 워드마크, 그리고 표현용 스택 로고."},
-        {"en":"The stacked logo can be re-imagined each season to suit the programme.","ko":"스택 로고는 시즌마다 프로그램에 맞춰 새롭게 바꿀 수 있다."},
-        {"en":"A warmer red runs across music stands, programmes, tote bags and the transport lorry.","ko":"더 따뜻해진 레드가 보면대, 프로그램북, 토트백, 운송 트럭까지 이어진다."},
-        {"en":"Anniversary variant: a fluid gold “80” over the stacked logo in white on black.","ko":"80주년 버전은 검은 바탕 흰 스택 로고 위에 흐르는 금색 ‘80’을 얹었다."}
-      ],
-      "images":[
-        "https://pentagram-production.imgix.net/d76b31f9-27ce-4f56-a593-a27b35025fc7/HP_Philharmonia_09.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C4870%2C2739&w=1500&crop=1&dpr=2&fit=crop&h=844&s=455557af8c9bc4cc182bb1eb80c19c71",
-        "https://pentagram-production.imgix.net/d76b31f9-27ce-4f56-a593-a27b35025fc7/HP_Philharmonia_08.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C30%2C2266%2C2566&w=740&dpr=2&s=9159890da39b36758ec7fc7774435b9a",
-        "https://pentagram-production.imgix.net/c681931b-3905-4ffd-90fd-1daa2b4d8f66/HP_Philharmonia_111.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C2266%2C2560&w=740&dpr=2&s=f33ac5b38c7b15630172243d9b4b1ec8",
-        "https://pentagram-production.imgix.net/4c8fd37b-7ac6-4510-b7e5-a4a6078fa3a0/HP_Philharmonia_13.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3200%2C1876&w=1500&crop=1&dpr=2&fit=crop&h=879&s=7776482f555dbc8cc64205e566112dd0",
-        "https://pentagram-production.imgix.net/d76b31f9-27ce-4f56-a593-a27b35025fc7/HP_Philharmonia_16.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C2266%2C2560&w=740&dpr=2&s=b065939c416cc089f0172329f1269192",
-        "https://pentagram-production.imgix.net/d76b31f9-27ce-4f56-a593-a27b35025fc7/HP_Philharmonia_17.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C2266%2C2596&w=740&dpr=2&s=bdbc444afb6a8263308afba6decbae89"
-      ]
+     "en": "Colour: the signature red is kept; four fruit- and berry-inspired shades join it, with black, white, beige and occasional bright yellow.",
+     "ko": "컬러: 시그니처 레드는 유지하고, 과일·베리에서 온 네 가지 색과 블랙·화이트·베이지, 가끔 쓰는 밝은 옐로를 더했다."
     },
     {
-      "id":"koto-nubank","studio":"koto","brand":"Nubank","title":"Nubank",
-      "url":"https://koto.com/projects/nubank",
-      "date":{"published":"2026-06-10","basis":"Full design release date reported by Design Compass; Koto page shows 2026","press":[{"outlet":"Design Compass","date":"2026-11-24","url":"https://designcompass.org/2026/11/24/nubank-rebrand-nu-sans/"}]},
-      "sum":{"en":"One modular system lets a 140-million-customer bank stretch from everyday purple to a premium Ultravioleta tier.","ko":"하나의 모듈 시스템으로, 고객 1억 4천만 명의 은행이 일상의 퍼플부터 프리미엄 울트라비올레타까지 뻗어간다."},
-      "context":{"en":"Nubank outgrew a brand built for a smaller, simpler company as it added markets, products and audiences. Koto’s New York team rebuilt the brand and digital system so personal, teen and business products read as one Nu.","ko":"누뱅크는 시장·상품·고객층이 늘면서, 작고 단순했던 시절의 브랜드로는 감당이 어려워졌다. 코토 뉴욕팀은 개인·10대·사업자 상품이 모두 하나의 ‘Nu’로 읽히도록 브랜드와 디지털 시스템을 다시 짰다."},
-      "decisions":[
-        {"en":"Nu Sans: the curve where ‘n’ and ‘u’ interlock in the logo is extended into a full family of 32 weights and widths.","ko":"Nu Sans: 로고에서 n과 u가 맞물리는 곡선을 서체 전체로 확장해, 굵기·폭 32종의 패밀리를 만들었다."},
-        {"en":"Display and Text cuts; tabular numerals keep amounts aligned in transaction lists.","ko":"디스플레이용과 본문용을 나눴고, 고정폭 숫자로 거래 내역의 금액이 세로로 정렬되게 했다."},
-        {"en":"Default logo: white ‘nu’ in a purple square, so it survives on partner screens Nubank can’t control.","ko":"기본 로고는 보라색 사각형 안의 흰 ‘nu’. 누뱅크가 배경을 통제할 수 없는 제휴사 화면에서도 알아볼 수 있게 했다."},
-        {"en":"Tiers: Croma turns yellow-led and expressive; Ultravioleta uses deep purple with gold, brown and sand, heavier strokes and more white space.","ko":"등급별 차이: 크로마는 옐로 중심으로 표현을 키우고, 울트라비올레타는 딥 퍼플에 골드·브라운·샌드, 더 굵은 획과 넓은 여백을 쓴다."},
-        {"en":"Photography of people living their lives instead of abstract finance imagery; illustrations that animate down to in-app moments.","ko":"추상적인 금융 이미지 대신 일상을 사는 사람들을 찍었고, 앱 속 작은 인터랙션까지 움직이는 일러스트를 썼다."}
-      ],
-      "images":[
-        "https://cdn.sanity.io/images/sbsn7wuy/production/47218f6bf2730fb33143c6b9a6a1c38ff4af1ac2-3840x2160.jpg?w=2000",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/3e660ccff739c271ea41f8027501ef62400ed88e-3840x2160.jpg?w=2000",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/76a708f5b5d42853a4632986131f7011c6db51c3-2160x2700.jpg?w=1400",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/0bd86b43bf064f2588d6424d0f0f6ce2dc57e4a0-1920x1080.jpg?w=2000",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/6179b029f562c67e0d2816a9492d44c7d58211b3-2160x2700.jpg?w=1400",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/333d550c73c1bc23ccf16d42c6f491c8fe444527-2160x2700.jpg?w=1400",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/d8a9ecd80f3178d536b0e86cda7ce6ecca09121b-2160x1296.jpg?w=2000"
-      ]
+     "en": "Sub-brands: Colorfix (long-wear make-up) and ÉsikaPro (professional artistry) each get a distinct identity inside the system.",
+     "ko": "서브 브랜드: 롱웨어 메이크업 Colorfix와 전문가 라인 ÉsikaPro에 각각 구분되는 아이덴티티를 줬다."
     },
     {
-      "id":"mother-mlb","studio":"mother","brand":"Major League Baseball","title":"MLB",
-      "url":"https://www.motherdesign.com/work/mlb",
-      "date":{"published":null,"basis":"No date on the project page; Opening Day 2025 rollout shown","press":[{"outlet":"It’s Nice That","date":"2026-11-16","url":"https://www.itsnicethat.com/articles/mother-design-major-league-baseball-brand-refresh-graphic-design-project-161126"}]},
-      "sum":{"en":"Five custom typefaces and a brand matrix that decides how expressive each MLB product is allowed to be.","ko":"다섯 개의 전용 서체, 그리고 MLB 상품마다 얼마나 표현적이어도 되는지 정하는 브랜드 매트릭스."},
-      "context":{"en":"Over two and a half years, Mother Design rebuilt the architecture and design system of MLB’s parent brand under the idea “Modernize Nostalgia”, part of the league’s “Baseball Is Something Else” platform.","ko":"마더 디자인은 2년 반 동안 ‘Modernize Nostalgia’라는 생각 아래 MLB 모(母)브랜드의 체계와 디자인 시스템을 다시 세웠다. 리그의 ‘Baseball Is Something Else’ 플랫폼의 일부다."},
-      "decisions":[
-        {"en":"The 1968 batter silhouette stays untouched; only the MLB wordmark is updated to fit the system.","ko":"1968년의 타자 실루엣은 그대로 두고, MLB 워드마크만 시스템에 맞게 손봤다."},
-        {"en":"Five faces: MLB Franklin, MLB Clarendon (condensed slab), MLB Script, MLB Block (octagonal) and MLB Flare (hand-lettering).","ko":"서체 다섯 종: MLB Franklin, MLB Clarendon(압축 슬래브), MLB Script, MLB Block(팔각형), MLB Flare(손글씨풍)."},
-        {"en":"Core, Extended and Expressive palettes map to the architecture; club colours add the vivid end.","ko":"코어·확장·표현 팔레트를 브랜드 체계에 대응시켰고, 구단 컬러로 선명한 색을 더했다."},
-        {"en":"‘Shapes of the game’: graphics from the logo’s rounded rectangle, home plate, scoreboard lines and the field seen from above.","ko":"‘경기의 형태’: 로고의 둥근 사각형, 홈플레이트, 전광판 선, 위에서 본 경기장에서 그래픽 요소를 끌어냈다."},
-        {"en":"A matrix plots each product by closeness to gameplay: ticketing gets direct systems, social gets expressive ones.","ko":"매트릭스로 각 상품을 경기와의 거리에 따라 배치했다. 티켓 앱은 직관적으로, 소셜은 표현적으로 간다."}
-      ],
-      "images":[
-        "https://cdn.sanity.io/images/a7img0jk/production/ecd6fe8874085f5009988f0c410c0a07f603f904-5872x3303.jpg?w=2000",
-        "https://cdn.sanity.io/images/a7img0jk/production/ae1c7d9e3b6d1a177d8df336af2283022f421780-5309x5972.png?w=1600",
-        "https://cdn.sanity.io/images/a7img0jk/production/48a0fe8b0294ddf1d6707dde8af85ba7d2fb4eff-4854x2731.png?w=2000",
-        "https://cdn.sanity.io/images/a7img0jk/production/73f1b0b24405448afec2e3b77d43577fa3eedcd0-5872x3303.png?w=2000",
-        "https://cdn.sanity.io/images/a7img0jk/production/86151dd5a5c953535e8569b5e6f0ee2ccac3d95f-4613x2594.png?w=2000",
-        "https://cdn.sanity.io/images/a7img0jk/production/9d1afc61897d5142bf2218fc48250f97b18ed1d5-5872x3303.png?w=2000"
-      ]
-    },
-    {
-      "id":"koto-amazon","studio":"koto","brand":"Amazon","title":"Amazon",
-      "url":"https://koto.com/projects/amazon",
-      "date":{"published":"2025","basis":"Year on Koto project page","press":[]},
-      "sum":{"en":"The first logo update in over 20 years pulls 50+ sub-brands back to one smile, one orange and one typeface.","ko":"20여 년 만의 첫 로고 업데이트로, 50개 넘는 서브 브랜드를 하나의 스마일·오렌지·서체로 다시 묶었다."},
-      "context":{"en":"Amazon’s brand had splintered across 50+ sub-brands and 15+ markets, with teams making their own logos, colours and type. Koto spent 18 months building a shared system that keeps Amazon’s speed.","ko":"아마존 브랜드는 50개 넘는 서브 브랜드와 15개 넘는 시장으로 쪼개져, 팀마다 로고·컬러·서체를 따로 만들고 있었다. 코토는 18개월 동안 아마존의 속도를 해치지 않는 공통 시스템을 만들었다."},
-      "decisions":[
-        {"en":"The arrow is played down for a deeper smile; letterforms redrawn; Amazon Logo Sans builds every sub-brand logotype.","ko":"화살표는 줄이고 스마일을 더 깊게 했다. 글자를 다시 그렸고, Amazon Logo Sans라는 알파벳으로 모든 서브 브랜드 로고타입을 만든다."},
-        {"en":"Ember (built for Kindle) evolved into Ember Modern, covering 364 languages from billboard to UI.","ko":"킨들용으로 만든 Ember를 Ember Modern으로 발전시켜, 광고판부터 UI까지 364개 언어를 지원한다."},
-        {"en":"Many oranges become one “Smile Orange”; Prime moves to a more saturated digital-first blue; Grocery leans fresh green.","ko":"여러 오렌지를 ‘Smile Orange’ 하나로 통합했다. 프라임은 더 채도 높은 디지털용 블루로, 식료품은 신선한 그린으로 간다."},
-        {"en":"Fixed elements hold the family; tone flexes by cohort — Devices get premium packaging, Health avoids clinical settings.","ko":"고정 요소가 패밀리를 묶고, 분야별로 톤이 달라진다. 디바이스는 고급 패키지, 헬스케어는 병원 같은 장면을 피한다."}
-      ],
-      "images":[
-        "https://cdn.sanity.io/images/sbsn7wuy/production/1215e875c046471acbe2215915a85be376b7583e-3840x2160.jpg?w=2000",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/fcb3565770b7f9c35e396b6ceb7b7ea569cec045-3840x2160.jpg?w=2000",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/5469f1244a6d80330a8b367db45c879733152922-3840x2160.jpg?w=2000",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/276e3a5cc544521938d8911f0c25045ed42727f0-2160x2700.jpg?w=1400",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/4e2275838d5c6e3fc46e450f94a7406f6a1c928b-2160x2700.jpg?w=1400",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/927427f9b035a6d07dd5d1609a245e583ad01eac-2160x1296.jpg?w=2000"
-      ]
-    },
-    {
-      "id":"koto-lyft","studio":"koto","brand":"Lyft","title":"Lyft",
-      "url":"https://koto.com/projects/lyft",
-      "date":{"published":"2025","basis":"Year on Koto project page","press":[]},
-      "sum":{"en":"Lyft grows up without blending in: rides reframed as moments of connection, not transactions.","ko":"리프트는 평범해지지 않으면서 성숙해졌다. 승차를 거래가 아닌 연결의 순간으로 다시 정의했다."},
-      "context":{"en":"Ten years in, rideshare had become a commodity. Koto helped Lyft sharpen its focus while keeping the human, slightly rebellious spirit it launched with.","ko":"10년이 지나 차량 공유는 차별점 없는 서비스가 됐다. 코토는 리프트가 출시 때의 인간적이고 살짝 반항적인 기질은 지키면서 초점을 더 날카롭게 하도록 도왔다."},
-      "decisions":[
-        {"en":"A refined logo, bold typography and a more energetic palette, with pink still leading.","ko":"로고를 다듬고, 타이포그래피를 대담하게, 팔레트를 더 활기차게 바꿨다. 핑크는 여전히 중심이다."},
-        {"en":"Photography centres people and the moments they share rather than cars.","ko":"사진은 차가 아니라 사람과 그들이 함께하는 순간에 초점을 둔다."},
-        {"en":"One system covers app screens, driver communications and out-of-home, built to scale with the business.","ko":"앱 화면, 드라이버 커뮤니케이션, 옥외광고를 하나의 시스템으로 묶었고, 사업이 커져도 확장되게 설계했다."}
-      ],
-      "images":[
-        "https://cdn.sanity.io/images/sbsn7wuy/production/1170191f7d886d93983f3069d1065aeb33df42be-3840x2160.png?w=2000",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/f6039b761d36e985bad153f776623a4b90506cd4-3840x2160.jpg?w=2000",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/acfafb6305bee43a71080868f672cea2401b4a58-2160x2700.png?w=1400",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/48e86f4bf8f5a86945a9e5902504f4cf1720bbf9-2160x2700.jpg?w=1400",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/c39d74312f80444b7c6540481caf66653c245406-3840x2160.jpg?w=2000",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/8b56189395fe407a206a56f0487863a687b3d2aa-2160x2700.jpg?w=1400"
-      ]
-    },
-    {
-      "id":"sdl-sigma","studio":"sdl","brand":"Sigma","title":"Sigma",
-      "url":"https://www.stockholmdesignlab.se/work/sigma",
-      "date":{"published":"2025","basis":"Global launch in early 2025, per SDL page","press":[]},
-      "sum":{"en":"A lens-like geometric sigma, a semi-serif with Japanese-inspired serifs, and craft-paper packaging at mass scale.","ko":"렌즈를 닮은 기하학 시그마, 일본 글씨에서 온 세리프의 세미세리프, 대량생산에도 통하는 크라프트지 패키지."},
-      "context":{"en":"Sigma, a family-owned Japanese camera and lens maker founded in 1961, builds everything at its Aizu factory. It wanted that obsession with quality to be visible across a more coherent brand and customer experience.","ko":"1961년 설립된 일본 가족 기업 시그마는 모든 제품을 아이즈 공장에서 만든다. 그 품질에 대한 집착이 더 일관된 브랜드·고객 경험 전반에서 보이길 원했다."},
-      "decisions":[
-        {"en":"The old Greek sigma is dropped; a new geometric sigma uses a circle twice to reference the lens.","ko":"기존의 그리스 문자 시그마를 버리고, 원을 두 번 써서 렌즈를 떠올리게 하는 새 기하학 시그마를 만들었다."},
-        {"en":"Custom Sigma Sans and Sigma Serif — a semi-serif on the Sans skeleton with serifs from Japanese lettering.","ko":"전용 서체 Sigma Sans와 Sigma Serif. 세리프 쪽은 Sans 골격에 일본 글씨에서 온 세리프를 단 세미세리프다."},
-        {"en":"Packaging: Japanese craft paper and premium print carry one colour and type system from outer box to manual and warranty, at mass-production scale.","ko":"패키지: 일본 크라프트지와 고급 인쇄로, 겉상자부터 설명서·보증서까지 같은 컬러·서체 체계를 이어간다. 대량생산 규모에서도 돌아가게 설계했다."},
-        {"en":"Characters “Light” and “Shadow” guide customers through support and repair.","ko":"‘빛’과 ‘그림자’라는 캐릭터가 고객지원과 수리 과정을 안내한다."}
-      ],
-      "images":[
-        "https://cdn.sanity.io/images/6uvtz1ot/production/d41106ff9498baafd17869bfce2b543ebb5734d3-2880x2160.png?w=2000",
-        "https://cdn.sanity.io/images/6uvtz1ot/production/39ea05bf221d530dc4c3f509373fc5354701ffb4-1264x948.png",
-        "https://cdn.sanity.io/images/6uvtz1ot/production/628a8e925b13fb5ad2ed0b17681c807ecb192a31-2161x2160.png?w=1600",
-        "https://cdn.sanity.io/images/6uvtz1ot/production/478e70482240bc5a995dcb9a333db5ca5650bd0c-2270x1800.png?w=1600",
-        "https://cdn.sanity.io/images/6uvtz1ot/production/876a1117a15d94c395c57d9d2e3930ec722c2fb4-3840x2160.png?w=2000",
-        "https://cdn.sanity.io/images/6uvtz1ot/production/6f2c155a4e0425e5ab0d91f4f8c79a0e2efb2f2f-2528x3137.png?w=1400"
-      ]
-    },
-    {
-      "id":"pr-tinder","studio":"portorocha","brand":"Tinder","title":"Tinder",
-      "url":"https://www.portorocha.com/tinder",
-      "date":{"published":null,"basis":"No date on the project page","press":[]},
-      "sum":{"en":"“Possibility is the point”: a flirtatious serif, a sharper flame and swipe-driven motion to win back Gen Z.","ko":"‘가능성이 핵심이다’: 유혹적인 세리프, 더 날카로운 불꽃, 스와이프에서 온 모션으로 Z세대를 되찾는다."},
-      "context":{"en":"PORTO ROCHA rebranded Tinder to shake off its hook-up image and win back Gen Z users, especially women looking for more agency.","ko":"포르토로차는 틴더의 ‘가벼운 만남 앱’ 이미지를 벗기고, Z세대 특히 주도권을 원하는 여성 사용자를 다시 끌어오기 위해 리브랜딩했다."},
-      "decisions":[
-        {"en":"An all-caps wordmark for scale and confidence; the flame redrawn with sharper detail and more tension in its curves.","ko":"규모감과 자신감을 위한 전부 대문자 워드마크. 불꽃은 디테일을 날카롭게, 곡선에 긴장감을 더해 다시 그렸다."},
-        {"en":"Society by AllCaps, a warm, flirtatious serif (often italic), paired with FT Regola for precision.","ko":"AllCaps의 Society(따뜻하고 유혹적인 세리프, 자주 이탤릭)를 정밀한 FT Regola와 짝지었다."},
-        {"en":"A slightly analog palette built around “Flame” red, with supporting hues that change by mood.","ko":"‘Flame’ 레드를 중심으로 한 살짝 아날로그한 팔레트. 보조색은 분위기에 따라 바뀐다."},
-        {"en":"Candid daters mixed with still-life metaphors — cherries, roses, butterflies, ropes.","ko":"실제 이용자의 자연스러운 사진에 체리·장미·나비·밧줄 같은 정물 은유를 섞었다."},
-        {"en":"Swipe-inspired transitions and typewriter-style type; in-app, the identity steps back so photos lead.","ko":"스와이프에서 온 전환과 타자기처럼 찍히는 글자. 앱 안에서는 아이덴티티가 물러나 사진이 앞에 선다."}
-      ],
-      "images":[
-        "https://images.prismic.io/portorocha/r_C5DwkJSTvDdzc7_Tinder_CaseStudy_01.jpg?auto=format&w=1800",
-        "https://images.prismic.io/portorocha/VjzwePbVIdivvjGB_Tinder_CaseStudy_Cherries.jpg?auto=format&w=1600",
-        "https://images.prismic.io/portorocha/ZOtoIEujGPBBRKNl_Tinder_CaseStudy_Rose.jpg?auto=format&w=1600",
-        "https://images.prismic.io/portorocha/qaztxO6up8sylOzK_Tinder_CaseStudy_Butterflies.jpg?auto=format&w=1600",
-        "https://images.prismic.io/portorocha/T52AI5i3g3Wt3wKD_Tinder_CaseStudy_Ropes.jpg?auto=format&w=1600",
-        "https://images.prismic.io/portorocha/xe8fhkgMvmJpSqXi_Tinder_CaseStudy_Anthuriums.jpg?auto=format&w=1600"
-      ]
-    },
-    {
-      "id":"pr-fursys","studio":"portorocha","brand":"FURSYS","title":"FURSYS",
-      "url":"https://www.portorocha.com/fursys",
-      "date":{"published":null,"basis":"No date on the project page","press":[]},
-      "sum":{"en":"A Korean office-furniture maker heads to the US with a modular wordmark and a bilingual custom sans.","ko":"한국 사무가구 기업이 모듈형 워드마크와 한·영 전용 산세리프를 들고 미국 시장으로 간다."},
-      "context":{"en":"Fursys, founded in 1983, repositioned for global and US expansion in a crowded market around the vision “Make Room for Reinvention”.","ko":"1983년 설립된 퍼시스는 경쟁이 치열한 글로벌·미국 시장 진출을 위해 ‘Make Room for Reinvention’이라는 비전 아래 브랜드를 재정립했다."},
-      "decisions":[
-        {"en":"The wordmark sits on a shared grid that echoes the modularity of the furniture; the symbol is redrawn as “The Corner”.","ko":"워드마크는 가구의 모듈성을 닮은 공통 그리드 위에 섰고, 심볼은 ‘The Corner’로 다시 그렸다."},
-        {"en":"Fursys Sans: a custom family with matching Latin and Korean character sets.","ko":"Fursys Sans: 라틴과 한글 글자를 함께 맞춘 전용 서체 패밀리."},
-        {"en":"The signature red made more striking, with an expanded secondary palette.","ko":"시그니처 레드는 더 강렬하게, 보조 팔레트는 넓혔다."},
-        {"en":"Photography in three tiers — product, process, placement; illustrations from real users’ silhouettes and gestures.","ko":"사진은 제품·공정·공간 배치의 3단 구조. 일러스트는 실제 사용자의 실루엣과 몸짓에서 따왔다."}
-      ],
-      "images":[
-        "https://images.prismic.io/portorocha/aUf8Y-XenUSrdZRf_Fursys_CaseStudy_01.jpg?auto=format&w=1800",
-        "https://images.prismic.io/portorocha/14jkO2R6bZcjoXqn_Fursys_CaseStudy_02.jpg?auto=format&w=1600",
-        "https://images.prismic.io/portorocha/xX96vD8hbIWME0Pm_Fursys_CaseStudy_05Couch.jpg?auto=format&w=1600",
-        "https://images.prismic.io/portorocha/360jHkzGZNUh5iBv_Fursys_Factory.jpg?auto=format&w=1600",
-        "https://images.prismic.io/portorocha/Hf7Ryi2fuZTqEtfh_2608_FURSYS_BUSINESS-HUB-SONGPA_FIN--B--4.jpg?auto=format&w=1600",
-        "https://images.prismic.io/portorocha/i5zBIxFlS5OsciG__Fursys_CaseStudy_15_1.jpg?auto=format&w=1600"
-      ]
-    },
-    {
-      "id":"pr-momaps1","studio":"portorocha","brand":"MoMA PS1","title":"MoMA PS1",
-      "url":"https://www.portorocha.com/moma-ps1",
-      "date":{"published":null,"basis":"No date on the project page","press":[]},
-      "sum":{"en":"“PS1 IS YOUR PLACE”: a rotated logo, a chalkboard-green mural and bolder colour pairings to bring in new audiences.","ko":"‘PS1 IS YOUR PLACE’: 회전한 로고, 칠판색 벽화, 더 과감한 색 조합으로 새 관객을 부른다."},
-      "context":{"en":"Approaching its 50th anniversary, MoMA PS1 in Queens wanted to grow attendance with free admission, turning its experimental legacy into an open invitation.","ko":"개관 50주년을 앞둔 퀸즈의 MoMA PS1은 무료 입장과 함께 관람객을 늘리고, 실험적 유산을 열린 초대로 바꾸고자 했다."},
-      "decisions":[
-        {"en":"The logo is often rotated to suggest an alternative point of view.","ko":"로고를 자주 회전시켜 ‘다른 관점’을 암시한다."},
-        {"en":"The existing PS1 Slab (with Berton Hasebe) now leads type-driven layouts.","ko":"기존 서체 PS1 Slab(버튼 하세베와 제작)이 타이포 중심 레이아웃을 이끈다."},
-        {"en":"More tones and unexpected pairings distinguish programmes.","ko":"색을 늘리고 예상 밖의 조합으로 프로그램을 구분한다."},
-        {"en":"A chalkboard-green mural nods to the building’s past as a public school: “Your Place since 1976”.","ko":"공립학교였던 건물의 과거를 떠올리는 칠판색 벽화에 ‘Your Place since 1976’."}
-      ],
-      "images":[
-        "https://images.prismic.io/portorocha/z8SQD0q_1gPvphdF_4.jpg?auto=format&w=1800",
-        "https://images.prismic.io/portorocha/WRGGRuXCbNMPD7uK_Facade_PS1_Resized.jpg?auto=format&w=1600",
-        "https://images.prismic.io/portorocha/Qr4Bn2wXJbUBDjdu_1.jpg?auto=format&w=1600",
-        "https://images.prismic.io/portorocha/6QJemSaustsAYSpP__MoMA_PS1_7.jpg?auto=format&w=1600",
-        "https://images.prismic.io/portorocha/vN1ygQdGZuudde1S_21.jpg?auto=format&w=1600",
-        "https://images.prismic.io/portorocha/7QFmR__bCHjmhSZR_1.jpg?auto=format&w=1600"
-      ]
-    },
-    {
-      "id":"wo-blank-street","studio":"wolffolins","brand":"Blank Street","title":"Blank Street",
-      "url":"https://www.wolffolins.com/work/blank-street",
-      "date":{"published":null,"basis":"No project date on the page","press":[]},
-      "sum":{"en":"A logo framed like the original cart window, and greens that move from 6 AM to 6 PM.","ko":"첫 커피 카트의 창문을 닮은 로고, 오전 6시에서 오후 6시로 옮겨가는 그린."},
-      "context":{"en":"Blank Street started as a coffee cart in Williamsburg in 2020 and grew to dozens of locations. Its challenger-era brand no longer matched its ambition to become a cultural reference point.","ko":"블랭크 스트리트는 2020년 윌리엄스버그의 커피 카트로 시작해 수십 개 매장으로 커졌다. 도전자 시절의 브랜드로는 ‘문화적 기준점’이 되겠다는 야망을 담기 어려웠다."},
-      "decisions":[
-        {"en":"The logo system references the cart’s rectangular window — a blank space where connection happens.","ko":"로고 시스템은 카트의 직사각형 창을 참조한다. 연결이 일어나는 ‘빈 공간’이다."},
-        {"en":"Two typefaces with a set ratio: “Regular Sans” for ~70% of everyday use, “Remarkable Sans” for ~30% of special moments.","ko":"서체 두 개를 비율로 나눴다. 일상의 약 70%는 ‘Regular Sans’, 특별한 순간 약 30%는 ‘Remarkable Sans’."},
-        {"en":"A palette that shifts through the day, from “6 AM Green” to “6 PM Green”.","ko":"하루 동안 변하는 팔레트. ‘6 AM Green’부터 ‘6 PM Green’까지."},
-        {"en":"Products shot like sneaker releases, in a fashion and vintage-editorial style.","ko":"제품은 스니커즈 발매처럼, 패션·빈티지 에디토리얼 스타일로 찍었다."}
-      ],
-      "images":[
-        "https://images.ctfassets.net/4rnblstkg79m/5oLdTinlzaz42BAe9f255I/633bb4100d0b6d679b5e8edefd875ea6/Blank_Street_01.jpg?w=2000",
-        "https://images.ctfassets.net/4rnblstkg79m/4612T8yfG1aYz4A4uzssRm/1c236383a89408e7939ea332dcf8dab9/Blank_Street_03.jpg?w=1600",
-        "https://images.ctfassets.net/4rnblstkg79m/5W9azEcnGEM9Lf4xsqkKB1/4eb3ae6ef6207356f186358f3f47ba69/Blank_Street_04.jpg?w=1600",
-        "https://images.ctfassets.net/4rnblstkg79m/3il870x9egoU6DLW1JVB1n/de79f0ba778e85dcfae6efb60bfb7967/Blank_Street_05.jpg?w=1600",
-        "https://images.ctfassets.net/4rnblstkg79m/NyxZSrJzXN0XBoiPNh0Vu/d1d5bb60753ad612ca126e2decc10efa/Blank_Street_06.jpg?w=1600",
-        "https://images.ctfassets.net/4rnblstkg79m/3HqM32h7IFACgTJsuMhgZP/c3efb2ccce1d0887dc9f65a7c85437ba/Blank_Street_08.jpg?w=1600"
-      ]
-    },
-    {
-      "id":"wo-decathlon","studio":"wolffolins","brand":"Decathlon","title":"Decathlon",
-      "url":"https://www.wolffolins.com/work/decathlon",
-      "date":{"published":null,"basis":"No project date on the page","press":[]},
-      "sum":{"en":"85 brands folded into one Decathlon, signed by a new symbol, L’Orbit, on every product.","ko":"85개 브랜드를 하나의 데카트론으로 접고, 모든 제품에 새 심볼 ‘로르빗’을 붙였다."},
-      "context":{"en":"The world’s third-largest sports company wanted to turn a retailer brand into a global sports brand across 70 markets. Research showed people enjoy sport for wellness and fun more than winning — so the strategy was built around “wonder”.","ko":"세계 3위 스포츠 기업 데카트론은 유통 브랜드에서 70개 시장의 글로벌 스포츠 브랜드로 바뀌고자 했다. 사람들은 이기기보다 건강과 즐거움 때문에 운동한다는 조사 결과에 따라 ‘경이(wonder)’를 중심에 둔 전략을 세웠다."},
-      "decisions":[
-        {"en":"L’Orbit: a symbol of movement and circularity, its angle taken from the wordmark, with a peak for outdoor sport.","ko":"L’Orbit: 움직임과 순환을 담은 심볼. 각도는 워드마크에서 가져왔고, 아웃도어를 뜻하는 봉우리를 넣었다."},
-        {"en":"Decathlon Sans, designed with Grilli Type, with alternates that add movement.","ko":"그릴리 타입과 만든 Decathlon Sans. 움직임을 더하는 대체 글자를 넣었다."},
-        {"en":"The iconic blue refreshed; colour and icons flag innovation and sustainability benefits.","ko":"상징적인 블루를 새로 다듬었고, 컬러와 아이콘으로 혁신·지속가능성 혜택을 표시한다."},
-        {"en":"L’Orbit appears on every product, from beginner kit to pro.","ko":"입문용부터 프로용까지 모든 제품에 로르빗이 들어간다."}
-      ],
-      "images":[
-        "https://images.ctfassets.net/4rnblstkg79m/5kVe6nzYc8UiY4yGMYC3xh/060503949fe2ed821f55731d0e152718/DKT_CS_27_Cyclist_Orbit_3000x2000-2.jpg?w=2000",
-        "https://images.ctfassets.net/4rnblstkg79m/76vSqlHWC5fU8QN9mu9hy6/2ec48a9ff89d362befb03e23e08951f7/DKT_CS_04_Walkers_KV_3000x2000.jpeg?w=2000",
-        "https://images.ctfassets.net/4rnblstkg79m/6atcBKmwaJWzm5vNgtnTcW/85abe4099aeec88bc77f060c9374d0ba/DKT_CS_14_Backback_KV_3000x2000.jpg?w=2000",
-        "https://images.ctfassets.net/4rnblstkg79m/4AqdPGJ7u0RRku5REjRe11/e976c3f161f9df1da50d7d89b19fa1d4/DKT_CS_14_Move_Type_3000x2000.jpg?w=2000",
-        "https://images.ctfassets.net/4rnblstkg79m/2OIhD5BQcvaVFMTyjsNsSL/04c2f13af3b7966f1c95c8288ba408d3/DKT_CS_30_TrailRunner_3000x2000.jpg?w=2000"
-      ]
-    },
-    {
-      "id":"wo-sandals","studio":"wolffolins","brand":"Sandals & Beaches Resorts","title":"Sandals & Beaches",
-      "url":"https://www.wolffolins.com/work/sandals-and-beaches-resorts",
-      "date":{"published":null,"basis":"No project date on the page","press":[]},
-      "sum":{"en":"“Natural Vibrancy”: Caribbean sea blue and worn limestone, with keycards and room numbers turned into storytelling.","ko":"‘Natural Vibrancy’: 카리브해의 파랑과 닳은 석회암, 그리고 이야기가 된 키카드와 객실 번호."},
-      "context":{"en":"Sandals and its family-friendly sister brand Beaches needed to evolve for the future of Caribbean hospitality while staying rooted in the islands. Wolff Olins refreshed both identity systems and the guest journey.","ko":"샌들스와 가족형 자매 브랜드 비치스는 섬에 뿌리를 둔 채 카리브 호스피탈리티의 미래에 맞게 변해야 했다. 울프 올린스는 두 아이덴티티 시스템과 투숙 경험 전반을 새로 다듬었다."},
-      "decisions":[
-        {"en":"Bespoke typography that nods to Sandals’ famous wordmark rather than replacing it.","ko":"샌들스의 유명한 워드마크를 대체하지 않고, 그것을 떠올리게 하는 전용 타이포그래피를 만들었다."},
-        {"en":"Palette from the region: Caribbean sea blue, sun-baked limestone warmth.","ko":"지역에서 가져온 팔레트: 카리브해의 파랑, 햇볕에 데워진 석회암의 온기."},
-        {"en":"Signage, wayfinding, keycards and room numbers become storytelling tools.","ko":"사인, 길찾기, 키카드, 객실 번호까지 이야기를 전하는 도구로 바꿨다."},
-        {"en":"Photography that feels caught in the moment; the voice of a local insider sharing island secrets.","ko":"순간을 포착한 듯한 사진, 섬의 비밀을 알려주는 현지인 같은 말투."}
-      ],
-      "images":[
-        "https://images.ctfassets.net/4rnblstkg79m/7G1mD0376vpOiBvRrbEnu0/cfe76f59995b140bfe2435f4626f2b2e/01.png?w=2000",
-        "https://images.ctfassets.net/4rnblstkg79m/7BGfqw07o1obZ6JFM5ynis/1e76780f7bf70b0082c8b6bdb0f6ba12/WolffOlins_SandalsAndBeaches_03.png?w=1600",
-        "https://images.ctfassets.net/4rnblstkg79m/7wta1HgjEPCMTRSmT4cYeg/0717b82564ead7580d3d4550e24c7c82/WolffOlins_SandalsAndBeaches_04.png?w=1600",
-        "https://images.ctfassets.net/4rnblstkg79m/1PPXacYYQ81ieEbK1lWLJL/c5b030d9af298a806bc8b2c31b4c902e/WolffOlins_SandalsAndBeaches_05.png?w=1600",
-        "https://images.ctfassets.net/4rnblstkg79m/41ZYCKL57EBLw0K1TkQ0XW/1518ed7c7b25f807dccc86dde9b8128a/WolffOlins_SandalsAndBeaches_08.png?w=1600",
-        "https://images.ctfassets.net/4rnblstkg79m/1tkmn3edgHYNoVqC2odmty/b0668c706935fac523b3bfc0c32d848e/WolffOlins_SandalsAndBeaches_10.png?w=1600"
-      ]
-    },
-    {
-      "id":"further-krafton","studio":"further","brand":"Krafton","title":"Krafton",
-      "url":"https://www.further.group/work/krafton",
-      "date":{"published":null,"basis":"No date on the project page","press":[]},
-      "sum":{"en":"The PUBG studio trades an understated logo for one built on a dramatic perspective point.","ko":"배틀그라운드 개발사가 조용하던 로고를 극적인 원근 소실점 위의 로고로 바꿨다."},
-      "context":{"en":"Krafton wanted an identity for technology ambitions beyond games. Further built a new logo, pattern system, icons and toolkit around the line “Pioneer the undiscovered”.","ko":"크래프톤은 게임을 넘어선 기술 비전을 담을 아이덴티티가 필요했다. 퍼더는 ‘Pioneer the undiscovered’를 축으로 새 로고, 패턴 시스템, 아이콘, 툴킷을 만들었다."},
-      "decisions":[
-        {"en":"A bolder logo on a dramatic perspective point with sharp angles.","ko":"날카로운 각과 극적인 원근점 위에 세운 더 대담한 로고."},
-        {"en":"A perspective-driven pattern system that creates momentum in motion.","ko":"원근을 이용해 움직일 때 추진력을 만드는 패턴 시스템."},
-        {"en":"The symbol adapts into a logo for Krafton’s AI tool, Raon.","ko":"심볼을 변형해 크래프톤의 AI 도구 ‘라온’의 로고로 썼다."},
-        {"en":"Rolled out in a first international campaign in Shibuya, at Gamescom and G-Star Korea.","ko":"시부야의 첫 해외 캠페인, 게임스컴, 지스타에 적용했다."}
-      ],
-      "images":[
-        "https://cdn.prod.website-files.com/6849da698cb78e39e81215c3/6afdc1f15426c5349f99cb18_Krafton_01.png",
-        "https://cdn.prod.website-files.com/6849da698cb78e39e81215c3/6afc72f240cb6918414f54ca_Krafton_02.png",
-        "https://further.b-cdn.net/Work%20CMS/Krafton/Krafton_07.1.png",
-        "https://further.b-cdn.net/Work%20CMS/Krafton/Krafton_21.png",
-        "https://cdn.prod.website-files.com/6849da698cb78e39e81215c3/6afd7e2bf9d9dc48f37e3478_Krafton_24.png",
-        "https://further.b-cdn.net/Work%20CMS/Krafton/Krafton_25%20coat.png"
-      ]
-    },
-    {
-      "id":"saffron-newton","studio":"saffron","brand":"Newton","title":"Newton",
-      "url":"https://saffron-consultants.com/work/newton",
-      "date":{"published":null,"basis":"No date on the project page","press":[]},
-      "sum":{"en":"A ‘no results, no fee’ consultancy rebrands to be seen as a strategic delivery partner, not just an efficiency shop.","ko":"‘성과 없으면 보수도 없다’는 컨설팅사가 효율 개선 회사가 아닌 전략 실행 파트너로 보이도록 리브랜딩했다."},
-      "context":{"en":"Newton has worked for 20+ years on a radical ‘no results, no fee’ model. Research with Source Global found staff struggled to say how the firm had evolved, while clients still saw it mainly as an operational-efficiency firm.","ko":"뉴턴은 20년 넘게 ‘성과 없으면 보수 없음’ 모델로 일해왔다. Source Global과의 조사에서, 직원들은 회사가 어떻게 달라졌는지 설명하기 어려워했고 고객들은 여전히 운영 효율 회사로만 보고 있었다."},
-      "decisions":[
-        {"en":"Scope: positioning, brand architecture, identity, a delivery system and prototyping.","ko":"범위: 포지셔닝, 브랜드 아키텍처, 아이덴티티, 운영 시스템, 프로토타이핑."},
-        {"en":"The identity was developed with Newton’s sector, capability and marketing teams so it could scale across practices.","ko":"뉴턴의 산업·역량·마케팅 팀과 함께 개발해 사업부 전반으로 확장되게 했다."},
-        {"en":"Note: the case study’s design specifics (type, colour) are shown in images rather than text.","ko":"참고: 서체·컬러 같은 세부 내용은 케이스 스터디에서 글이 아니라 이미지로만 보여준다."}
-      ],
-      "images":[
-        "https://saffron.imgix.net/Case-Studies/Newton_CS/Newton_Overview.png?w=1800&auto=format",
-        "https://saffron.imgix.net/Case-Studies/Newton_CS/Newton_CS_Scaling_1.png?w=1600&auto=format",
-        "https://saffron.imgix.net/Case-Studies/Newton_CS/Newton_CS_Insight-led_1.png?w=1600&auto=format",
-        "https://saffron.imgix.net/Case-Studies/Newton_CS/Newton_Scaling_4.gif?w=1600&auto=format",
-        "https://saffron.imgix.net/Case-Studies/Newton_CS/Newton_CS_Impact_1.png?w=1600&auto=format",
-        "https://saffron.imgix.net/Case-Studies/Newton_CS/Newton_CS_Impact_2.png?w=1600&auto=format"
-      ]
-    },
-    {
-      "id":"mother-ms","studio":"mother","brand":"M&S","title":"M&S Home & Lingerie packaging",
-      "url":"https://www.motherdesign.com/work/m-and-s-packaging",
-      "date":{"published":null,"basis":"No date on the project page","press":[]},
-      "sum":{"en":"Sub-brands stripped off thousands of packs; a big M&S logo anchors every front.","ko":"수천 개 패키지에서 서브 브랜드를 걷어내고, 앞면은 큰 M&S 로고 하나로 잡았다."},
-      "context":{"en":"M&S Home and Lingerie packs were crowded with sub-brands, range names, claims and competing hierarchies. Mother Design rebuilt the system to match M&S’s newer, more stylish image and make shopping easier.","ko":"M&S 홈·란제리 패키지는 서브 브랜드, 라인 이름, 문구가 뒤엉켜 위계가 없었다. 마더 디자인은 새로워진 M&S 이미지에 맞추고 쇼핑을 쉽게 하도록 시스템을 다시 짰다."},
-      "decisions":[
-        {"en":"Pack front: a large M&S logo is the fixed anchor on every format; premium lines get spot-varnished black-on-black logos.","ko":"패키지 앞면: 모든 형태에서 큰 M&S 로고가 고정점이다. 프리미엄 라인은 블랙 위 블랙 부분 코팅 로고로 차이를 둔다."},
-        {"en":"One typeface, MS London, in different weights and shades; a custom numeral set calls out quantity and size on pack sides.","ko":"서체는 MS London 하나를 굵기와 톤만 바꿔 쓴다. 전용 숫자 세트로 옆면의 수량·사이즈를 강조한다."},
-        {"en":"By range: Home is restrained with elevated materials and a benefits grid along the front edge; Lingerie uses warm whites, charcoal type and colour-coded navigation; Body gets sensorial colour and high-contrast photography.","ko":"라인별 차이: 홈은 절제된 색과 고급 소재, 앞면 가장자리의 기능 그리드. 란제리는 웜 화이트·차콜 글자·색상별 분류. 바디는 감각적인 컬러와 고대비 사진."},
-        {"en":"Body moved from sub-brand to a range within core M&S.","ko":"바디는 서브 브랜드에서 M&S 본 브랜드 안의 한 라인으로 옮겼다."}
-      ],
-      "images":[
-        "https://cdn.sanity.io/images/a7img0jk/production/b964c68a85b65a863fa902952a4a543fb560e03b-9526x12697.jpg?w=1400",
-        "https://cdn.sanity.io/images/a7img0jk/production/365b783d955066e6ed3e083f4c982017ff73f978-7650x9900.jpg?w=1400",
-        "https://cdn.sanity.io/images/a7img0jk/production/1906d3aadc0989e024c1697ef4756ac2ffb07192-8700x11200.jpg?w=1400",
-        "https://cdn.sanity.io/images/a7img0jk/production/b7e04ff6f6177af622ab5a18a1a4384d7a4e3db0-7502x10000.jpg?w=1400",
-        "https://cdn.sanity.io/images/a7img0jk/production/cb4524bb0e3a4585e2036b69c5c72cbbda811095-8330x8330.jpg?w=1400",
-        "https://cdn.sanity.io/images/a7img0jk/production/82f5b00a7f3a508421479eb520d263a15e1fa720-8590x11451.jpg?w=1400"
-      ]
-    },
-    {
-      "id":"mother-purplegarden","studio":"mother","brand":"Purple Garden","title":"Purple Garden",
-      "url":"https://www.motherdesign.com/work/PurpleGarden",
-      "date":{"published":null,"basis":"No date on the project page","press":[]},
-      "sum":{"en":"Seven warm purples and a sprouting wordmark steer a psychic-services app away from category clichés.","ko":"일곱 가지 따뜻한 보라와 싹 트는 워드마크로, 심령 상담 앱을 업계 클리셰에서 떼어냈다."},
-      "context":{"en":"Purple Garden connects people with spiritual practitioners by phone or laptop. Mother built the brand on “A Living Practice” to avoid the urgency-driven messaging and visual clichés of the category.","ko":"퍼플 가든은 휴대폰이나 노트북으로 영적 상담가와 연결해준다. 마더는 이 업계 특유의 조급한 메시지와 시각 클리셰를 피하려고 ‘A Living Practice’를 중심에 뒀다."},
-      "decisions":[
-        {"en":"An ornate, organic wordmark designed for screens, with a flora-crystal-energy glyph for small spaces.","ko":"화면용으로 설계한 장식적이고 유기적인 워드마크, 작은 자리에는 꽃·크리스털·에너지에서 온 글리프."},
-        {"en":"“Living Type”: sprouting ligatures and branching curves.","ko":"‘Living Type’: 싹이 트는 합자와 가지 치는 곡선."},
-        {"en":"Seven warm purples that shift with mood — deliberately away from the bluish purples common in the category.","ko":"분위기에 따라 바뀌는 일곱 가지 따뜻한 보라. 업계에 흔한 푸른 보라에서 일부러 벗어났다."},
-        {"en":"Imagery from Hilma af Klint-style automatic drawing, cymatic patterns and solarised neon accents.","ko":"힐마 아프 클린트풍 자동기술 드로잉, 음파 패턴, 솔라리제이션 네온 포인트."}
-      ],
-      "images":[
-        "https://cdn.sanity.io/images/a7img0jk/production/2c83fc65e33daf23a64268fb095e548b155bb23d-7680x4320.png?w=2000",
-        "https://cdn.sanity.io/images/a7img0jk/production/076705dd3b6047b92702875db05804ac37139a52-2784x3496.png?w=1400",
-        "https://cdn.sanity.io/images/a7img0jk/production/2d5cbd01327b8eff6dd2f3f6115bce9557032100-1836x1832.png?w=1400",
-        "https://cdn.sanity.io/images/a7img0jk/production/6fd9bc7db038e69b6e3a8de4e35902edd35282e0-3732x2084.png?w=2000",
-        "https://cdn.sanity.io/images/a7img0jk/production/b77a751801d9594dd65f2080ccaae4a63ced34a2-2784x1669.png?w=2000",
-        "https://cdn.sanity.io/images/a7img0jk/production/fd4926c8f6f435004f468c41eaf02c4f463687fa-5632x3152.png?w=2000"
-      ]
-    },
-    {
-      "id":"ra-webbys","studio":"redantler","brand":"The Webby Awards","title":"Webbys: We Made It",
-      "url":"https://www.redantler.com/work/webbys",
-      "date":{"published":null,"basis":"No date on the project page","press":[]},
-      "sum":{"en":"Liquid-chrome frames and AI-rendered jello moulds for the Webbys’ 30th annual show.","ko":"웨비 어워드 30회를 위한 리퀴드 크롬 프레임과 AI로 렌더링한 젤리 몰드."},
-      "context":{"en":"Red Antler created the identity and campaign for the Webby Awards’ 30th annual show around the theme “We Made It”, from social toolkits to the hero video that opens the night.","ko":"레드 앤틀러는 웨비 어워드 30회 시상식의 아이덴티티와 캠페인을 ‘We Made It’이라는 주제로 만들었다. 소셜 툴킷부터 시상식을 여는 메인 영상까지 포함한다."},
-      "decisions":[
-        {"en":"A bold slab typeface and a saturated palette built to stand out in any environment.","ko":"어떤 환경에서도 눈에 띄도록 굵은 슬래브 서체와 채도 높은 팔레트를 썼다."},
-        {"en":"Liquid chrome 3D frames unify every asset.","ko":"리퀴드 크롬 3D 프레임이 모든 에셋을 하나로 묶는다."},
-        {"en":"AI-rendered jello moulds packed with culture, category and Webby references.","ko":"문화·부문·웨비 관련 레퍼런스를 꽉 채운, AI로 렌더링한 젤리 몰드."},
-        {"en":"Motion guidelines standardise animation across nominee and winner assets.","ko":"모션 가이드로 후보·수상자 에셋 전반의 애니메이션을 통일했다."}
-      ],
-      "images":[
-        "https://cdn.sanity.io/images/6q3eaif3/production/acff95e2d8c72199d6ae3f3124765e0cb74f79a4-7680x4320.jpg?fm=webp&w=2000",
-        "https://cdn.sanity.io/images/6q3eaif3/production/8b8dc8fbb21543616ed8d8a3876cf78633a3da56-5000x2813.jpg?fm=webp&w=2000",
-        "https://cdn.sanity.io/images/6q3eaif3/production/690c6d15a88082f48757c2e4056ab1a9d34895b6-1856x2304.jpg?fm=webp&w=1400",
-        "https://cdn.sanity.io/images/6q3eaif3/production/4edac5c910c11a4e1af3aa176483e7058c1b2ddf-4305x2422.jpg?fm=webp&w=2000",
-        "https://cdn.sanity.io/images/6q3eaif3/production/675dc876cf2385b6c5980ceebb85e20ce278f32a-1920x1080.png?fm=webp&w=2000"
-      ]
-    },
-    {
-      "id":"ra-cotopaxi","studio":"redantler","brand":"Cotopaxi","title":"Cotopaxi: Roll With It",
-      "url":"https://www.redantler.com/work/cotopaxi",
-      "date":{"published":null,"basis":"No date on the project page","press":[]},
-      "sum":{"en":"An outdoor-gear brand’s first hard-shell suitcase, sold to ‘bleisure’ travellers — llama cameo included.","ko":"아웃도어 브랜드의 첫 하드케이스 캐리어를 ‘블레저’ 여행자에게 판다. 라마 카메오 포함."},
-      "context":{"en":"Cotopaxi launched Coraza, its first rolling hard-shell suitcase. Red Antler built the campaign to move the brand from outdoor staple toward premium travel lifestyle; Fat Earth led channel strategy.","ko":"코토팍시가 첫 하드케이스 캐리어 ‘코라자’를 출시했다. 레드 앤틀러는 브랜드를 아웃도어 필수품에서 프리미엄 여행 라이프스타일로 옮기는 캠페인을 만들었고, 채널 전략은 Fat Earth가 맡았다."},
-      "decisions":[
-        {"en":"Platform “Roll With It” ties durability to flexibility and serendipity.","ko":"‘Roll With It’ 플랫폼으로 내구성을 유연함과 우연한 즐거움에 연결했다."},
-        {"en":"A hero film follows one traveller through changing plans, weather and pace.","ko":"메인 영상은 계획·날씨·속도가 바뀌는 여행자 한 명을 따라간다."},
-        {"en":"The brand llama returns as a recurring cameo.","ko":"브랜드의 라마가 반복 카메오로 등장한다."},
-        {"en":"Note: this is a campaign — the page doesn’t describe identity changes such as type or colour.","ko":"참고: 캠페인 작업이라 서체·컬러 같은 아이덴티티 변화는 페이지에 없다."}
-      ],
-      "images":[
-        "https://cdn.sanity.io/images/6q3eaif3/production/c4b20b4cca8c8811eab3e85f350c44d57537f4fb-961x1080.jpg?fm=webp&w=1200",
-        "https://cdn.sanity.io/images/6q3eaif3/production/5b84c6c75d423dab0896b1f6ce8c1b1e2866deec-959x1080.jpg?fm=webp&w=1200",
-        "https://cdn.sanity.io/images/6q3eaif3/production/2c5789c18996c5a95bad8f44a626371338101fc2-961x1080.jpg?fm=webp&w=1200",
-        "https://cdn.sanity.io/images/6q3eaif3/production/d71362bc605229c7157babd4ec1c36ae03ab955e-959x1080.jpg?fm=webp&w=1200"
-      ]
-    },
-    {
-      "id":"cfc-keep-korea-green","studio":"cfc","brand":"Yuhan-Kimberly · Keep Korea Green","title":"Keep Korea Green",
-      "titleKo":"우리강산 푸르게 푸르게",
-      "url":"https://contentformcontext.com/16a631a6255bab",
-      "date":{"published":"2026","basis":"Year on CFC project list; campaign’s 42nd year","press":[]},
-      "sum":{"en":"A 42-year-old environmental campaign gets a hand-drawn heart made of forest, river and bird.","ko":"42년 된 환경 캠페인에, 숲·강·새로 이뤄진 손그림 하트를 다시 그렸다."},
-      "context":{"en":"Keep Korea Green, Yuhan-Kimberly’s campaign since 1984, reached its 42nd year in 2026. CFC worked with the company’s sustainability and design teams to put forests at the centre as a climate response while keeping the campaign’s original spirit.","ko":"유한킴벌리가 1984년부터 이어온 ‘우리강산 푸르게 푸르게’가 2026년 42주년을 맞았다. CFC는 지속가능경영팀·디자인팀과 함께, 캠페인 정신은 지키면서 기후 위기에 대한 답으로서 숲을 중심에 뒀다."},
-      "decisions":[
-        {"en":"The emblem returns to the heart in the original 1984 logo; the heart is now built from a forest, a river and a small bird.","ko":"엠블럼은 1984년 원래 로고의 하트로 돌아갔다. 이번 하트는 숲, 강, 작은 새로 이뤄진다."},
-        {"en":"A soft, hand-drawn organic outline instead of geometric construction.","ko":"기하학적 구성이 아니라 부드러운 손그림 윤곽을 택했다."},
-        {"en":"Campaign type balances strength and warmth.","ko":"캠페인 서체는 힘과 따뜻함 사이의 균형을 잡았다."},
-        {"en":"Four-season illustrations expand into a wide palette and one system for many campaign activities.","ko":"사계절 일러스트가 넓은 팔레트로 확장되고, 다양한 캠페인 활동을 하나의 시스템으로 묶는다."}
-      ],
-      "images":[
-        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/76217680-ae3f-4849-922e-2a3e180a95ae_rw_3840.png?h=1912215100a9333e8ed7515f71387c4d",
-        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/c4a70117-4ce6-45f1-870c-0b9654487718_rw_3840.png?h=d4a6bfe210645b7d5dc1475253755fc3",
-        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/80fce166-46ae-4373-bd1a-118fa5d2636b_rw_3840.png?h=461db1ecf49e215bce20f897bd33ce1f",
-        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/c072b9f7-9053-47cc-9354-b50297df2a52_rw_1920.gif?h=9d69bad7d23bee5d01831c7901cee153",
-        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/da17216c-9cd7-4635-bc73-c6835570e514_rw_1920.jpg?h=3c4a7addf569a2a3363c98b707338b7c",
-        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/a0f759a9-a3e9-4185-bc42-a9e8c289db63_rw_3840.png?h=b1418dfaa2a57f9d5129e8b6f7c6face"
-      ]
-    },
-    {
-      "id":"cfc-hanssem","studio":"cfc","brand":"Hanssem","title":"Hanssem","titleKo":"한샘",
-      "url":"https://contentformcontext.com/hanssem-1",
-      "date":{"published":"2026","basis":"Year label on CFC project list; the CI renewal began in 2024","press":[]},
-      "sum":{"en":"The first CI renewal in 32 years cuts the block symbol from nine blocks to seven.","ko":"32년 만의 CI 리뉴얼. 블록 심볼을 9개에서 7개로 줄였다."},
-      "context":{"en":"Hanssem, founded in 1970, shaped Korean domestic interiors for decades. The renewal had to keep the red-yellow-blue block symbol, make it work in digital, and bring sub-brands into one system.","ko":"1970년 창립한 한샘은 한국 주거 문화를 이끌어왔다. 빨강·노랑·파랑 블록 심볼의 상징성은 지키면서 디지털에서도 잘 쓰이게 하고, 하위 브랜드를 하나의 체계로 묶어야 했다."},
-      "decisions":[
-        {"en":"Blocks reduced from nine to seven for versatility.","ko":"활용도를 위해 블록 수를 9개에서 7개로 줄였다."},
-        {"en":"Primary colours brightened and more saturated.","ko":"삼원색의 명도와 채도를 높여 더 선명하게 했다."},
-        {"en":"The new logotype borrows the symbol’s geometry in the H and the final M.","ko":"새 로고타입은 첫 글자 H와 끝 글자 M에 심볼의 기하학적 형태를 넣었다."},
-        {"en":"One identity system covers the parent and its sub-brands.","ko":"모 브랜드와 하위 브랜드를 하나의 아이덴티티 체계로 정리했다."}
-      ],
-      "images":[
-        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/cb0922c3-6ec7-4c12-bb8b-5d69e105cac7_rw_1920.jpg?h=6c32c20db01a74649beaaea8f145ce8c",
-        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/e7490a52-139b-4a41-86dc-e948f10e09df_rw_1920.jpg?h=cc9757a3a155310c60529c3018f16129",
-        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/384ebef3-ac73-4863-b4fd-1b1240fe6974_rw_1920.jpg?h=dd9c890edc47464b9897082e4a3d5045",
-        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/b86e7da7-4efd-4b6f-a095-8f5dc2820460_rw_1920.jpg?h=8ab96458527ea6522372a9b981ddbdce",
-        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/e803d25b-af9a-40d7-aec8-36bd41854980_rw_1920.jpg?h=9e76c8463eb7d439ab41bfebba6be23f",
-        "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/812a10db-3a9a-4e2a-bd92-9c14257ce297_rw_1920.jpg?h=7e57cd0a48e22258f42f82c6a2a3d913"
-      ]
-    },
-    {
-      "id":"tn-biblian","studio":"tomandnick","brand":"BIBLIAN","title":"BIBLIAN","titleKo":"비블리안",
-      "url":"https://www.tomandnick.com/biblian",
-      "date":{"published":"2026-07","basis":"Project period March–July 2026, per Tom&Nick page","press":[]},
-      "sum":{"en":"A haircare brand repositioned in the gap between ‘cosmetic’ and ‘derma’.","ko":"코스메틱과 더마 사이의 빈틈에 헤어케어 브랜드를 다시 자리 잡게 했다."},
-      "context":{"en":"BIBLIAN launched in 2023 with a co-founder from Davines and strong products, but unclear positioning held back growth. Tom&Nick redefined where it sits and built an identity that says it more directly.","ko":"비블리안은 다비네스 출신 코파운더의 전문성으로 2023년 출시해 제품력은 좋았지만, 포지셔닝이 모호해 성장에 한계가 있었다. 톰앤닉은 위치를 다시 정하고 이를 직관적으로 전하는 아이덴티티를 만들었다."},
-      "decisions":[
-        {"en":"Positioning: premium haircare splits into cosmetic (natural ingredients) and derma (hair-loss function); products now blur the line, and BIBLIAN claims that space.","ko":"포지셔닝: 프리미엄 헤어케어는 코스메틱(자연 유래)과 더마(탈모 기능)로 나뉘었지만 경계가 흐려지고 있다. 비블리안은 그 사이를 차지한다."},
-        {"en":"Vision kept as “Hair-Wellness for Urban Life”.","ko":"비전은 ‘도시인을 위한 헤어 웰니스’로 유지했다."},
-        {"en":"Identity and packaging rebuilt to express that position more intuitively (see images).","ko":"그 포지션이 더 직관적으로 읽히도록 아이덴티티와 패키지를 새로 만들었다(이미지 참고)."}
-      ],
-      "images":[
-        "https://contents.sixshop.com/thumbnails/uploadedFiles/158797/default/image_1791955449017_2500.jpg",
-        "https://contents.sixshop.com/thumbnails/uploadedFiles/158797/default/image_1791439050726_1000.png",
-        "https://contents.sixshop.com/thumbnails/uploadedFiles/158797/default/image_1791439056436_1000.png",
-        "https://contents.sixshop.com/thumbnails/uploadedFiles/158797/default/image_1791439061636_1000.png",
-        "https://contents.sixshop.com/uploadedFiles/158797/default/image_1791441806808.gif",
-        "https://contents.sixshop.com/thumbnails/uploadedFiles/158797/default/image_1791433745015_1000.png"
-      ]
-    },
-    {
-      "id":"sam-usimsa","studio":"samseoul","brand":"USIMSA","title":"USIMSA","titleKo":"유심사",
-      "url":"https://samseoul.com/branding/usimsa",
-      "date":{"published":"2026","basis":"Date field on SAM SEOUL project page","press":[]},
-      "sum":{"en":"“Turn On Your Journey”: the ‘i’ in the wordmark becomes a lever tilted at 75°.","ko":"‘여행을 켜는 유심사’: 워드마크의 i가 75° 기울어진 레버가 됐다."},
-      "context":{"en":"USIMSA is growing from eSIM/USIM sales into a wider travel platform. More features made the brand harder to remember, so SAM SEOUL redefined its role as the switch that starts a trip — “Core Energy”.","ko":"유심사는 eSIM·USIM 판매에서 여행 서비스 플랫폼으로 확장 중이다. 기능이 늘수록 브랜드가 흐려져, 샘서울은 유심사의 역할을 ‘여행을 시작하게 하는 스위치’, 즉 ‘Core Energy’로 다시 정의했다."},
-      "decisions":[
-        {"en":"One verb — ‘turn on’ — drives both language and visuals: “Turn On Your Journey”.","ko":"‘켜다’라는 동사 하나가 언어와 시각 체계를 모두 이끈다. ‘Turn On Your Journey, 여행을 켜는 유심사’."},
-        {"en":"The ‘i’ in the wordmark is a lever tilted 75°, the moment a trip starts.","ko":"워드마크의 i는 75° 기울어진 레버로, 여행이 시작되는 순간을 뜻한다."},
-        {"en":"Portals, light and gradients visualise the shift from everyday life into travel.","ko":"열리고 확장되는 포털, 빛, 그라데이션으로 일상에서 여행으로 넘어가는 감각을 표현했다."},
-        {"en":"Translucent 3D objects plus travel and service icons join emotion and function in one graphic system.","ko":"투명한 3D 오브젝트와 여행·서비스 아이콘으로 감성과 기능을 한 시스템 안에 연결했다."}
-      ],
-      "images":[
-        "https://framerusercontent.com/images/lkx9G1IywiLWEKclihw7F1NhQ.png?width=1600",
-        "https://framerusercontent.com/images/YC6LT3mFG5P4wkKFLWTD4GlRKYs.png?width=1600",
-        "https://framerusercontent.com/images/LVnTMIBFUI3kUpqHiAfBuX0CqN0.png?width=1600",
-        "https://framerusercontent.com/images/v03PjG3hdjkekf19VGRwwpuk.png?width=1600",
-        "https://framerusercontent.com/images/J28cRtlmqdKdKxxmMOFFFBH44c.png?width=1600",
-        "https://framerusercontent.com/images/lucoYMk3qE17jKp2wuA7sAt3Q.png?width=1600"
-      ]
-    },
-    {
-      "id":"px-unni","studio":"plusx","brand":"unni (formerly Gangnam Unni)","title":"unni","titleKo":"강남언니 → unni",
-      "url":"https://design.co.kr/article/170559/",
-      "source":"press",
-      "date":{"published":null,"basis":"Plus X official site is canvas-based; read via Design+","press":[{"outlet":"Design+","date":"2026-08-17","url":"https://design.co.kr/article/170559/"}]},
-      "sum":{"en":"A name change for global pronunciation, and a heart symbol that gains an arrow: ‘Beauty Navigator’.","ko":"해외에서 발음하기 쉽게 이름을 바꾸고, 하트 심볼에 화살표를 더해 ‘뷰티 내비게이터’가 됐다."},
-      "context":{"en":"Gangnam Unni, a beauty-medical platform launched in 2015, renamed itself “unni” to grow in Japan, Thailand and the US, where the original name caused pronunciation and meaning problems.","ko":"2015년 출시한 미용의료 플랫폼 강남언니가 일본·태국·미국 진출을 위해 이름을 ‘unni’로 바꿨다. 기존 이름은 해외 사용자가 발음하고 이해하기 어려웠다."},
-      "decisions":[
-        {"en":"Name, logo, app icon and wider assets renewed together.","ko":"이름, 로고, 앱 아이콘, 전반적인 시각 자산을 함께 새로 만들었다."},
-        {"en":"Season as display face, Pretendard for multilingual text and app consistency.","ko":"디스플레이 서체는 Season, 다국어 본문과 앱 일관성을 위해 Pretendard를 함께 쓴다."},
-        {"en":"Main Orange kept but made more saturated; Ivory and Plum as secondary colours.","ko":"메인 오렌지는 유지하되 채도를 높였고, 아이보리와 플럼을 보조색으로 썼다."},
-        {"en":"The heart gains an arrow and moves from 2D into 3D; a “Hold & Scroll” interaction connects scattered dots into the symbol.","ko":"하트에 화살표를 더하고 2D에서 3D로 확장했다. ‘Hold & Scroll’ 인터랙션으로 흩어진 점이 심볼로 모인다."},
-        {"en":"Korean and Japanese app experiences, which used to differ, now share one design system.","ko":"서로 달랐던 한국·일본 앱 경험을 하나의 디자인 시스템으로 통합했다."}
-      ],
-      "images":[
-        "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/08/12114515/20260812024514-20260812_024514.jpg"
-      ]
-    },
-    {
-      "id":"fnt-63","studio":"fnt","brand":"63 Building · Hanwha Life","title":"63 Building","titleKo":"63빌딩",
-      "url":"https://design.co.kr/article/165225/",
-      "source":"press",
-      "date":{"published":null,"basis":"Not found on studio fnt’s project list during this check","press":[{"outlet":"Design Compass","date":"2026-06-08","url":"https://designcompass.org/2026/06/08/63-building-rebranding/"},{"outlet":"Design+","date":"2026-08-12","url":"https://design.co.kr/article/165225/"}]},
-      "sum":{"en":"The golden window grid becomes a module, and the 6 and 3 reveal a four-leaf clover.","ko":"금빛 창문 격자가 모듈이 되고, 숫자 6과 3에서 네잎클로버가 나왔다."},
-      "context":{"en":"Seoul’s 63 Building reopened as a cultural complex with art, dining and lifestyle. Hanwha Life’s infrastructure team set the strategy; studio fnt designed an identity that reads the building’s own architecture rather than adding new ornament.","ko":"63빌딩이 예술·미식·라이프스타일 복합문화공간으로 다시 문을 열었다. 한화생명 인프라기획팀이 전략을 세웠고, studio fnt는 새로운 장식 대신 건물이 가진 건축적 자산을 해석해 아이덴티티를 만들었다."},
-      "decisions":[
-        {"en":"The number 63 itself leads the logo, since the name is already a strong city asset.","ko":"이름 자체가 강한 도시 자산이라, 숫자 63을 로고 전면에 세웠다."},
-        {"en":"A square grid module drawn from the gold window grid, with wider proportions and softened corners to feel relaxed rather than towering.","ko":"금빛 창문 격자에서 사각 그리드 모듈을 끌어냈다. 과시적인 수직성 대신 여유가 느껴지도록 가로 비례와 모서리 곡률을 조정했다."},
-        {"en":"The symmetry of 6 and 3 yields a four-leaf-clover symbol.","ko":"6과 3이 이루는 대칭에서 네잎클로버 형태의 심볼을 찾았다."},
-        {"en":"An “Urban Flow” palette from the Han River, gardens and fireworks.","ko":"한강, 정원, 불꽃에서 온 ‘어반 플로우’ 팔레트."}
-      ],
-      "images":[
-        "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/08/07152311/20260807062308-web_DSC00167.jpg"
-      ]
-    },
-    {
-      "id":"hf-alta","studio":"huskyfox","brand":"ALTA · Flagship AI","title":"ALTA",
-      "url":"https://huskyfox.com/projects/alta",
-      "date":{"published":null,"basis":"No date on the project page","press":[]},
-      "sum":{"en":"An AI styling app born from Cher’s computerised closet in ‘Clueless’ — built to read as a fashion brand, not a utility.","ko":"영화 ‘클루리스’ 속 셰어의 옷장에서 출발한 AI 스타일링 앱. 도구가 아니라 패션 브랜드로 읽히게 했다."},
-      "context":{"en":"ALTA lets users build an avatar, dress it and get daily outfit suggestions based on their wardrobe, weather and plans. HuskyFox’s identity aims to position it as a well-made AI brand for the whole fashion category.","ko":"ALTA는 아바타를 만들어 옷을 입혀보고, 옷장·날씨·일정에 맞춘 데일리 스타일을 추천받는 앱이다. 허스키폭스는 이를 패션 카테고리 전체를 대표하는 잘 만든 AI 브랜드로 자리 잡게 하는 아이덴티티를 만들었다."},
-      "decisions":[
-        {"en":"Philosophy: “styling begins with data”, connecting online and offline shopping.","ko":"철학: ‘스타일링은 데이터에서 시작된다’. 온라인과 오프라인 쇼핑을 잇는다."},
-        {"en":"Scope: creative direction, strategy, identity, graphic and application design.","ko":"범위: 크리에이티브 디렉션, 전략, 아이덴티티, 그래픽, 어플리케이션 디자인."},
-        {"en":"Note: the page carries most design detail in images rather than text.","ko":"참고: 디자인 세부 내용은 글보다 이미지로 보여준다."}
-      ],
-      "images":[
-        "https://huskyfox.com/wp/wp-content/uploads/2026/06/02.jpg",
-        "https://huskyfox.com/wp/wp-content/uploads/2026/06/04.jpg",
-        "https://huskyfox.com/wp/wp-content/uploads/2026/06/05.jpg",
-        "https://huskyfox.com/wp/wp-content/uploads/2026/06/06.gif",
-        "https://huskyfox.com/wp/wp-content/uploads/2026/06/07.jpg",
-        "https://huskyfox.com/wp/wp-content/uploads/2026/06/08.jpg"
-      ]
-    },
-    {
-      "id":"hf-gymboxx","studio":"huskyfox","brand":"GYMBOXX","title":"GYMBOXX",
-      "url":"https://huskyfox.com/projects/gymboxx",
-      "date":{"published":null,"basis":"No date on the project page","press":[]},
-      "sum":{"en":"A fast-growing Korean gym chain gets a red, forward-leaning wordmark with motion blur built in.","ko":"빠르게 성장한 피트니스 체인에, 앞으로 기운 붉은 워드마크와 모션 블러를 입혔다."},
-      "context":{"en":"GYMBOXX, run by Supplies Inc. since 2019, grew through company-owned locations, high-performance equipment and its own app. The renewal aims to carry that energy to people who are serious about training.","ko":"서플라이즈가 2019년 시작한 짐박스는 직영점, 고성능 장비, 전용 앱으로 빠르게 성장했다. 리뉴얼은 그 에너지를 운동에 진심인 사람들에게 더 강하게 전하는 것이 목표다."},
-      "decisions":[
-        {"en":"A heavy italic wordmark in red on black.","ko":"검정 위 빨강의 굵은 이탤릭 워드마크."},
-        {"en":"Red-filtered, scan-lined training photography.","ko":"붉은 필터와 스캔라인을 입힌 운동 사진."},
-        {"en":"Note: design specifics are shown in images rather than text.","ko":"참고: 세부 설명은 글보다 이미지로 보여준다."}
-      ],
-      "images":[
-        "https://huskyfox.com/wp/wp-content/uploads/2026/05/02.jpg",
-        "https://huskyfox.com/wp/wp-content/uploads/2026/05/03.jpg",
-        "https://huskyfox.com/wp/wp-content/uploads/2026/05/04.jpg",
-        "https://huskyfox.com/wp/wp-content/uploads/2026/05/06.jpg",
-        "https://huskyfox.com/wp/wp-content/uploads/2026/05/07.gif",
-        "https://huskyfox.com/wp/wp-content/uploads/2026/05/08.jpg"
-      ]
+     "en": "Photography art-directed end to end by Pentagram, balancing aspirational and relatable with an editorial lens.",
+     "ko": "사진은 펜타그램이 준비부터 리터칭까지 직접 아트 디렉팅했다. 동경과 친근함 사이의 균형을 에디토리얼 시선으로 잡았다."
     }
-  ]
+   ],
+   "images": [
+    "https://pentagram-production.imgix.net/d921fbc1-19df-4321-babc-579a9ff80335/MW_Esika_01B.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=150%2C0%2C2699%2C1687&w=1500&fit=crop&dpr=2&h=935&s=0e1db3ff608e8dcaab182e0493955b74",
+    "https://pentagram-production.imgix.net/f8a26db8-60f8-4502-b71a-3bb396f38ac3/MW_Esika_02C.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C2000%2C2281&w=740&dpr=2&s=effedcc0257996a3e1f71ce8d75d6061",
+    "https://pentagram-production.imgix.net/46f756b6-3422-4d63-bf81-062b5570ba94/MW_Esika_04.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3000%2C1687&w=1500&crop=1&dpr=2&fit=crop&h=844&s=935666cb9715349456a1e40166b42da2",
+    "https://pentagram-production.imgix.net/46f756b6-3422-4d63-bf81-062b5570ba94/MW_Esika_05.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C2000%2C2281&w=740&dpr=2&s=f38a21b5fdb41187d82768cf87438f41",
+    "https://pentagram-production.imgix.net/46f756b6-3422-4d63-bf81-062b5570ba94/MW_Esika_07.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3000%2C1687&w=1500&crop=1&dpr=2&fit=crop&h=844&s=b613198896caa43f865be32024d9cbd8",
+    "https://pentagram-production.imgix.net/46f756b6-3422-4d63-bf81-062b5570ba94/MW_Esika_08.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C2000%2C2281&w=740&dpr=2&s=f6a1b59660f7fc701bc6f553ce2a3207",
+    "https://pentagram-production.imgix.net/46f756b6-3422-4d63-bf81-062b5570ba94/MW_Esika_10.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3000%2C1687&w=1500&crop=1&dpr=2&fit=crop&h=844&s=9ea8e6874082465ef4eeb334c1996fdf"
+   ]
+  },
+  {
+   "id": "pentagram-parker",
+   "studio": "pentagram",
+   "brand": "Parker Institute",
+   "title": "Parker Institute",
+   "url": "https://www.pentagram.com/work/parker-institute",
+   "date": {
+    "published": "2026-11-20",
+    "basis": "Pentagram news listing",
+    "press": []
+   },
+   "sum": {
+    "en": "A shorter name, the line “Cancer Ends Here”, and a square that multiplies to show a research network.",
+    "ko": "짧아진 이름, ‘Cancer Ends Here’라는 한 줄, 그리고 증식하는 사각형으로 연구 네트워크를 보여준다."
+   },
+   "context": {
+    "en": "The Parker Institute for Cancer Immunotherapy has spent a decade linking researchers, funders and companies. Pentagram (partner Giorgia Lupi) renamed it Parker Institute and built an identity and website to widen its base of partners.",
+    "ko": "파커 암면역치료 연구소는 10년간 연구자·후원자·기업을 연결해왔다. 펜타그램(파트너 조르지아 루피)은 이름을 ‘Parker Institute’로 줄이고, 파트너층을 넓히기 위한 아이덴티티와 웹사이트를 만들었다."
+   },
+   "decisions": [
+    {
+     "en": "Name cut to “Parker Institute”; tagline “Cancer Ends Here” closes every web page.",
+     "ko": "이름을 ‘Parker Institute’로 줄였다. 웹사이트의 모든 페이지는 ‘Cancer Ends Here’로 끝난다."
+    },
+    {
+     "en": "A condensed sans logotype paired with a bookish serif for longer reading.",
+     "ko": "압축형 산세리프 로고타입에, 긴 글을 위한 책 같은 세리프를 짝지었다."
+    },
+    {
+     "en": "A single square, used alone, in motion and in multiples, stands for researchers, discoveries and spin-out companies.",
+     "ko": "사각형 하나를 단독으로, 움직임으로, 여러 개로 써서 연구자·발견·창업 기업을 나타낸다."
+    },
+    {
+     "en": "Its model of overlapping discovery phases is drawn as a ‘ripple’ graphic that animates step by step on the site.",
+     "ko": "겹치는 연구 단계를 ‘파문’ 그래픽으로 그렸고, 웹사이트에서는 단계별로 움직이며 설명한다."
+    }
+   ],
+   "images": [
+    "https://pentagram-production.imgix.net/4a7214ac-74ef-4dff-a8b6-03e970fac75c/WEB_03_Static.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C1920%2C1080&w=1500&crop=1&dpr=2&fit=crop&h=844&s=beb7ca6d139bddfe2bb2b0c7dd88a4e1"
+   ]
+  },
+  {
+   "id": "pentagram-philharmonia",
+   "studio": "pentagram",
+   "brand": "Philharmonia",
+   "title": "Philharmonia",
+   "url": "https://www.pentagram.com/work/philharmonia",
+   "date": {
+    "published": null,
+    "basis": "No date on the project page",
+    "press": []
+   },
+   "sum": {
+    "en": "A stacked logo that follows the rhythm of the spoken name, refreshed for the orchestra’s 80th season.",
+    "ko": "이름을 소리 내어 읽는 리듬을 따라 쌓은 로고. 오케스트라 창단 80주년 시즌을 위한 리프레시."
+   },
+   "context": {
+    "en": "London’s Philharmonia, founded in 1945, wanted to mark its 80th anniversary while signalling its push for new audiences and its recording heritage. Partner Harry Pearce led the refresh.",
+    "ko": "1945년 창단한 런던 필하모니아가 80주년을 기념하면서, 새 관객 확보와 레코딩 유산을 함께 드러내고자 했다. 파트너 해리 피어스가 리프레시를 이끌었다."
+   },
+   "decisions": [
+    {
+     "en": "Two marks: a conventional wordmark in Dinamo’s ABC Oracle Black with a few redrawn characters, and an expressive stacked logo.",
+     "ko": "마크는 두 가지다. Dinamo의 ABC Oracle Black에 몇 글자를 다시 그린 기본 워드마크, 그리고 표현용 스택 로고."
+    },
+    {
+     "en": "The stacked logo can be re-imagined each season to suit the programme.",
+     "ko": "스택 로고는 시즌마다 프로그램에 맞춰 새롭게 바꿀 수 있다."
+    },
+    {
+     "en": "A warmer red runs across music stands, programmes, tote bags and the transport lorry.",
+     "ko": "더 따뜻해진 레드가 보면대, 프로그램북, 토트백, 운송 트럭까지 이어진다."
+    },
+    {
+     "en": "Anniversary variant: a fluid gold “80” over the stacked logo in white on black.",
+     "ko": "80주년 버전은 검은 바탕 흰 스택 로고 위에 흐르는 금색 ‘80’을 얹었다."
+    }
+   ],
+   "images": [
+    "https://pentagram-production.imgix.net/d76b31f9-27ce-4f56-a593-a27b35025fc7/HP_Philharmonia_09.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C4870%2C2739&w=1500&crop=1&dpr=2&fit=crop&h=844&s=455557af8c9bc4cc182bb1eb80c19c71",
+    "https://pentagram-production.imgix.net/d76b31f9-27ce-4f56-a593-a27b35025fc7/HP_Philharmonia_08.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C30%2C2266%2C2566&w=740&dpr=2&s=9159890da39b36758ec7fc7774435b9a",
+    "https://pentagram-production.imgix.net/c681931b-3905-4ffd-90fd-1daa2b4d8f66/HP_Philharmonia_111.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C2266%2C2560&w=740&dpr=2&s=f33ac5b38c7b15630172243d9b4b1ec8",
+    "https://pentagram-production.imgix.net/4c8fd37b-7ac6-4510-b7e5-a4a6078fa3a0/HP_Philharmonia_13.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3200%2C1876&w=1500&crop=1&dpr=2&fit=crop&h=879&s=7776482f555dbc8cc64205e566112dd0",
+    "https://pentagram-production.imgix.net/d76b31f9-27ce-4f56-a593-a27b35025fc7/HP_Philharmonia_16.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C2266%2C2560&w=740&dpr=2&s=b065939c416cc089f0172329f1269192",
+    "https://pentagram-production.imgix.net/d76b31f9-27ce-4f56-a593-a27b35025fc7/HP_Philharmonia_17.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C2266%2C2596&w=740&dpr=2&s=bdbc444afb6a8263308afba6decbae89"
+   ]
+  },
+  {
+   "id": "koto-nubank",
+   "studio": "koto",
+   "brand": "Nubank",
+   "title": "Nubank",
+   "url": "https://koto.com/projects/nubank",
+   "date": {
+    "published": "2026-06-10",
+    "basis": "Full design release date reported by Design Compass; Koto page shows 2026",
+    "press": [
+     {
+      "outlet": "Design Compass",
+      "date": "2026-11-24",
+      "url": "https://designcompass.org/2026/11/24/nubank-rebrand-nu-sans/"
+     }
+    ]
+   },
+   "sum": {
+    "en": "One modular system lets a 140-million-customer bank stretch from everyday purple to a premium Ultravioleta tier.",
+    "ko": "하나의 모듈 시스템으로, 고객 1억 4천만 명의 은행이 일상의 퍼플부터 프리미엄 울트라비올레타까지 뻗어간다."
+   },
+   "context": {
+    "en": "Nubank outgrew a brand built for a smaller, simpler company as it added markets, products and audiences. Koto’s New York team rebuilt the brand and digital system so personal, teen and business products read as one Nu.",
+    "ko": "누뱅크는 시장·상품·고객층이 늘면서, 작고 단순했던 시절의 브랜드로는 감당이 어려워졌다. 코토 뉴욕팀은 개인·10대·사업자 상품이 모두 하나의 ‘Nu’로 읽히도록 브랜드와 디지털 시스템을 다시 짰다."
+   },
+   "decisions": [
+    {
+     "en": "Nu Sans: the curve where ‘n’ and ‘u’ interlock in the logo is extended into a full family of 32 weights and widths.",
+     "ko": "Nu Sans: 로고에서 n과 u가 맞물리는 곡선을 서체 전체로 확장해, 굵기·폭 32종의 패밀리를 만들었다."
+    },
+    {
+     "en": "Display and Text cuts; tabular numerals keep amounts aligned in transaction lists.",
+     "ko": "디스플레이용과 본문용을 나눴고, 고정폭 숫자로 거래 내역의 금액이 세로로 정렬되게 했다."
+    },
+    {
+     "en": "Default logo: white ‘nu’ in a purple square, so it survives on partner screens Nubank can’t control.",
+     "ko": "기본 로고는 보라색 사각형 안의 흰 ‘nu’. 누뱅크가 배경을 통제할 수 없는 제휴사 화면에서도 알아볼 수 있게 했다."
+    },
+    {
+     "en": "Tiers: Croma turns yellow-led and expressive; Ultravioleta uses deep purple with gold, brown and sand, heavier strokes and more white space.",
+     "ko": "등급별 차이: 크로마는 옐로 중심으로 표현을 키우고, 울트라비올레타는 딥 퍼플에 골드·브라운·샌드, 더 굵은 획과 넓은 여백을 쓴다."
+    },
+    {
+     "en": "Photography of people living their lives instead of abstract finance imagery; illustrations that animate down to in-app moments.",
+     "ko": "추상적인 금융 이미지 대신 일상을 사는 사람들을 찍었고, 앱 속 작은 인터랙션까지 움직이는 일러스트를 썼다."
+    }
+   ],
+   "images": [
+    "https://cdn.sanity.io/images/sbsn7wuy/production/47218f6bf2730fb33143c6b9a6a1c38ff4af1ac2-3840x2160.jpg?w=2000",
+    "https://cdn.sanity.io/images/sbsn7wuy/production/3e660ccff739c271ea41f8027501ef62400ed88e-3840x2160.jpg?w=2000",
+    "https://cdn.sanity.io/images/sbsn7wuy/production/76a708f5b5d42853a4632986131f7011c6db51c3-2160x2700.jpg?w=1400",
+    "https://cdn.sanity.io/images/sbsn7wuy/production/0bd86b43bf064f2588d6424d0f0f6ce2dc57e4a0-1920x1080.jpg?w=2000",
+    "https://cdn.sanity.io/images/sbsn7wuy/production/6179b029f562c67e0d2816a9492d44c7d58211b3-2160x2700.jpg?w=1400",
+    "https://cdn.sanity.io/images/sbsn7wuy/production/333d550c73c1bc23ccf16d42c6f491c8fe444527-2160x2700.jpg?w=1400",
+    "https://cdn.sanity.io/images/sbsn7wuy/production/d8a9ecd80f3178d536b0e86cda7ce6ecca09121b-2160x1296.jpg?w=2000"
+   ]
+  },
+  {
+   "id": "mother-mlb",
+   "studio": "mother",
+   "brand": "Major League Baseball",
+   "title": "MLB",
+   "url": "https://www.motherdesign.com/work/mlb",
+   "date": {
+    "published": null,
+    "basis": "No date on the project page; Opening Day 2025 rollout shown",
+    "press": [
+     {
+      "outlet": "It’s Nice That",
+      "date": "2026-11-16",
+      "url": "https://www.itsnicethat.com/articles/mother-design-major-league-baseball-brand-refresh-graphic-design-project-161126"
+     }
+    ]
+   },
+   "sum": {
+    "en": "Five custom typefaces and a brand matrix that decides how expressive each MLB product is allowed to be.",
+    "ko": "다섯 개의 전용 서체, 그리고 MLB 상품마다 얼마나 표현적이어도 되는지 정하는 브랜드 매트릭스."
+   },
+   "context": {
+    "en": "Over two and a half years, Mother Design rebuilt the architecture and design system of MLB’s parent brand under the idea “Modernize Nostalgia”, part of the league’s “Baseball Is Something Else” platform.",
+    "ko": "마더 디자인은 2년 반 동안 ‘Modernize Nostalgia’라는 생각 아래 MLB 모(母)브랜드의 체계와 디자인 시스템을 다시 세웠다. 리그의 ‘Baseball Is Something Else’ 플랫폼의 일부다."
+   },
+   "decisions": [
+    {
+     "en": "The 1968 batter silhouette stays untouched; only the MLB wordmark is updated to fit the system.",
+     "ko": "1968년의 타자 실루엣은 그대로 두고, MLB 워드마크만 시스템에 맞게 손봤다."
+    },
+    {
+     "en": "Five faces: MLB Franklin, MLB Clarendon (condensed slab), MLB Script, MLB Block (octagonal) and MLB Flare (hand-lettering).",
+     "ko": "서체 다섯 종: MLB Franklin, MLB Clarendon(압축 슬래브), MLB Script, MLB Block(팔각형), MLB Flare(손글씨풍)."
+    },
+    {
+     "en": "Core, Extended and Expressive palettes map to the architecture; club colours add the vivid end.",
+     "ko": "코어·확장·표현 팔레트를 브랜드 체계에 대응시켰고, 구단 컬러로 선명한 색을 더했다."
+    },
+    {
+     "en": "‘Shapes of the game’: graphics from the logo’s rounded rectangle, home plate, scoreboard lines and the field seen from above.",
+     "ko": "‘경기의 형태’: 로고의 둥근 사각형, 홈플레이트, 전광판 선, 위에서 본 경기장에서 그래픽 요소를 끌어냈다."
+    },
+    {
+     "en": "A matrix plots each product by closeness to gameplay: ticketing gets direct systems, social gets expressive ones.",
+     "ko": "매트릭스로 각 상품을 경기와의 거리에 따라 배치했다. 티켓 앱은 직관적으로, 소셜은 표현적으로 간다."
+    }
+   ],
+   "images": [
+    "https://cdn.sanity.io/images/a7img0jk/production/ecd6fe8874085f5009988f0c410c0a07f603f904-5872x3303.jpg?w=2000",
+    "https://cdn.sanity.io/images/a7img0jk/production/ae1c7d9e3b6d1a177d8df336af2283022f421780-5309x5972.png?w=1600",
+    "https://cdn.sanity.io/images/a7img0jk/production/48a0fe8b0294ddf1d6707dde8af85ba7d2fb4eff-4854x2731.png?w=2000",
+    "https://cdn.sanity.io/images/a7img0jk/production/73f1b0b24405448afec2e3b77d43577fa3eedcd0-5872x3303.png?w=2000",
+    "https://cdn.sanity.io/images/a7img0jk/production/86151dd5a5c953535e8569b5e6f0ee2ccac3d95f-4613x2594.png?w=2000",
+    "https://cdn.sanity.io/images/a7img0jk/production/9d1afc61897d5142bf2218fc48250f97b18ed1d5-5872x3303.png?w=2000"
+   ]
+  },
+  {
+   "id": "koto-amazon",
+   "studio": "koto",
+   "brand": "Amazon",
+   "title": "Amazon",
+   "url": "https://koto.com/projects/amazon",
+   "date": {
+    "published": "2025",
+    "basis": "Year on Koto project page",
+    "press": []
+   },
+   "sum": {
+    "en": "The first logo update in over 20 years pulls 50+ sub-brands back to one smile, one orange and one typeface.",
+    "ko": "20여 년 만의 첫 로고 업데이트로, 50개 넘는 서브 브랜드를 하나의 스마일·오렌지·서체로 다시 묶었다."
+   },
+   "context": {
+    "en": "Amazon’s brand had splintered across 50+ sub-brands and 15+ markets, with teams making their own logos, colours and type. Koto spent 18 months building a shared system that keeps Amazon’s speed.",
+    "ko": "아마존 브랜드는 50개 넘는 서브 브랜드와 15개 넘는 시장으로 쪼개져, 팀마다 로고·컬러·서체를 따로 만들고 있었다. 코토는 18개월 동안 아마존의 속도를 해치지 않는 공통 시스템을 만들었다."
+   },
+   "decisions": [
+    {
+     "en": "The arrow is played down for a deeper smile; letterforms redrawn; Amazon Logo Sans builds every sub-brand logotype.",
+     "ko": "화살표는 줄이고 스마일을 더 깊게 했다. 글자를 다시 그렸고, Amazon Logo Sans라는 알파벳으로 모든 서브 브랜드 로고타입을 만든다."
+    },
+    {
+     "en": "Ember (built for Kindle) evolved into Ember Modern, covering 364 languages from billboard to UI.",
+     "ko": "킨들용으로 만든 Ember를 Ember Modern으로 발전시켜, 광고판부터 UI까지 364개 언어를 지원한다."
+    },
+    {
+     "en": "Many oranges become one “Smile Orange”; Prime moves to a more saturated digital-first blue; Grocery leans fresh green.",
+     "ko": "여러 오렌지를 ‘Smile Orange’ 하나로 통합했다. 프라임은 더 채도 높은 디지털용 블루로, 식료품은 신선한 그린으로 간다."
+    },
+    {
+     "en": "Fixed elements hold the family; tone flexes by cohort — Devices get premium packaging, Health avoids clinical settings.",
+     "ko": "고정 요소가 패밀리를 묶고, 분야별로 톤이 달라진다. 디바이스는 고급 패키지, 헬스케어는 병원 같은 장면을 피한다."
+    }
+   ],
+   "images": [
+    "https://cdn.sanity.io/images/sbsn7wuy/production/1215e875c046471acbe2215915a85be376b7583e-3840x2160.jpg?w=2000",
+    "https://cdn.sanity.io/images/sbsn7wuy/production/fcb3565770b7f9c35e396b6ceb7b7ea569cec045-3840x2160.jpg?w=2000",
+    "https://cdn.sanity.io/images/sbsn7wuy/production/5469f1244a6d80330a8b367db45c879733152922-3840x2160.jpg?w=2000",
+    "https://cdn.sanity.io/images/sbsn7wuy/production/276e3a5cc544521938d8911f0c25045ed42727f0-2160x2700.jpg?w=1400",
+    "https://cdn.sanity.io/images/sbsn7wuy/production/4e2275838d5c6e3fc46e450f94a7406f6a1c928b-2160x2700.jpg?w=1400",
+    "https://cdn.sanity.io/images/sbsn7wuy/production/927427f9b035a6d07dd5d1609a245e583ad01eac-2160x1296.jpg?w=2000"
+   ]
+  },
+  {
+   "id": "koto-lyft",
+   "studio": "koto",
+   "brand": "Lyft",
+   "title": "Lyft",
+   "url": "https://koto.com/projects/lyft",
+   "date": {
+    "published": "2025",
+    "basis": "Year on Koto project page",
+    "press": []
+   },
+   "sum": {
+    "en": "Lyft grows up without blending in: rides reframed as moments of connection, not transactions.",
+    "ko": "리프트는 평범해지지 않으면서 성숙해졌다. 승차를 거래가 아닌 연결의 순간으로 다시 정의했다."
+   },
+   "context": {
+    "en": "Ten years in, rideshare had become a commodity. Koto helped Lyft sharpen its focus while keeping the human, slightly rebellious spirit it launched with.",
+    "ko": "10년이 지나 차량 공유는 차별점 없는 서비스가 됐다. 코토는 리프트가 출시 때의 인간적이고 살짝 반항적인 기질은 지키면서 초점을 더 날카롭게 하도록 도왔다."
+   },
+   "decisions": [
+    {
+     "en": "A refined logo, bold typography and a more energetic palette, with pink still leading.",
+     "ko": "로고를 다듬고, 타이포그래피를 대담하게, 팔레트를 더 활기차게 바꿨다. 핑크는 여전히 중심이다."
+    },
+    {
+     "en": "Photography centres people and the moments they share rather than cars.",
+     "ko": "사진은 차가 아니라 사람과 그들이 함께하는 순간에 초점을 둔다."
+    },
+    {
+     "en": "One system covers app screens, driver communications and out-of-home, built to scale with the business.",
+     "ko": "앱 화면, 드라이버 커뮤니케이션, 옥외광고를 하나의 시스템으로 묶었고, 사업이 커져도 확장되게 설계했다."
+    }
+   ],
+   "images": [
+    "https://cdn.sanity.io/images/sbsn7wuy/production/1170191f7d886d93983f3069d1065aeb33df42be-3840x2160.png?w=2000",
+    "https://cdn.sanity.io/images/sbsn7wuy/production/f6039b761d36e985bad153f776623a4b90506cd4-3840x2160.jpg?w=2000",
+    "https://cdn.sanity.io/images/sbsn7wuy/production/acfafb6305bee43a71080868f672cea2401b4a58-2160x2700.png?w=1400",
+    "https://cdn.sanity.io/images/sbsn7wuy/production/48e86f4bf8f5a86945a9e5902504f4cf1720bbf9-2160x2700.jpg?w=1400",
+    "https://cdn.sanity.io/images/sbsn7wuy/production/c39d74312f80444b7c6540481caf66653c245406-3840x2160.jpg?w=2000",
+    "https://cdn.sanity.io/images/sbsn7wuy/production/8b56189395fe407a206a56f0487863a687b3d2aa-2160x2700.jpg?w=1400"
+   ]
+  },
+  {
+   "id": "sdl-sigma",
+   "studio": "sdl",
+   "brand": "Sigma",
+   "title": "Sigma",
+   "url": "https://www.stockholmdesignlab.se/work/sigma",
+   "date": {
+    "published": "2025",
+    "basis": "Global launch in early 2025, per SDL page",
+    "press": []
+   },
+   "sum": {
+    "en": "A lens-like geometric sigma, a semi-serif with Japanese-inspired serifs, and craft-paper packaging at mass scale.",
+    "ko": "렌즈를 닮은 기하학 시그마, 일본 글씨에서 온 세리프의 세미세리프, 대량생산에도 통하는 크라프트지 패키지."
+   },
+   "context": {
+    "en": "Sigma, a family-owned Japanese camera and lens maker founded in 1961, builds everything at its Aizu factory. It wanted that obsession with quality to be visible across a more coherent brand and customer experience.",
+    "ko": "1961년 설립된 일본 가족 기업 시그마는 모든 제품을 아이즈 공장에서 만든다. 그 품질에 대한 집착이 더 일관된 브랜드·고객 경험 전반에서 보이길 원했다."
+   },
+   "decisions": [
+    {
+     "en": "The old Greek sigma is dropped; a new geometric sigma uses a circle twice to reference the lens.",
+     "ko": "기존의 그리스 문자 시그마를 버리고, 원을 두 번 써서 렌즈를 떠올리게 하는 새 기하학 시그마를 만들었다."
+    },
+    {
+     "en": "Custom Sigma Sans and Sigma Serif — a semi-serif on the Sans skeleton with serifs from Japanese lettering.",
+     "ko": "전용 서체 Sigma Sans와 Sigma Serif. 세리프 쪽은 Sans 골격에 일본 글씨에서 온 세리프를 단 세미세리프다."
+    },
+    {
+     "en": "Packaging: Japanese craft paper and premium print carry one colour and type system from outer box to manual and warranty, at mass-production scale.",
+     "ko": "패키지: 일본 크라프트지와 고급 인쇄로, 겉상자부터 설명서·보증서까지 같은 컬러·서체 체계를 이어간다. 대량생산 규모에서도 돌아가게 설계했다."
+    },
+    {
+     "en": "Characters “Light” and “Shadow” guide customers through support and repair.",
+     "ko": "‘빛’과 ‘그림자’라는 캐릭터가 고객지원과 수리 과정을 안내한다."
+    }
+   ],
+   "images": [
+    "https://cdn.sanity.io/images/6uvtz1ot/production/876a1117a15d94c395c57d9d2e3930ec722c2fb4-3840x2160.png?w=2000",
+    "https://cdn.sanity.io/images/6uvtz1ot/production/d41106ff9498baafd17869bfce2b543ebb5734d3-2880x2160.png?w=2000",
+    "https://cdn.sanity.io/images/6uvtz1ot/production/39ea05bf221d530dc4c3f509373fc5354701ffb4-1264x948.png",
+    "https://cdn.sanity.io/images/6uvtz1ot/production/628a8e925b13fb5ad2ed0b17681c807ecb192a31-2161x2160.png?w=1600",
+    "https://cdn.sanity.io/images/6uvtz1ot/production/478e70482240bc5a995dcb9a333db5ca5650bd0c-2270x1800.png?w=1600",
+    "https://cdn.sanity.io/images/6uvtz1ot/production/6f2c155a4e0425e5ab0d91f4f8c79a0e2efb2f2f-2528x3137.png?w=1400"
+   ]
+  },
+  {
+   "id": "pr-tinder",
+   "studio": "portorocha",
+   "brand": "Tinder",
+   "title": "Tinder",
+   "url": "https://www.portorocha.com/tinder",
+   "date": {
+    "published": null,
+    "basis": "No date on the project page",
+    "press": []
+   },
+   "sum": {
+    "en": "“Possibility is the point”: a flirtatious serif, a sharper flame and swipe-driven motion to win back Gen Z.",
+    "ko": "‘가능성이 핵심이다’: 유혹적인 세리프, 더 날카로운 불꽃, 스와이프에서 온 모션으로 Z세대를 되찾는다."
+   },
+   "context": {
+    "en": "PORTO ROCHA rebranded Tinder to shake off its hook-up image and win back Gen Z users, especially women looking for more agency.",
+    "ko": "포르토로차는 틴더의 ‘가벼운 만남 앱’ 이미지를 벗기고, Z세대 특히 주도권을 원하는 여성 사용자를 다시 끌어오기 위해 리브랜딩했다."
+   },
+   "decisions": [
+    {
+     "en": "An all-caps wordmark for scale and confidence; the flame redrawn with sharper detail and more tension in its curves.",
+     "ko": "규모감과 자신감을 위한 전부 대문자 워드마크. 불꽃은 디테일을 날카롭게, 곡선에 긴장감을 더해 다시 그렸다."
+    },
+    {
+     "en": "Society by AllCaps, a warm, flirtatious serif (often italic), paired with FT Regola for precision.",
+     "ko": "AllCaps의 Society(따뜻하고 유혹적인 세리프, 자주 이탤릭)를 정밀한 FT Regola와 짝지었다."
+    },
+    {
+     "en": "A slightly analog palette built around “Flame” red, with supporting hues that change by mood.",
+     "ko": "‘Flame’ 레드를 중심으로 한 살짝 아날로그한 팔레트. 보조색은 분위기에 따라 바뀐다."
+    },
+    {
+     "en": "Candid daters mixed with still-life metaphors — cherries, roses, butterflies, ropes.",
+     "ko": "실제 이용자의 자연스러운 사진에 체리·장미·나비·밧줄 같은 정물 은유를 섞었다."
+    },
+    {
+     "en": "Swipe-inspired transitions and typewriter-style type; in-app, the identity steps back so photos lead.",
+     "ko": "스와이프에서 온 전환과 타자기처럼 찍히는 글자. 앱 안에서는 아이덴티티가 물러나 사진이 앞에 선다."
+    }
+   ],
+   "images": [
+    "https://images.prismic.io/portorocha/r_C5DwkJSTvDdzc7_Tinder_CaseStudy_01.jpg?auto=format&w=1800",
+    "https://images.prismic.io/portorocha/VjzwePbVIdivvjGB_Tinder_CaseStudy_Cherries.jpg?auto=format&w=1600",
+    "https://images.prismic.io/portorocha/ZOtoIEujGPBBRKNl_Tinder_CaseStudy_Rose.jpg?auto=format&w=1600",
+    "https://images.prismic.io/portorocha/qaztxO6up8sylOzK_Tinder_CaseStudy_Butterflies.jpg?auto=format&w=1600",
+    "https://images.prismic.io/portorocha/T52AI5i3g3Wt3wKD_Tinder_CaseStudy_Ropes.jpg?auto=format&w=1600",
+    "https://images.prismic.io/portorocha/xe8fhkgMvmJpSqXi_Tinder_CaseStudy_Anthuriums.jpg?auto=format&w=1600"
+   ]
+  },
+  {
+   "id": "pr-fursys",
+   "studio": "portorocha",
+   "brand": "FURSYS",
+   "title": "FURSYS",
+   "url": "https://www.portorocha.com/fursys",
+   "date": {
+    "published": null,
+    "basis": "No date on the project page",
+    "press": []
+   },
+   "sum": {
+    "en": "A Korean office-furniture maker heads to the US with a modular wordmark and a bilingual custom sans.",
+    "ko": "한국 사무가구 기업이 모듈형 워드마크와 한·영 전용 산세리프를 들고 미국 시장으로 간다."
+   },
+   "context": {
+    "en": "Fursys, founded in 1983, repositioned for global and US expansion in a crowded market around the vision “Make Room for Reinvention”.",
+    "ko": "1983년 설립된 퍼시스는 경쟁이 치열한 글로벌·미국 시장 진출을 위해 ‘Make Room for Reinvention’이라는 비전 아래 브랜드를 재정립했다."
+   },
+   "decisions": [
+    {
+     "en": "The wordmark sits on a shared grid that echoes the modularity of the furniture; the symbol is redrawn as “The Corner”.",
+     "ko": "워드마크는 가구의 모듈성을 닮은 공통 그리드 위에 섰고, 심볼은 ‘The Corner’로 다시 그렸다."
+    },
+    {
+     "en": "Fursys Sans: a custom family with matching Latin and Korean character sets.",
+     "ko": "Fursys Sans: 라틴과 한글 글자를 함께 맞춘 전용 서체 패밀리."
+    },
+    {
+     "en": "The signature red made more striking, with an expanded secondary palette.",
+     "ko": "시그니처 레드는 더 강렬하게, 보조 팔레트는 넓혔다."
+    },
+    {
+     "en": "Photography in three tiers — product, process, placement; illustrations from real users’ silhouettes and gestures.",
+     "ko": "사진은 제품·공정·공간 배치의 3단 구조. 일러스트는 실제 사용자의 실루엣과 몸짓에서 따왔다."
+    }
+   ],
+   "images": [
+    "https://images.prismic.io/portorocha/aUf8Y-XenUSrdZRf_Fursys_CaseStudy_01.jpg?auto=format&w=1800",
+    "https://images.prismic.io/portorocha/14jkO2R6bZcjoXqn_Fursys_CaseStudy_02.jpg?auto=format&w=1600",
+    "https://images.prismic.io/portorocha/xX96vD8hbIWME0Pm_Fursys_CaseStudy_05Couch.jpg?auto=format&w=1600",
+    "https://images.prismic.io/portorocha/360jHkzGZNUh5iBv_Fursys_Factory.jpg?auto=format&w=1600",
+    "https://images.prismic.io/portorocha/Hf7Ryi2fuZTqEtfh_2608_FURSYS_BUSINESS-HUB-SONGPA_FIN--B--4.jpg?auto=format&w=1600",
+    "https://images.prismic.io/portorocha/i5zBIxFlS5OsciG__Fursys_CaseStudy_15_1.jpg?auto=format&w=1600"
+   ]
+  },
+  {
+   "id": "pr-momaps1",
+   "studio": "portorocha",
+   "brand": "MoMA PS1",
+   "title": "MoMA PS1",
+   "url": "https://www.portorocha.com/moma-ps1",
+   "date": {
+    "published": null,
+    "basis": "No date on the project page",
+    "press": []
+   },
+   "sum": {
+    "en": "“PS1 IS YOUR PLACE”: a rotated logo, a chalkboard-green mural and bolder colour pairings to bring in new audiences.",
+    "ko": "‘PS1 IS YOUR PLACE’: 회전한 로고, 칠판색 벽화, 더 과감한 색 조합으로 새 관객을 부른다."
+   },
+   "context": {
+    "en": "Approaching its 50th anniversary, MoMA PS1 in Queens wanted to grow attendance with free admission, turning its experimental legacy into an open invitation.",
+    "ko": "개관 50주년을 앞둔 퀸즈의 MoMA PS1은 무료 입장과 함께 관람객을 늘리고, 실험적 유산을 열린 초대로 바꾸고자 했다."
+   },
+   "decisions": [
+    {
+     "en": "The logo is often rotated to suggest an alternative point of view.",
+     "ko": "로고를 자주 회전시켜 ‘다른 관점’을 암시한다."
+    },
+    {
+     "en": "The existing PS1 Slab (with Berton Hasebe) now leads type-driven layouts.",
+     "ko": "기존 서체 PS1 Slab(버튼 하세베와 제작)이 타이포 중심 레이아웃을 이끈다."
+    },
+    {
+     "en": "More tones and unexpected pairings distinguish programmes.",
+     "ko": "색을 늘리고 예상 밖의 조합으로 프로그램을 구분한다."
+    },
+    {
+     "en": "A chalkboard-green mural nods to the building’s past as a public school: “Your Place since 1976”.",
+     "ko": "공립학교였던 건물의 과거를 떠올리는 칠판색 벽화에 ‘Your Place since 1976’."
+    }
+   ],
+   "images": [
+    "https://images.prismic.io/portorocha/z8SQD0q_1gPvphdF_4.jpg?auto=format&w=1800",
+    "https://images.prismic.io/portorocha/WRGGRuXCbNMPD7uK_Facade_PS1_Resized.jpg?auto=format&w=1600",
+    "https://images.prismic.io/portorocha/Qr4Bn2wXJbUBDjdu_1.jpg?auto=format&w=1600",
+    "https://images.prismic.io/portorocha/6QJemSaustsAYSpP__MoMA_PS1_7.jpg?auto=format&w=1600",
+    "https://images.prismic.io/portorocha/vN1ygQdGZuudde1S_21.jpg?auto=format&w=1600",
+    "https://images.prismic.io/portorocha/7QFmR__bCHjmhSZR_1.jpg?auto=format&w=1600"
+   ]
+  },
+  {
+   "id": "wo-blank-street",
+   "studio": "wolffolins",
+   "brand": "Blank Street",
+   "title": "Blank Street",
+   "url": "https://www.wolffolins.com/work/blank-street",
+   "date": {
+    "published": null,
+    "basis": "No project date on the page",
+    "press": []
+   },
+   "sum": {
+    "en": "A logo framed like the original cart window, and greens that move from 6 AM to 6 PM.",
+    "ko": "첫 커피 카트의 창문을 닮은 로고, 오전 6시에서 오후 6시로 옮겨가는 그린."
+   },
+   "context": {
+    "en": "Blank Street started as a coffee cart in Williamsburg in 2020 and grew to dozens of locations. Its challenger-era brand no longer matched its ambition to become a cultural reference point.",
+    "ko": "블랭크 스트리트는 2020년 윌리엄스버그의 커피 카트로 시작해 수십 개 매장으로 커졌다. 도전자 시절의 브랜드로는 ‘문화적 기준점’이 되겠다는 야망을 담기 어려웠다."
+   },
+   "decisions": [
+    {
+     "en": "The logo system references the cart’s rectangular window — a blank space where connection happens.",
+     "ko": "로고 시스템은 카트의 직사각형 창을 참조한다. 연결이 일어나는 ‘빈 공간’이다."
+    },
+    {
+     "en": "Two typefaces with a set ratio: “Regular Sans” for ~70% of everyday use, “Remarkable Sans” for ~30% of special moments.",
+     "ko": "서체 두 개를 비율로 나눴다. 일상의 약 70%는 ‘Regular Sans’, 특별한 순간 약 30%는 ‘Remarkable Sans’."
+    },
+    {
+     "en": "A palette that shifts through the day, from “6 AM Green” to “6 PM Green”.",
+     "ko": "하루 동안 변하는 팔레트. ‘6 AM Green’부터 ‘6 PM Green’까지."
+    },
+    {
+     "en": "Products shot like sneaker releases, in a fashion and vintage-editorial style.",
+     "ko": "제품은 스니커즈 발매처럼, 패션·빈티지 에디토리얼 스타일로 찍었다."
+    }
+   ],
+   "images": [
+    "https://images.ctfassets.net/4rnblstkg79m/5oLdTinlzaz42BAe9f255I/633bb4100d0b6d679b5e8edefd875ea6/Blank_Street_01.jpg?w=2000",
+    "https://images.ctfassets.net/4rnblstkg79m/4612T8yfG1aYz4A4uzssRm/1c236383a89408e7939ea332dcf8dab9/Blank_Street_03.jpg?w=1600",
+    "https://images.ctfassets.net/4rnblstkg79m/5W9azEcnGEM9Lf4xsqkKB1/4eb3ae6ef6207356f186358f3f47ba69/Blank_Street_04.jpg?w=1600",
+    "https://images.ctfassets.net/4rnblstkg79m/3il870x9egoU6DLW1JVB1n/de79f0ba778e85dcfae6efb60bfb7967/Blank_Street_05.jpg?w=1600",
+    "https://images.ctfassets.net/4rnblstkg79m/NyxZSrJzXN0XBoiPNh0Vu/d1d5bb60753ad612ca126e2decc10efa/Blank_Street_06.jpg?w=1600",
+    "https://images.ctfassets.net/4rnblstkg79m/3HqM32h7IFACgTJsuMhgZP/c3efb2ccce1d0887dc9f65a7c85437ba/Blank_Street_08.jpg?w=1600"
+   ]
+  },
+  {
+   "id": "wo-decathlon",
+   "studio": "wolffolins",
+   "brand": "Decathlon",
+   "title": "Decathlon",
+   "url": "https://www.wolffolins.com/work/decathlon",
+   "date": {
+    "published": null,
+    "basis": "No project date on the page",
+    "press": []
+   },
+   "sum": {
+    "en": "85 brands folded into one Decathlon, signed by a new symbol, L’Orbit, on every product.",
+    "ko": "85개 브랜드를 하나의 데카트론으로 접고, 모든 제품에 새 심볼 ‘로르빗’을 붙였다."
+   },
+   "context": {
+    "en": "The world’s third-largest sports company wanted to turn a retailer brand into a global sports brand across 70 markets. Research showed people enjoy sport for wellness and fun more than winning — so the strategy was built around “wonder”.",
+    "ko": "세계 3위 스포츠 기업 데카트론은 유통 브랜드에서 70개 시장의 글로벌 스포츠 브랜드로 바뀌고자 했다. 사람들은 이기기보다 건강과 즐거움 때문에 운동한다는 조사 결과에 따라 ‘경이(wonder)’를 중심에 둔 전략을 세웠다."
+   },
+   "decisions": [
+    {
+     "en": "L’Orbit: a symbol of movement and circularity, its angle taken from the wordmark, with a peak for outdoor sport.",
+     "ko": "L’Orbit: 움직임과 순환을 담은 심볼. 각도는 워드마크에서 가져왔고, 아웃도어를 뜻하는 봉우리를 넣었다."
+    },
+    {
+     "en": "Decathlon Sans, designed with Grilli Type, with alternates that add movement.",
+     "ko": "그릴리 타입과 만든 Decathlon Sans. 움직임을 더하는 대체 글자를 넣었다."
+    },
+    {
+     "en": "The iconic blue refreshed; colour and icons flag innovation and sustainability benefits.",
+     "ko": "상징적인 블루를 새로 다듬었고, 컬러와 아이콘으로 혁신·지속가능성 혜택을 표시한다."
+    },
+    {
+     "en": "L’Orbit appears on every product, from beginner kit to pro.",
+     "ko": "입문용부터 프로용까지 모든 제품에 로르빗이 들어간다."
+    }
+   ],
+   "images": [
+    "https://images.ctfassets.net/4rnblstkg79m/5kVe6nzYc8UiY4yGMYC3xh/060503949fe2ed821f55731d0e152718/DKT_CS_27_Cyclist_Orbit_3000x2000-2.jpg?w=2000",
+    "https://images.ctfassets.net/4rnblstkg79m/76vSqlHWC5fU8QN9mu9hy6/2ec48a9ff89d362befb03e23e08951f7/DKT_CS_04_Walkers_KV_3000x2000.jpeg?w=2000",
+    "https://images.ctfassets.net/4rnblstkg79m/6atcBKmwaJWzm5vNgtnTcW/85abe4099aeec88bc77f060c9374d0ba/DKT_CS_14_Backback_KV_3000x2000.jpg?w=2000",
+    "https://images.ctfassets.net/4rnblstkg79m/4AqdPGJ7u0RRku5REjRe11/e976c3f161f9df1da50d7d89b19fa1d4/DKT_CS_14_Move_Type_3000x2000.jpg?w=2000",
+    "https://images.ctfassets.net/4rnblstkg79m/2OIhD5BQcvaVFMTyjsNsSL/04c2f13af3b7966f1c95c8288ba408d3/DKT_CS_30_TrailRunner_3000x2000.jpg?w=2000"
+   ]
+  },
+  {
+   "id": "wo-sandals",
+   "studio": "wolffolins",
+   "brand": "Sandals & Beaches Resorts",
+   "title": "Sandals & Beaches",
+   "url": "https://www.wolffolins.com/work/sandals-and-beaches-resorts",
+   "date": {
+    "published": null,
+    "basis": "No project date on the page",
+    "press": []
+   },
+   "sum": {
+    "en": "“Natural Vibrancy”: Caribbean sea blue and worn limestone, with keycards and room numbers turned into storytelling.",
+    "ko": "‘Natural Vibrancy’: 카리브해의 파랑과 닳은 석회암, 그리고 이야기가 된 키카드와 객실 번호."
+   },
+   "context": {
+    "en": "Sandals and its family-friendly sister brand Beaches needed to evolve for the future of Caribbean hospitality while staying rooted in the islands. Wolff Olins refreshed both identity systems and the guest journey.",
+    "ko": "샌들스와 가족형 자매 브랜드 비치스는 섬에 뿌리를 둔 채 카리브 호스피탈리티의 미래에 맞게 변해야 했다. 울프 올린스는 두 아이덴티티 시스템과 투숙 경험 전반을 새로 다듬었다."
+   },
+   "decisions": [
+    {
+     "en": "Bespoke typography that nods to Sandals’ famous wordmark rather than replacing it.",
+     "ko": "샌들스의 유명한 워드마크를 대체하지 않고, 그것을 떠올리게 하는 전용 타이포그래피를 만들었다."
+    },
+    {
+     "en": "Palette from the region: Caribbean sea blue, sun-baked limestone warmth.",
+     "ko": "지역에서 가져온 팔레트: 카리브해의 파랑, 햇볕에 데워진 석회암의 온기."
+    },
+    {
+     "en": "Signage, wayfinding, keycards and room numbers become storytelling tools.",
+     "ko": "사인, 길찾기, 키카드, 객실 번호까지 이야기를 전하는 도구로 바꿨다."
+    },
+    {
+     "en": "Photography that feels caught in the moment; the voice of a local insider sharing island secrets.",
+     "ko": "순간을 포착한 듯한 사진, 섬의 비밀을 알려주는 현지인 같은 말투."
+    }
+   ],
+   "images": [
+    "https://images.ctfassets.net/4rnblstkg79m/7G1mD0376vpOiBvRrbEnu0/cfe76f59995b140bfe2435f4626f2b2e/01.png?w=2000",
+    "https://images.ctfassets.net/4rnblstkg79m/7BGfqw07o1obZ6JFM5ynis/1e76780f7bf70b0082c8b6bdb0f6ba12/WolffOlins_SandalsAndBeaches_03.png?w=1600",
+    "https://images.ctfassets.net/4rnblstkg79m/7wta1HgjEPCMTRSmT4cYeg/0717b82564ead7580d3d4550e24c7c82/WolffOlins_SandalsAndBeaches_04.png?w=1600",
+    "https://images.ctfassets.net/4rnblstkg79m/1PPXacYYQ81ieEbK1lWLJL/c5b030d9af298a806bc8b2c31b4c902e/WolffOlins_SandalsAndBeaches_05.png?w=1600",
+    "https://images.ctfassets.net/4rnblstkg79m/41ZYCKL57EBLw0K1TkQ0XW/1518ed7c7b25f807dccc86dde9b8128a/WolffOlins_SandalsAndBeaches_08.png?w=1600",
+    "https://images.ctfassets.net/4rnblstkg79m/1tkmn3edgHYNoVqC2odmty/b0668c706935fac523b3bfc0c32d848e/WolffOlins_SandalsAndBeaches_10.png?w=1600"
+   ]
+  },
+  {
+   "id": "further-krafton",
+   "studio": "further",
+   "brand": "Krafton",
+   "title": "Krafton",
+   "url": "https://www.further.group/work/krafton",
+   "date": {
+    "published": null,
+    "basis": "No date on the project page",
+    "press": []
+   },
+   "sum": {
+    "en": "The PUBG studio trades an understated logo for one built on a dramatic perspective point.",
+    "ko": "배틀그라운드 개발사가 조용하던 로고를 극적인 원근 소실점 위의 로고로 바꿨다."
+   },
+   "context": {
+    "en": "Krafton wanted an identity for technology ambitions beyond games. Further built a new logo, pattern system, icons and toolkit around the line “Pioneer the undiscovered”.",
+    "ko": "크래프톤은 게임을 넘어선 기술 비전을 담을 아이덴티티가 필요했다. 퍼더는 ‘Pioneer the undiscovered’를 축으로 새 로고, 패턴 시스템, 아이콘, 툴킷을 만들었다."
+   },
+   "decisions": [
+    {
+     "en": "A bolder logo on a dramatic perspective point with sharp angles.",
+     "ko": "날카로운 각과 극적인 원근점 위에 세운 더 대담한 로고."
+    },
+    {
+     "en": "A perspective-driven pattern system that creates momentum in motion.",
+     "ko": "원근을 이용해 움직일 때 추진력을 만드는 패턴 시스템."
+    },
+    {
+     "en": "The symbol adapts into a logo for Krafton’s AI tool, Raon.",
+     "ko": "심볼을 변형해 크래프톤의 AI 도구 ‘라온’의 로고로 썼다."
+    },
+    {
+     "en": "Rolled out in a first international campaign in Shibuya, at Gamescom and G-Star Korea.",
+     "ko": "시부야의 첫 해외 캠페인, 게임스컴, 지스타에 적용했다."
+    }
+   ],
+   "images": [
+    "https://cdn.prod.website-files.com/6849da698cb78e39e81215c3/6afdc1f15426c5349f99cb18_Krafton_01.png",
+    "https://cdn.prod.website-files.com/6849da698cb78e39e81215c3/6afc72f240cb6918414f54ca_Krafton_02.png",
+    "https://further.b-cdn.net/Work%20CMS/Krafton/Krafton_07.1.png",
+    "https://further.b-cdn.net/Work%20CMS/Krafton/Krafton_21.png",
+    "https://cdn.prod.website-files.com/6849da698cb78e39e81215c3/6afd7e2bf9d9dc48f37e3478_Krafton_24.png",
+    "https://further.b-cdn.net/Work%20CMS/Krafton/Krafton_25%20coat.png"
+   ]
+  },
+  {
+   "id": "saffron-newton",
+   "studio": "saffron",
+   "brand": "Newton",
+   "title": "Newton",
+   "url": "https://saffron-consultants.com/work/newton",
+   "date": {
+    "published": null,
+    "basis": "No date on the project page",
+    "press": []
+   },
+   "sum": {
+    "en": "A ‘no results, no fee’ consultancy rebrands to be seen as a strategic delivery partner, not just an efficiency shop.",
+    "ko": "‘성과 없으면 보수도 없다’는 컨설팅사가 효율 개선 회사가 아닌 전략 실행 파트너로 보이도록 리브랜딩했다."
+   },
+   "context": {
+    "en": "Newton has worked for 20+ years on a radical ‘no results, no fee’ model. Research with Source Global found staff struggled to say how the firm had evolved, while clients still saw it mainly as an operational-efficiency firm.",
+    "ko": "뉴턴은 20년 넘게 ‘성과 없으면 보수 없음’ 모델로 일해왔다. Source Global과의 조사에서, 직원들은 회사가 어떻게 달라졌는지 설명하기 어려워했고 고객들은 여전히 운영 효율 회사로만 보고 있었다."
+   },
+   "decisions": [
+    {
+     "en": "Scope: positioning, brand architecture, identity, a delivery system and prototyping.",
+     "ko": "범위: 포지셔닝, 브랜드 아키텍처, 아이덴티티, 운영 시스템, 프로토타이핑."
+    },
+    {
+     "en": "The identity was developed with Newton’s sector, capability and marketing teams so it could scale across practices.",
+     "ko": "뉴턴의 산업·역량·마케팅 팀과 함께 개발해 사업부 전반으로 확장되게 했다."
+    },
+    {
+     "en": "Note: the case study’s design specifics (type, colour) are shown in images rather than text.",
+     "ko": "참고: 서체·컬러 같은 세부 내용은 케이스 스터디에서 글이 아니라 이미지로만 보여준다."
+    }
+   ],
+   "images": [
+    "https://saffron.imgix.net/Case-Studies/Newton_CS/Newton_Overview.png?w=1800&auto=format",
+    "https://saffron.imgix.net/Case-Studies/Newton_CS/Newton_CS_Scaling_1.png?w=1600&auto=format",
+    "https://saffron.imgix.net/Case-Studies/Newton_CS/Newton_CS_Insight-led_1.png?w=1600&auto=format",
+    "https://saffron.imgix.net/Case-Studies/Newton_CS/Newton_Scaling_4.gif?w=1600&auto=format",
+    "https://saffron.imgix.net/Case-Studies/Newton_CS/Newton_CS_Impact_1.png?w=1600&auto=format",
+    "https://saffron.imgix.net/Case-Studies/Newton_CS/Newton_CS_Impact_2.png?w=1600&auto=format"
+   ]
+  },
+  {
+   "id": "mother-ms",
+   "studio": "mother",
+   "brand": "M&S",
+   "title": "M&S Home & Lingerie packaging",
+   "url": "https://www.motherdesign.com/work/m-and-s-packaging",
+   "date": {
+    "published": null,
+    "basis": "No date on the project page",
+    "press": []
+   },
+   "sum": {
+    "en": "Sub-brands stripped off thousands of packs; a big M&S logo anchors every front.",
+    "ko": "수천 개 패키지에서 서브 브랜드를 걷어내고, 앞면은 큰 M&S 로고 하나로 잡았다."
+   },
+   "context": {
+    "en": "M&S Home and Lingerie packs were crowded with sub-brands, range names, claims and competing hierarchies. Mother Design rebuilt the system to match M&S’s newer, more stylish image and make shopping easier.",
+    "ko": "M&S 홈·란제리 패키지는 서브 브랜드, 라인 이름, 문구가 뒤엉켜 위계가 없었다. 마더 디자인은 새로워진 M&S 이미지에 맞추고 쇼핑을 쉽게 하도록 시스템을 다시 짰다."
+   },
+   "decisions": [
+    {
+     "en": "Pack front: a large M&S logo is the fixed anchor on every format; premium lines get spot-varnished black-on-black logos.",
+     "ko": "패키지 앞면: 모든 형태에서 큰 M&S 로고가 고정점이다. 프리미엄 라인은 블랙 위 블랙 부분 코팅 로고로 차이를 둔다."
+    },
+    {
+     "en": "One typeface, MS London, in different weights and shades; a custom numeral set calls out quantity and size on pack sides.",
+     "ko": "서체는 MS London 하나를 굵기와 톤만 바꿔 쓴다. 전용 숫자 세트로 옆면의 수량·사이즈를 강조한다."
+    },
+    {
+     "en": "By range: Home is restrained with elevated materials and a benefits grid along the front edge; Lingerie uses warm whites, charcoal type and colour-coded navigation; Body gets sensorial colour and high-contrast photography.",
+     "ko": "라인별 차이: 홈은 절제된 색과 고급 소재, 앞면 가장자리의 기능 그리드. 란제리는 웜 화이트·차콜 글자·색상별 분류. 바디는 감각적인 컬러와 고대비 사진."
+    },
+    {
+     "en": "Body moved from sub-brand to a range within core M&S.",
+     "ko": "바디는 서브 브랜드에서 M&S 본 브랜드 안의 한 라인으로 옮겼다."
+    }
+   ],
+   "images": [
+    "https://cdn.sanity.io/images/a7img0jk/production/b964c68a85b65a863fa902952a4a543fb560e03b-9526x12697.jpg?w=1400",
+    "https://cdn.sanity.io/images/a7img0jk/production/365b783d955066e6ed3e083f4c982017ff73f978-7650x9900.jpg?w=1400",
+    "https://cdn.sanity.io/images/a7img0jk/production/1906d3aadc0989e024c1697ef4756ac2ffb07192-8700x11200.jpg?w=1400",
+    "https://cdn.sanity.io/images/a7img0jk/production/b7e04ff6f6177af622ab5a18a1a4384d7a4e3db0-7502x10000.jpg?w=1400",
+    "https://cdn.sanity.io/images/a7img0jk/production/cb4524bb0e3a4585e2036b69c5c72cbbda811095-8330x8330.jpg?w=1400",
+    "https://cdn.sanity.io/images/a7img0jk/production/82f5b00a7f3a508421479eb520d263a15e1fa720-8590x11451.jpg?w=1400"
+   ]
+  },
+  {
+   "id": "mother-purplegarden",
+   "studio": "mother",
+   "brand": "Purple Garden",
+   "title": "Purple Garden",
+   "url": "https://www.motherdesign.com/work/PurpleGarden",
+   "date": {
+    "published": null,
+    "basis": "No date on the project page",
+    "press": []
+   },
+   "sum": {
+    "en": "Seven warm purples and a sprouting wordmark steer a psychic-services app away from category clichés.",
+    "ko": "일곱 가지 따뜻한 보라와 싹 트는 워드마크로, 심령 상담 앱을 업계 클리셰에서 떼어냈다."
+   },
+   "context": {
+    "en": "Purple Garden connects people with spiritual practitioners by phone or laptop. Mother built the brand on “A Living Practice” to avoid the urgency-driven messaging and visual clichés of the category.",
+    "ko": "퍼플 가든은 휴대폰이나 노트북으로 영적 상담가와 연결해준다. 마더는 이 업계 특유의 조급한 메시지와 시각 클리셰를 피하려고 ‘A Living Practice’를 중심에 뒀다."
+   },
+   "decisions": [
+    {
+     "en": "An ornate, organic wordmark designed for screens, with a flora-crystal-energy glyph for small spaces.",
+     "ko": "화면용으로 설계한 장식적이고 유기적인 워드마크, 작은 자리에는 꽃·크리스털·에너지에서 온 글리프."
+    },
+    {
+     "en": "“Living Type”: sprouting ligatures and branching curves.",
+     "ko": "‘Living Type’: 싹이 트는 합자와 가지 치는 곡선."
+    },
+    {
+     "en": "Seven warm purples that shift with mood — deliberately away from the bluish purples common in the category.",
+     "ko": "분위기에 따라 바뀌는 일곱 가지 따뜻한 보라. 업계에 흔한 푸른 보라에서 일부러 벗어났다."
+    },
+    {
+     "en": "Imagery from Hilma af Klint-style automatic drawing, cymatic patterns and solarised neon accents.",
+     "ko": "힐마 아프 클린트풍 자동기술 드로잉, 음파 패턴, 솔라리제이션 네온 포인트."
+    }
+   ],
+   "images": [
+    "https://cdn.sanity.io/images/a7img0jk/production/2c83fc65e33daf23a64268fb095e548b155bb23d-7680x4320.png?w=2000",
+    "https://cdn.sanity.io/images/a7img0jk/production/076705dd3b6047b92702875db05804ac37139a52-2784x3496.png?w=1400",
+    "https://cdn.sanity.io/images/a7img0jk/production/2d5cbd01327b8eff6dd2f3f6115bce9557032100-1836x1832.png?w=1400",
+    "https://cdn.sanity.io/images/a7img0jk/production/6fd9bc7db038e69b6e3a8de4e35902edd35282e0-3732x2084.png?w=2000",
+    "https://cdn.sanity.io/images/a7img0jk/production/b77a751801d9594dd65f2080ccaae4a63ced34a2-2784x1669.png?w=2000",
+    "https://cdn.sanity.io/images/a7img0jk/production/fd4926c8f6f435004f468c41eaf02c4f463687fa-5632x3152.png?w=2000"
+   ]
+  },
+  {
+   "id": "ra-webbys",
+   "studio": "redantler",
+   "brand": "The Webby Awards",
+   "title": "Webbys: We Made It",
+   "url": "https://www.redantler.com/work/webbys",
+   "date": {
+    "published": null,
+    "basis": "No date on the project page",
+    "press": []
+   },
+   "sum": {
+    "en": "Liquid-chrome frames and AI-rendered jello moulds for the Webbys’ 30th annual show.",
+    "ko": "웨비 어워드 30회를 위한 리퀴드 크롬 프레임과 AI로 렌더링한 젤리 몰드."
+   },
+   "context": {
+    "en": "Red Antler created the identity and campaign for the Webby Awards’ 30th annual show around the theme “We Made It”, from social toolkits to the hero video that opens the night.",
+    "ko": "레드 앤틀러는 웨비 어워드 30회 시상식의 아이덴티티와 캠페인을 ‘We Made It’이라는 주제로 만들었다. 소셜 툴킷부터 시상식을 여는 메인 영상까지 포함한다."
+   },
+   "decisions": [
+    {
+     "en": "A bold slab typeface and a saturated palette built to stand out in any environment.",
+     "ko": "어떤 환경에서도 눈에 띄도록 굵은 슬래브 서체와 채도 높은 팔레트를 썼다."
+    },
+    {
+     "en": "Liquid chrome 3D frames unify every asset.",
+     "ko": "리퀴드 크롬 3D 프레임이 모든 에셋을 하나로 묶는다."
+    },
+    {
+     "en": "AI-rendered jello moulds packed with culture, category and Webby references.",
+     "ko": "문화·부문·웨비 관련 레퍼런스를 꽉 채운, AI로 렌더링한 젤리 몰드."
+    },
+    {
+     "en": "Motion guidelines standardise animation across nominee and winner assets.",
+     "ko": "모션 가이드로 후보·수상자 에셋 전반의 애니메이션을 통일했다."
+    }
+   ],
+   "images": [
+    "https://cdn.sanity.io/images/6q3eaif3/production/acff95e2d8c72199d6ae3f3124765e0cb74f79a4-7680x4320.jpg?fm=webp&w=2000",
+    "https://cdn.sanity.io/images/6q3eaif3/production/8b8dc8fbb21543616ed8d8a3876cf78633a3da56-5000x2813.jpg?fm=webp&w=2000",
+    "https://cdn.sanity.io/images/6q3eaif3/production/690c6d15a88082f48757c2e4056ab1a9d34895b6-1856x2304.jpg?fm=webp&w=1400",
+    "https://cdn.sanity.io/images/6q3eaif3/production/4edac5c910c11a4e1af3aa176483e7058c1b2ddf-4305x2422.jpg?fm=webp&w=2000",
+    "https://cdn.sanity.io/images/6q3eaif3/production/675dc876cf2385b6c5980ceebb85e20ce278f32a-1920x1080.png?fm=webp&w=2000"
+   ]
+  },
+  {
+   "id": "ra-cotopaxi",
+   "studio": "redantler",
+   "brand": "Cotopaxi",
+   "title": "Cotopaxi: Roll With It",
+   "url": "https://www.redantler.com/work/cotopaxi",
+   "date": {
+    "published": null,
+    "basis": "No date on the project page",
+    "press": []
+   },
+   "sum": {
+    "en": "An outdoor-gear brand’s first hard-shell suitcase, sold to ‘bleisure’ travellers — llama cameo included.",
+    "ko": "아웃도어 브랜드의 첫 하드케이스 캐리어를 ‘블레저’ 여행자에게 판다. 라마 카메오 포함."
+   },
+   "context": {
+    "en": "Cotopaxi launched Coraza, its first rolling hard-shell suitcase. Red Antler built the campaign to move the brand from outdoor staple toward premium travel lifestyle; Fat Earth led channel strategy.",
+    "ko": "코토팍시가 첫 하드케이스 캐리어 ‘코라자’를 출시했다. 레드 앤틀러는 브랜드를 아웃도어 필수품에서 프리미엄 여행 라이프스타일로 옮기는 캠페인을 만들었고, 채널 전략은 Fat Earth가 맡았다."
+   },
+   "decisions": [
+    {
+     "en": "Platform “Roll With It” ties durability to flexibility and serendipity.",
+     "ko": "‘Roll With It’ 플랫폼으로 내구성을 유연함과 우연한 즐거움에 연결했다."
+    },
+    {
+     "en": "A hero film follows one traveller through changing plans, weather and pace.",
+     "ko": "메인 영상은 계획·날씨·속도가 바뀌는 여행자 한 명을 따라간다."
+    },
+    {
+     "en": "The brand llama returns as a recurring cameo.",
+     "ko": "브랜드의 라마가 반복 카메오로 등장한다."
+    },
+    {
+     "en": "Note: this is a campaign — the page doesn’t describe identity changes such as type or colour.",
+     "ko": "참고: 캠페인 작업이라 서체·컬러 같은 아이덴티티 변화는 페이지에 없다."
+    }
+   ],
+   "images": [
+    "https://cdn.sanity.io/images/6q3eaif3/production/c4b20b4cca8c8811eab3e85f350c44d57537f4fb-961x1080.jpg?fm=webp&w=1200",
+    "https://cdn.sanity.io/images/6q3eaif3/production/5b84c6c75d423dab0896b1f6ce8c1b1e2866deec-959x1080.jpg?fm=webp&w=1200",
+    "https://cdn.sanity.io/images/6q3eaif3/production/2c5789c18996c5a95bad8f44a626371338101fc2-961x1080.jpg?fm=webp&w=1200",
+    "https://cdn.sanity.io/images/6q3eaif3/production/d71362bc605229c7157babd4ec1c36ae03ab955e-959x1080.jpg?fm=webp&w=1200"
+   ]
+  },
+  {
+   "id": "cfc-keep-korea-green",
+   "studio": "cfc",
+   "brand": "Yuhan-Kimberly · Keep Korea Green",
+   "title": "Keep Korea Green",
+   "titleKo": "우리강산 푸르게 푸르게",
+   "url": "https://contentformcontext.com/16a631a6255bab",
+   "date": {
+    "published": "2026",
+    "basis": "Year on CFC project list; campaign’s 42nd year",
+    "press": []
+   },
+   "sum": {
+    "en": "A 42-year-old environmental campaign gets a hand-drawn heart made of forest, river and bird.",
+    "ko": "42년 된 환경 캠페인에, 숲·강·새로 이뤄진 손그림 하트를 다시 그렸다."
+   },
+   "context": {
+    "en": "Keep Korea Green, Yuhan-Kimberly’s campaign since 1984, reached its 42nd year in 2026. CFC worked with the company’s sustainability and design teams to put forests at the centre as a climate response while keeping the campaign’s original spirit.",
+    "ko": "유한킴벌리가 1984년부터 이어온 ‘우리강산 푸르게 푸르게’가 2026년 42주년을 맞았다. CFC는 지속가능경영팀·디자인팀과 함께, 캠페인 정신은 지키면서 기후 위기에 대한 답으로서 숲을 중심에 뒀다."
+   },
+   "decisions": [
+    {
+     "en": "The emblem returns to the heart in the original 1984 logo; the heart is now built from a forest, a river and a small bird.",
+     "ko": "엠블럼은 1984년 원래 로고의 하트로 돌아갔다. 이번 하트는 숲, 강, 작은 새로 이뤄진다."
+    },
+    {
+     "en": "A soft, hand-drawn organic outline instead of geometric construction.",
+     "ko": "기하학적 구성이 아니라 부드러운 손그림 윤곽을 택했다."
+    },
+    {
+     "en": "Campaign type balances strength and warmth.",
+     "ko": "캠페인 서체는 힘과 따뜻함 사이의 균형을 잡았다."
+    },
+    {
+     "en": "Four-season illustrations expand into a wide palette and one system for many campaign activities.",
+     "ko": "사계절 일러스트가 넓은 팔레트로 확장되고, 다양한 캠페인 활동을 하나의 시스템으로 묶는다."
+    }
+   ],
+   "images": [
+    "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/76217680-ae3f-4849-922e-2a3e180a95ae_rw_3840.png?h=1912215100a9333e8ed7515f71387c4d",
+    "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/c4a70117-4ce6-45f1-870c-0b9654487718_rw_3840.png?h=d4a6bfe210645b7d5dc1475253755fc3",
+    "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/80fce166-46ae-4373-bd1a-118fa5d2636b_rw_3840.png?h=461db1ecf49e215bce20f897bd33ce1f",
+    "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/c072b9f7-9053-47cc-9354-b50297df2a52_rw_1920.gif?h=9d69bad7d23bee5d01831c7901cee153",
+    "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/da17216c-9cd7-4635-bc73-c6835570e514_rw_1920.jpg?h=3c4a7addf569a2a3363c98b707338b7c",
+    "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/a0f759a9-a3e9-4185-bc42-a9e8c289db63_rw_3840.png?h=b1418dfaa2a57f9d5129e8b6f7c6face"
+   ]
+  },
+  {
+   "id": "cfc-hanssem",
+   "studio": "cfc",
+   "brand": "Hanssem",
+   "title": "Hanssem",
+   "titleKo": "한샘",
+   "url": "https://contentformcontext.com/hanssem-1",
+   "date": {
+    "published": "2026",
+    "basis": "Year label on CFC project list; the CI renewal began in 2024",
+    "press": []
+   },
+   "sum": {
+    "en": "The first CI renewal in 32 years cuts the block symbol from nine blocks to seven.",
+    "ko": "32년 만의 CI 리뉴얼. 블록 심볼을 9개에서 7개로 줄였다."
+   },
+   "context": {
+    "en": "Hanssem, founded in 1970, shaped Korean domestic interiors for decades. The renewal had to keep the red-yellow-blue block symbol, make it work in digital, and bring sub-brands into one system.",
+    "ko": "1970년 창립한 한샘은 한국 주거 문화를 이끌어왔다. 빨강·노랑·파랑 블록 심볼의 상징성은 지키면서 디지털에서도 잘 쓰이게 하고, 하위 브랜드를 하나의 체계로 묶어야 했다."
+   },
+   "decisions": [
+    {
+     "en": "Blocks reduced from nine to seven for versatility.",
+     "ko": "활용도를 위해 블록 수를 9개에서 7개로 줄였다."
+    },
+    {
+     "en": "Primary colours brightened and more saturated.",
+     "ko": "삼원색의 명도와 채도를 높여 더 선명하게 했다."
+    },
+    {
+     "en": "The new logotype borrows the symbol’s geometry in the H and the final M.",
+     "ko": "새 로고타입은 첫 글자 H와 끝 글자 M에 심볼의 기하학적 형태를 넣었다."
+    },
+    {
+     "en": "One identity system covers the parent and its sub-brands.",
+     "ko": "모 브랜드와 하위 브랜드를 하나의 아이덴티티 체계로 정리했다."
+    }
+   ],
+   "images": [
+    "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/cb0922c3-6ec7-4c12-bb8b-5d69e105cac7_rw_1920.jpg?h=6c32c20db01a74649beaaea8f145ce8c",
+    "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/e7490a52-139b-4a41-86dc-e948f10e09df_rw_1920.jpg?h=cc9757a3a155310c60529c3018f16129",
+    "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/384ebef3-ac73-4863-b4fd-1b1240fe6974_rw_1920.jpg?h=dd9c890edc47464b9897082e4a3d5045",
+    "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/b86e7da7-4efd-4b6f-a095-8f5dc2820460_rw_1920.jpg?h=8ab96458527ea6522372a9b981ddbdce",
+    "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/e803d25b-af9a-40d7-aec8-36bd41854980_rw_1920.jpg?h=9e76c8463eb7d439ab41bfebba6be23f",
+    "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/812a10db-3a9a-4e2a-bd92-9c14257ce297_rw_1920.jpg?h=7e57cd0a48e22258f42f82c6a2a3d913"
+   ]
+  },
+  {
+   "id": "tn-biblian",
+   "studio": "tomandnick",
+   "brand": "BIBLIAN",
+   "title": "BIBLIAN",
+   "titleKo": "비블리안",
+   "url": "https://www.tomandnick.com/biblian",
+   "date": {
+    "published": "2026-07",
+    "basis": "Project period March–July 2026, per Tom&Nick page",
+    "press": []
+   },
+   "sum": {
+    "en": "A haircare brand repositioned in the gap between ‘cosmetic’ and ‘derma’.",
+    "ko": "코스메틱과 더마 사이의 빈틈에 헤어케어 브랜드를 다시 자리 잡게 했다."
+   },
+   "context": {
+    "en": "BIBLIAN launched in 2023 with a co-founder from Davines and strong products, but unclear positioning held back growth. Tom&Nick redefined where it sits and built an identity that says it more directly.",
+    "ko": "비블리안은 다비네스 출신 코파운더의 전문성으로 2023년 출시해 제품력은 좋았지만, 포지셔닝이 모호해 성장에 한계가 있었다. 톰앤닉은 위치를 다시 정하고 이를 직관적으로 전하는 아이덴티티를 만들었다."
+   },
+   "decisions": [
+    {
+     "en": "Positioning: premium haircare splits into cosmetic (natural ingredients) and derma (hair-loss function); products now blur the line, and BIBLIAN claims that space.",
+     "ko": "포지셔닝: 프리미엄 헤어케어는 코스메틱(자연 유래)과 더마(탈모 기능)로 나뉘었지만 경계가 흐려지고 있다. 비블리안은 그 사이를 차지한다."
+    },
+    {
+     "en": "Vision kept as “Hair-Wellness for Urban Life”.",
+     "ko": "비전은 ‘도시인을 위한 헤어 웰니스’로 유지했다."
+    },
+    {
+     "en": "Identity and packaging rebuilt to express that position more intuitively (see images).",
+     "ko": "그 포지션이 더 직관적으로 읽히도록 아이덴티티와 패키지를 새로 만들었다(이미지 참고)."
+    }
+   ],
+   "images": [
+    "https://contents.sixshop.com/thumbnails/uploadedFiles/158797/default/image_1791955449017_2500.jpg",
+    "https://contents.sixshop.com/thumbnails/uploadedFiles/158797/default/image_1791439050726_1000.png",
+    "https://contents.sixshop.com/thumbnails/uploadedFiles/158797/default/image_1791439056436_1000.png",
+    "https://contents.sixshop.com/thumbnails/uploadedFiles/158797/default/image_1791439061636_1000.png",
+    "https://contents.sixshop.com/uploadedFiles/158797/default/image_1791441806808.gif",
+    "https://contents.sixshop.com/thumbnails/uploadedFiles/158797/default/image_1791433745015_1000.png"
+   ]
+  },
+  {
+   "id": "sam-usimsa",
+   "studio": "samseoul",
+   "brand": "USIMSA",
+   "title": "USIMSA",
+   "titleKo": "유심사",
+   "url": "https://samseoul.com/branding/usimsa",
+   "date": {
+    "published": "2026",
+    "basis": "Date field on SAM SEOUL project page",
+    "press": []
+   },
+   "sum": {
+    "en": "“Turn On Your Journey”: the ‘i’ in the wordmark becomes a lever tilted at 75°.",
+    "ko": "‘여행을 켜는 유심사’: 워드마크의 i가 75° 기울어진 레버가 됐다."
+   },
+   "context": {
+    "en": "USIMSA is growing from eSIM/USIM sales into a wider travel platform. More features made the brand harder to remember, so SAM SEOUL redefined its role as the switch that starts a trip — “Core Energy”.",
+    "ko": "유심사는 eSIM·USIM 판매에서 여행 서비스 플랫폼으로 확장 중이다. 기능이 늘수록 브랜드가 흐려져, 샘서울은 유심사의 역할을 ‘여행을 시작하게 하는 스위치’, 즉 ‘Core Energy’로 다시 정의했다."
+   },
+   "decisions": [
+    {
+     "en": "One verb — ‘turn on’ — drives both language and visuals: “Turn On Your Journey”.",
+     "ko": "‘켜다’라는 동사 하나가 언어와 시각 체계를 모두 이끈다. ‘Turn On Your Journey, 여행을 켜는 유심사’."
+    },
+    {
+     "en": "The ‘i’ in the wordmark is a lever tilted 75°, the moment a trip starts.",
+     "ko": "워드마크의 i는 75° 기울어진 레버로, 여행이 시작되는 순간을 뜻한다."
+    },
+    {
+     "en": "Portals, light and gradients visualise the shift from everyday life into travel.",
+     "ko": "열리고 확장되는 포털, 빛, 그라데이션으로 일상에서 여행으로 넘어가는 감각을 표현했다."
+    },
+    {
+     "en": "Translucent 3D objects plus travel and service icons join emotion and function in one graphic system.",
+     "ko": "투명한 3D 오브젝트와 여행·서비스 아이콘으로 감성과 기능을 한 시스템 안에 연결했다."
+    }
+   ],
+   "images": [
+    "https://framerusercontent.com/images/lkx9G1IywiLWEKclihw7F1NhQ.png?width=1600",
+    "https://framerusercontent.com/images/YC6LT3mFG5P4wkKFLWTD4GlRKYs.png?width=1600",
+    "https://framerusercontent.com/images/LVnTMIBFUI3kUpqHiAfBuX0CqN0.png?width=1600",
+    "https://framerusercontent.com/images/v03PjG3hdjkekf19VGRwwpuk.png?width=1600",
+    "https://framerusercontent.com/images/J28cRtlmqdKdKxxmMOFFFBH44c.png?width=1600",
+    "https://framerusercontent.com/images/lucoYMk3qE17jKp2wuA7sAt3Q.png?width=1600"
+   ]
+  },
+  {
+   "id": "px-unni",
+   "studio": "plusx",
+   "brand": "unni (formerly Gangnam Unni)",
+   "title": "unni",
+   "titleKo": "강남언니 → unni",
+   "url": "https://design.co.kr/article/170559/",
+   "source": "press",
+   "date": {
+    "published": null,
+    "basis": "Plus X official site is canvas-based; read via Design+",
+    "press": [
+     {
+      "outlet": "Design+",
+      "date": "2026-08-17",
+      "url": "https://design.co.kr/article/170559/"
+     }
+    ]
+   },
+   "sum": {
+    "en": "A name change for global pronunciation, and a heart symbol that gains an arrow: ‘Beauty Navigator’.",
+    "ko": "해외에서 발음하기 쉽게 이름을 바꾸고, 하트 심볼에 화살표를 더해 ‘뷰티 내비게이터’가 됐다."
+   },
+   "context": {
+    "en": "Gangnam Unni, a beauty-medical platform launched in 2015, renamed itself “unni” to grow in Japan, Thailand and the US, where the original name caused pronunciation and meaning problems.",
+    "ko": "2015년 출시한 미용의료 플랫폼 강남언니가 일본·태국·미국 진출을 위해 이름을 ‘unni’로 바꿨다. 기존 이름은 해외 사용자가 발음하고 이해하기 어려웠다."
+   },
+   "decisions": [
+    {
+     "en": "Name, logo, app icon and wider assets renewed together.",
+     "ko": "이름, 로고, 앱 아이콘, 전반적인 시각 자산을 함께 새로 만들었다."
+    },
+    {
+     "en": "Season as display face, Pretendard for multilingual text and app consistency.",
+     "ko": "디스플레이 서체는 Season, 다국어 본문과 앱 일관성을 위해 Pretendard를 함께 쓴다."
+    },
+    {
+     "en": "Main Orange kept but made more saturated; Ivory and Plum as secondary colours.",
+     "ko": "메인 오렌지는 유지하되 채도를 높였고, 아이보리와 플럼을 보조색으로 썼다."
+    },
+    {
+     "en": "The heart gains an arrow and moves from 2D into 3D; a “Hold & Scroll” interaction connects scattered dots into the symbol.",
+     "ko": "하트에 화살표를 더하고 2D에서 3D로 확장했다. ‘Hold & Scroll’ 인터랙션으로 흩어진 점이 심볼로 모인다."
+    },
+    {
+     "en": "Korean and Japanese app experiences, which used to differ, now share one design system.",
+     "ko": "서로 달랐던 한국·일본 앱 경험을 하나의 디자인 시스템으로 통합했다."
+    }
+   ],
+   "images": [
+    "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/08/12114515/20260812024514-20260812_024514.jpg"
+   ]
+  },
+  {
+   "id": "fnt-63",
+   "studio": "fnt",
+   "brand": "63 Building · Hanwha Life",
+   "title": "63 Building",
+   "titleKo": "63빌딩",
+   "url": "https://design.co.kr/article/165225/",
+   "source": "press",
+   "date": {
+    "published": null,
+    "basis": "Not found on studio fnt’s project list during this check",
+    "press": [
+     {
+      "outlet": "Design Compass",
+      "date": "2026-06-08",
+      "url": "https://designcompass.org/2026/06/08/63-building-rebranding/"
+     },
+     {
+      "outlet": "Design+",
+      "date": "2026-08-12",
+      "url": "https://design.co.kr/article/165225/"
+     }
+    ]
+   },
+   "sum": {
+    "en": "The golden window grid becomes a module, and the 6 and 3 reveal a four-leaf clover.",
+    "ko": "금빛 창문 격자가 모듈이 되고, 숫자 6과 3에서 네잎클로버가 나왔다."
+   },
+   "context": {
+    "en": "Seoul’s 63 Building reopened as a cultural complex with art, dining and lifestyle. Hanwha Life’s infrastructure team set the strategy; studio fnt designed an identity that reads the building’s own architecture rather than adding new ornament.",
+    "ko": "63빌딩이 예술·미식·라이프스타일 복합문화공간으로 다시 문을 열었다. 한화생명 인프라기획팀이 전략을 세웠고, studio fnt는 새로운 장식 대신 건물이 가진 건축적 자산을 해석해 아이덴티티를 만들었다."
+   },
+   "decisions": [
+    {
+     "en": "The number 63 itself leads the logo, since the name is already a strong city asset.",
+     "ko": "이름 자체가 강한 도시 자산이라, 숫자 63을 로고 전면에 세웠다."
+    },
+    {
+     "en": "A square grid module drawn from the gold window grid, with wider proportions and softened corners to feel relaxed rather than towering.",
+     "ko": "금빛 창문 격자에서 사각 그리드 모듈을 끌어냈다. 과시적인 수직성 대신 여유가 느껴지도록 가로 비례와 모서리 곡률을 조정했다."
+    },
+    {
+     "en": "The symmetry of 6 and 3 yields a four-leaf-clover symbol.",
+     "ko": "6과 3이 이루는 대칭에서 네잎클로버 형태의 심볼을 찾았다."
+    },
+    {
+     "en": "An “Urban Flow” palette from the Han River, gardens and fireworks.",
+     "ko": "한강, 정원, 불꽃에서 온 ‘어반 플로우’ 팔레트."
+    }
+   ],
+   "images": [
+    "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/08/07152311/20260807062308-web_DSC00167.jpg"
+   ]
+  },
+  {
+   "id": "hf-alta",
+   "studio": "huskyfox",
+   "brand": "ALTA · Flagship AI",
+   "title": "ALTA",
+   "url": "https://huskyfox.com/projects/alta",
+   "date": {
+    "published": null,
+    "basis": "No date on the project page",
+    "press": []
+   },
+   "sum": {
+    "en": "An AI styling app born from Cher’s computerised closet in ‘Clueless’ — built to read as a fashion brand, not a utility.",
+    "ko": "영화 ‘클루리스’ 속 셰어의 옷장에서 출발한 AI 스타일링 앱. 도구가 아니라 패션 브랜드로 읽히게 했다."
+   },
+   "context": {
+    "en": "ALTA lets users build an avatar, dress it and get daily outfit suggestions based on their wardrobe, weather and plans. HuskyFox’s identity aims to position it as a well-made AI brand for the whole fashion category.",
+    "ko": "ALTA는 아바타를 만들어 옷을 입혀보고, 옷장·날씨·일정에 맞춘 데일리 스타일을 추천받는 앱이다. 허스키폭스는 이를 패션 카테고리 전체를 대표하는 잘 만든 AI 브랜드로 자리 잡게 하는 아이덴티티를 만들었다."
+   },
+   "decisions": [
+    {
+     "en": "Philosophy: “styling begins with data”, connecting online and offline shopping.",
+     "ko": "철학: ‘스타일링은 데이터에서 시작된다’. 온라인과 오프라인 쇼핑을 잇는다."
+    },
+    {
+     "en": "Scope: creative direction, strategy, identity, graphic and application design.",
+     "ko": "범위: 크리에이티브 디렉션, 전략, 아이덴티티, 그래픽, 어플리케이션 디자인."
+    },
+    {
+     "en": "Note: the page carries most design detail in images rather than text.",
+     "ko": "참고: 디자인 세부 내용은 글보다 이미지로 보여준다."
+    }
+   ],
+   "images": [
+    "https://huskyfox.com/wp/wp-content/uploads/2026/06/04.jpg",
+    "https://huskyfox.com/wp/wp-content/uploads/2026/06/02.jpg",
+    "https://huskyfox.com/wp/wp-content/uploads/2026/06/05.jpg",
+    "https://huskyfox.com/wp/wp-content/uploads/2026/06/06.gif",
+    "https://huskyfox.com/wp/wp-content/uploads/2026/06/07.jpg",
+    "https://huskyfox.com/wp/wp-content/uploads/2026/06/08.jpg"
+   ]
+  },
+  {
+   "id": "hf-gymboxx",
+   "studio": "huskyfox",
+   "brand": "GYMBOXX",
+   "title": "GYMBOXX",
+   "url": "https://huskyfox.com/projects/gymboxx",
+   "date": {
+    "published": null,
+    "basis": "No date on the project page",
+    "press": []
+   },
+   "sum": {
+    "en": "A fast-growing Korean gym chain gets a red, forward-leaning wordmark with motion blur built in.",
+    "ko": "빠르게 성장한 피트니스 체인에, 앞으로 기운 붉은 워드마크와 모션 블러를 입혔다."
+   },
+   "context": {
+    "en": "GYMBOXX, run by Supplies Inc. since 2019, grew through company-owned locations, high-performance equipment and its own app. The renewal aims to carry that energy to people who are serious about training.",
+    "ko": "서플라이즈가 2019년 시작한 짐박스는 직영점, 고성능 장비, 전용 앱으로 빠르게 성장했다. 리뉴얼은 그 에너지를 운동에 진심인 사람들에게 더 강하게 전하는 것이 목표다."
+   },
+   "decisions": [
+    {
+     "en": "A heavy italic wordmark in red on black.",
+     "ko": "검정 위 빨강의 굵은 이탤릭 워드마크."
+    },
+    {
+     "en": "Red-filtered, scan-lined training photography.",
+     "ko": "붉은 필터와 스캔라인을 입힌 운동 사진."
+    },
+    {
+     "en": "Note: design specifics are shown in images rather than text.",
+     "ko": "참고: 세부 설명은 글보다 이미지로 보여준다."
+    }
+   ],
+   "images": [
+    "https://huskyfox.com/wp/wp-content/uploads/2026/05/02.jpg",
+    "https://huskyfox.com/wp/wp-content/uploads/2026/05/03.jpg",
+    "https://huskyfox.com/wp/wp-content/uploads/2026/05/04.jpg",
+    "https://huskyfox.com/wp/wp-content/uploads/2026/05/06.jpg",
+    "https://huskyfox.com/wp/wp-content/uploads/2026/05/07.gif",
+    "https://huskyfox.com/wp/wp-content/uploads/2026/05/08.jpg"
+   ]
+  }
+ ]
 }

@@ -159,7 +159,7 @@ function renderAll() {
     if (filter === 'new' && !isNew(p)) return false;
     return !q || (p.title + ' ' + p.brand + ' ' + st.name + ' ' + (p.titleKo || '') + ' ' + p.sum.en + ' ' + p.sum.ko).toLowerCase().includes(q);
   });
-  const box = $('#masonry'), W = box.clientWidth, g = 8;
+  const box = $('#masonry'), W = Math.min(box.clientWidth, document.documentElement.clientWidth - 16), g = 8;
   const cols = W >= 1200 ? 4 : W >= 800 ? 3 : 2, cw = (W - g * (cols - 1)) / cols;
   const H = new Array(cols).fill(0), RG = ['3/4','1/1','3/2','4/5','16/10','2/3','5/4'], RA = ['4/3','1/1','3/4','4/3'];
   let gi = 0, ai = 0, html = '';
