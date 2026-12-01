@@ -145,15 +145,23 @@ async function frameable(url, fallback) {
   return { ok: !!fallback, why: fallback ? 'checked 2026-12-01' : 'blocks embedding (checked 2026-12-01)' };
 }
 // The original page itself, live, in its own language. Nothing from it is copied into this site.
-function originalFrame(target, src) {
-  const [en, ko] = LANG[src.lang || 'en'];
-  target.innerHTML = `<div class="pcard orig"><div class="framebar"><span><b>Original</b> · ${esc(src.outlet)} · ${en} <span class="mute">· ${ko}</span></span>
-    <span class="row"><a class="btn" href="${esc(src.url)}" target="_blank" rel="noopener">Open site</a><button class="btn btn--dark" data-split="${esc(src.url)}">Open in Split View</button></span></div>
-    <iframe class="frame" src="${esc(src.url)}" referrerpolicy="no-referrer" loading="lazy" lang="${esc(src.lang || 'en')}"></iframe></div>`;
+// Collapsed by default: "+" loads and opens it, "−" folds it away. A transparent shield sits over the
+// page until it is clicked, so scrolling the dashboard never gets caught inside the embedded site.
+function originalFrame(target, src, open = false) {
+  const [en] = LANG[src.lang || 'en'];
+  target.innerHTML = `<div class="pcard orig${open ? ' is-open' : ''}"><div class="framebar"><span><b>Original</b> · ${esc(src.outlet)} · ${en}</span>
+    <span class="row"><button class="btn btn--icon" data-toggle-orig aria-label="Show or hide the original">${open ? '−' : '+'}</button><a class="btn" href="${esc(src.url)}" target="_blank" rel="noopener">Open site</a><button class="btn btn--dark" data-split="${esc(src.url)}">Open in Split View</button></span></div>
+    <div class="framewrap" data-src="${esc(src.url)}" data-lang="${esc(src.lang || 'en')}"></div></div>`;
+  if (open) mountFrame(target.querySelector('.framewrap'));
+}
+function mountFrame(w) {
+  if (w.querySelector('iframe')) return;
+  w.innerHTML = `<iframe class="frame" src="${esc(w.dataset.src)}" referrerpolicy="no-referrer" lang="${esc(w.dataset.lang)}"></iframe><button class="frameshield" type="button">Click to scroll inside</button>`;
+  w.addEventListener('mouseleave', () => w.classList.remove('is-live'));
 }
 function originalBlocked(target, src, why) {
   const [en, ko] = LANG[src.lang || 'en'];
-  target.innerHTML = `<div class="pcard text orig--blocked"><h3>원문 · Original — ${esc(src.outlet)} · ${en}</h3>
+  target.innerHTML = `<div class="pcard text orig--blocked"><h3>Original — ${esc(src.outlet)} · ${en}</h3>
     <p class="k-main">이 사이트는 다른 페이지 안에 원문을 띄우는 것을 막아 두었어요. 위 요약을 보거나 분할 뷰로 원문을 여세요.</p>
     <p class="e-sub">This site doesn’t allow its pages to be shown inside another page (${esc(why)}). Read the summary above, or open the original in Split View.</p>
     <div class="actions" style="padding:16px 0 0"><button class="btn btn--dark" data-split="${esc(src.url)}">Open in Split View</button><a class="btn" href="${esc(src.url)}" target="_blank" rel="noopener">Open site</a></div></div>`;
@@ -209,7 +217,7 @@ async function renderProject(id) {
   const press = p.date.press.map(x => `<a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.outlet)}${x.date ? ' · ' + fmt(x.date) : ''}</a>`).join('');
   $('#content').innerHTML = `<div class="stack">
     <div class="pcard"><div class="hero__img">${badge(st, p)}<img src="${esc(p.images[0])}" alt="">${vid(p)}</div></div>
-    <div class="pcard"><div class="text"><p class="label">요약 · Summary <span class="mute">— written for this dashboard</span></p>
+    <div class="pcard"><div class="text"><p class="label">Summary</p>
       <h1>${esc(p.title)}</h1>${p.titleKo ? `<span class="ko ko--title">${esc(p.titleKo)}</span>` : '<span class="spacer"></span>'}
       <div class="lead-wrap">${bi(p.sum)}</div></div>
       <div class="meta"><div><span>Brand</span>${esc(p.brand)}</div><div><span>Studio</span>${esc(st.name)}</div>
@@ -217,8 +225,8 @@ async function renderProject(id) {
       <div><span>Reported</span>${p.date.press.length ? p.date.press.map(x => `${esc(x.outlet)} ${x.date ? fmt(x.date) : ''}`).join('<br>') : '—'}</div></div>
       <div class="actions"><button class="btn btn--dark" data-split="${esc(p.url)}">Open in Split View</button>${press}</div></div>
     <div class="two">
-      <div class="pcard text"><h3>작업 배경 · Background</h3>${bi(p.context)}</div>
-      <div class="pcard text"><h3>디자인 결정 · Design decisions</h3><ul>${p.decisions.map(biLi).join('')}</ul></div>
+      <div class="pcard text"><h3>Background</h3>${bi(p.context)}</div>
+      <div class="pcard text"><h3>Design decisions</h3><ul>${p.decisions.map(biLi).join('')}</ul></div>
     </div>
     <div class="figs">${p.images.slice(1).map((s, i) => `<div class="pcard${i % 3 === 2 ? ' wide' : ''}"><img src="${esc(s)}" alt="" loading="lazy"></div>`).join('')}</div>
     <div id="orig"></div>
@@ -240,19 +248,19 @@ async function renderNews(id) {
     <div class="pcard"><div class="hero__img"><img src="${esc(n.images[0])}" alt=""></div></div>
     <div class="pcard"><div class="text">
       <p class="label">${esc(n.sources.map(s => s.outlet).join(' · '))} · ${fmt(n.date)} · ${n.kind === 'rebrand' ? 'Rebrand' : 'Design practice'}</p>
-      <h1 lang="${esc(n.headlineLang || 'en')}">${esc(n.headline || n.title.en)}</h1>${n.why ? `<p class="why-line"><span class="mute">왜 봐야 하나</span> ${esc(n.why)}</p>` : `<span class="ko ko--title">${esc(n.title.ko)}</span>`}
-      ${n.outletSummary ? `<blockquote class="outlet" lang="${esc((n.sources.find(s => s.outlet === n.outletSummary.outlet) || {}).lang || 'en')}">“${esc(n.outletSummary.text)}”<small>매체가 쓴 요약 · Outlet’s own summary — ${esc(n.outletSummary.outlet)}</small></blockquote>` : ''}
-      <h3>무슨 일이 있었나 · What happened <span class="mute">— 대시보드 요약</span></h3>${bi(n.happened)}
+      <h1 lang="${esc(n.headlineLang || 'en')}">${esc(n.headline || n.title.en)}</h1>${n.why ? `<p class="why-line"><span class="mute">Why it matters</span> ${esc(n.why)}</p>` : `<span class="ko ko--title">${esc(n.title.ko)}</span>`}
+      ${n.outletSummary ? `<blockquote class="outlet" lang="${esc((n.sources.find(s => s.outlet === n.outletSummary.outlet) || {}).lang || 'en')}">“${esc(n.outletSummary.text)}”<small>Outlet’s summary — ${esc(n.outletSummary.outlet)}</small></blockquote>` : ''}
+      <h3>What happened</h3>${bi(n.happened)}
     </div></div>
     <div class="two">
-      <div class="pcard text"><h3>구체적으로 무엇을 바꿨나 · What changed</h3><ul>${n.changed.map(biLi).join('')}</ul></div>
-      <div class="pcard text"><h3>디자인 디렉터로서 눈여겨볼 점 · Worth noticing <span class="mute">— 대시보드 해설</span></h3>${bi(n.notice)}
-      ${n.debate ? `<h3 style="margin-top:28px">매체별 관점 · How the coverage differs</h3>${bi(n.debate)}` : ''}
+      <div class="pcard text"><h3>What changed</h3><ul>${n.changed.map(biLi).join('')}</ul></div>
+      <div class="pcard text"><h3>Worth noticing</h3>${bi(n.notice)}
+      ${n.debate ? `<h3 style="margin-top:28px">How the coverage differs</h3>${bi(n.debate)}` : ''}
       ${rel ? `<p style="margin-top:20px"><a class="btn" href="#p/${rel.id}">Studio project: ${esc(rel.title)} · ${esc(byStudio[rel.studio].name)}</a></p>` : ''}</div>
     </div>
     <div class="figs">${n.images.slice(1).map(s => `<div class="pcard"><img src="${esc(s)}" alt="" loading="lazy"></div>`).join('')}</div>
-    <div class="pcard"><div class="text" style="padding-bottom:8px"><h3>원문 · Original sources</h3></div>
-      ${n.sources.map((s, i) => `<div class="src" data-i="${i}"><div>${esc(s.outlet)}${s.date ? ' · ' + fmt(s.date) : ''} <span class="mute">· ${LANG[s.lang || 'en'][0]}</span>${s.subscriber ? `<span class="ko">구독자 전용 리뷰로, 아직 연결되지 않아 요약에 포함하지 않았어요. · Subscriber-only; not connected, so not summarised.</span>` : ''}<span class="ko embedstate">삽입 가능 여부 확인 중 · Checking…</span></div>
+    <div class="pcard"><div class="text" style="padding-bottom:8px"><h3>Original sources</h3></div>
+      ${n.sources.map((s, i) => `<div class="src" data-i="${i}"><div>${esc(s.outlet)}${s.date ? ' · ' + fmt(s.date) : ''} <span class="mute">· ${LANG[s.lang || 'en'][0]}</span></div>
       <div class="row" style="display:flex;gap:8px;flex-shrink:0"><button class="btn btn--dark" data-split="${esc(s.url)}">Open in Split View</button></div></div>`).join('')}
     </div>
     <div id="embed"></div>
@@ -263,13 +271,11 @@ async function renderNews(id) {
     const row = document.querySelector(`.src[data-i="${i}"]`);
     const r = await frameable(s.url, s.embed);
     if (!row || !row.isConnected) return;
-    const st = row.querySelector('.embedstate');
     if (r && r.ok && !s.subscriber) {
-      st.textContent = '아래에서 원문을 그대로 읽을 수 있어요 · Original shown below';
-      const b = document.createElement('button'); b.className = 'btn'; b.textContent = 'Show below'; b.onclick = () => originalFrame($('#embed'), s); row.querySelector('.row').prepend(b);
+      const b = document.createElement('button'); b.className = 'btn'; b.textContent = 'Show below';
+      b.onclick = () => { originalFrame($('#embed'), s, true); $('#embed').scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+      row.querySelector('.row').prepend(b);
       if (!embedded) { originalFrame($('#embed'), s); embedded = true; }
-    } else {
-      st.textContent = s.subscriber ? '구독자 전용이라 삽입하지 않아요 · Not embedded (subscriber-only)' : `이 사이트는 삽입을 막아요 — 분할 뷰로 여세요 · Blocks embedding (${r ? r.why : 'unknown'})`;
     }
   }
   if (!embedded) originalBlocked($('#embed'), n.sources[0], 'embedding blocked');
@@ -334,6 +340,11 @@ function route() {
   if (h === 'check') { renderNav(); renderCheck(); return; }
   renderNav(); renderHome();
 }
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-toggle-orig]');
+  if (t) { const card = t.closest('.orig'); const open = !card.classList.contains('is-open'); card.classList.toggle('is-open', open); t.textContent = open ? '−' : '+'; if (open) mountFrame(card.querySelector('.framewrap')); return; }
+  const sh = e.target.closest('.frameshield'); if (sh) sh.parentElement.classList.add('is-live');
+});
 document.addEventListener('click', async e => {
   const b = e.target.closest('[data-split]');
   if (b) {
