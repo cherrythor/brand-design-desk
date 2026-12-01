@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "target": {
     "global": 41,
     "asia": 27
@@ -154,6 +154,226 @@
     }
   ],
   "projects": [
+    {
+      "id": "pentagram-seeing-red-overdrawn-antalya",
+      "studio": "pentagram",
+      "brand": "Ackroyd & Harvey · COP31",
+      "title": "‘Seeing Red..Overdrawn’, Antalya",
+      "url": "https://www.pentagram.com/work/seeing-red-overdrawn-antalya",
+      "date": {
+        "published": "2026-12-01",
+        "basis": "Pentagram news listing (Dec 01, 2026)",
+        "press": []
+      },
+      "sum": {
+        "en": "A 10-metre typographic wall of nearly 6,000 threatened species, traced by hand in red and black ink at COP31.",
+        "ko": "멸종위기종 약 6,000종의 이름을 새긴 10m 타이포그래피 벽. COP31 방문객이 빨강·검정 잉크로 직접 덧썼다."
+      },
+      "context": {
+        "en": "Artists Ackroyd & Harvey commissioned Pentagram (partner Harry Pearce, London) to create a new version of an installation first shown in 2016 at Cambridge’s David Attenborough Building. Shown in Türkiye during the UN’s COP31 climate conference as part of COPArt, this edition focuses on species on the IUCN Red List affected by climate change and severe weather, using 2026 data.",
+        "ko": "아티스트 듀오 애크로이드 & 하비의 의뢰로 펜타그램(파트너 해리 피어스, 런던)이 2016년 케임브리지 데이비드 애튼버러 빌딩에서 처음 선보인 설치 작업의 새 버전을 만들었다. UN 기후회의 COP31 기간 튀르키예에서 COPArt의 일환으로 전시됐고, 이번에는 2026년 데이터를 바탕으로 기후변화와 극단적 기상의 영향을 받는 IUCN 적색목록 종에 집중했다."
+      },
+      "decisions": [
+        {
+          "en": "Scale: the wall grows to 10 m wide by 2.5 m high to hold nearly 6,000 species, up from about 2,700 in the original.",
+          "ko": "규모: 가로 10m·세로 2.5m로 키워 원작의 약 2,700종에서 6,000종 가까이로 늘렸다."
+        },
+        {
+          "en": "Typography follows scientific naming conventions, referencing Linnaeus and Darwin.",
+          "ko": "타이포그래피는 린네와 다윈을 참조한 학명 표기 관습을 따른다."
+        },
+        {
+          "en": "Names are printed faintly; visitors trace over them in red and black indelible ink, so the list is completed by hand.",
+          "ko": "종 이름은 흐리게 인쇄하고, 방문객이 빨강·검정 지워지지 않는 잉크로 덧써 목록을 손으로 완성하게 했다."
+        },
+        {
+          "en": "Species are grouped as Extinct, Extinct in the Wild, Critically Endangered or Endangered; species endemic to Türkiye are set in bold.",
+          "ko": "절멸·야생절멸·위급·위기로 분류하고, 튀르키예 고유종은 굵게 표시했다."
+        },
+        {
+          "en": "Heads of state and thousands of visitors took part; the UN added the work to its Legacy Programme and the canvas was gifted to the Turkish ministry.",
+          "ko": "각국 정상과 수천 명의 방문객이 참여했다. UN은 이 작업을 레거시 프로그램에 올렸고, 캔버스는 튀르키예 정부 부처에 기증됐다."
+        }
+      ],
+      "images": [
+        "https://pentagram-production.imgix.net/896120d0-142e-40cd-8d5f-e0df4b5dedea/HP_COPart-00777_Image1_1500px.jpeg?auto=compress%2Cformat&crop=entropy&fit=crop&fm=jpg&h=470&q=80&rect=0%2C30%2C1500%2C937&w=900&s=1ca4aef90bf1afe9a2bbf260a5620186"
+      ],
+      "embed": false,
+      "lang": "en",
+      "headline": "Art installation for the Red List, showing 6,000 species of plant, insect and animal in critical danger of extinction.",
+      "headlineLang": "en"
+    },
+    {
+      "id": "koto-franki",
+      "studio": "koto",
+      "brand": "Franki",
+      "title": "Franki",
+      "url": "https://koto.com/projects/franki",
+      "date": {
+        "published": null,
+        "basis": "Koto project page shows no date; press date below",
+        "press": [
+          {
+            "outlet": "Transform",
+            "date": "2026-08-10",
+            "url": "https://www.transformmagazine.net/articles/2026/koto-crafts-new-franki-identity-based-on-the-joy-of-restaurant-discovery/"
+          }
+        ]
+      },
+      "sum": {
+        "en": "“Making Time Dance”: a curious character symbol and a jester’s voice turn a restaurant app into a community-led guide.",
+        "ko": "‘Making Time Dance’. 호기심 많은 캐릭터 심볼과 광대(Jester)의 말투로 맛집 앱을 커뮤니티가 이끄는 가이드로 바꿨다."
+      },
+      "context": {
+        "en": "Restaurant recommendations are dominated by star ratings and strangers’ reviews, so choices often disappoint. Franki answers with video recommendations from real people, ranked by relevance rather than popularity. Koto repositioned it from a discovery tool to a community platform, launched alongside the Franki Social Club.",
+        "ko": "맛집 추천은 별점과 낯선 사람의 리뷰에 좌우되고, 그래서 실망하기 쉽다. 프랭키는 인기 대신 관련성을 기준으로 실제 사람들의 영상 추천을 보여 준다. 코토는 프랭키를 탐색 도구에서 커뮤니티 플랫폼으로 재정의했고, 리브랜드는 ‘Franki Social Club’과 함께 출시됐다."
+      },
+      "decisions": [
+        {
+          "en": "Strategy: “Making Time Dance” — Franki exists to help people spend their time well.",
+          "ko": "전략: ‘Making Time Dance’. 프랭키의 역할은 사람들이 시간을 잘 쓰게 돕는 것이다."
+        },
+        {
+          "en": "Identity built around “the insider’s guide”: a character symbol that is alert, curious and always looking for what’s next.",
+          "ko": "‘인사이더의 가이드’라는 아이디어 아래, 늘 깨어 있고 호기심 많으며 다음을 찾는 캐릭터 심볼을 중심에 뒀다."
+        },
+        {
+          "en": "Motion drives the system across typography, UI and content.",
+          "ko": "모션이 타이포그래피·UI·콘텐츠 전반의 시스템을 이끈다."
+        },
+        {
+          "en": "Voice follows the Jester archetype, swapping exclusivity and expertise for warmth, wit and honesty.",
+          "ko": "브랜드 보이스는 광대(Jester) 원형을 따른다. 배타성과 전문가 티 대신 따뜻함·재치·솔직함을 택했다."
+        },
+        {
+          "en": "A video-first app puts real people and places up front; Franki Social Club rewards creators and diners for good recommendations.",
+          "ko": "영상 중심 앱이 실제 사람과 장소를 앞세우고, Franki Social Club은 좋은 추천을 한 크리에이터와 손님에게 보상한다."
+        }
+      ],
+      "images": [
+        "https://cdn.sanity.io/images/sbsn7wuy/production/6767755f1548ea57f85d1cff76be8fa3d16fc5e2-3840x2160.png",
+        "https://cdn.sanity.io/images/sbsn7wuy/production/01f5347634b66fd8862e9800d1678690a0c7f200-1900x2376.png",
+        "https://cdn.sanity.io/images/sbsn7wuy/production/625ef912790732ddb2ab70f17a9df8caaa8cd90f-3840x2160.png",
+        "https://cdn.sanity.io/images/sbsn7wuy/production/c744f4ff35ff9029cbf3b407cbf8003d973be880-3840x2160.png",
+        "https://cdn.sanity.io/images/sbsn7wuy/production/3ef0f23e6938bdba100745e4dae50cd492b1dc9a-3840x2160.png"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": "Life's too short to waste on a bad meal",
+      "headlineLang": "en"
+    },
+    {
+      "id": "sdl-w-plus",
+      "studio": "sdl",
+      "brand": "W+ (Wästberg)",
+      "title": "W+",
+      "url": "https://www.stockholmdesignlab.se/work/w-plus",
+      "date": {
+        "published": null,
+        "basis": "SDL page shows no date; it mentions a pop-up at 3daysofdesign 2026",
+        "press": []
+      },
+      "sum": {
+        "en": "One bold dark stroke, one fine light one: Wästberg becomes W+ after joining XAL Group.",
+        "ko": "굵고 어두운 획 하나, 가늘고 밝은 획 하나. 베스트베리가 XAL 그룹 합류 후 W+가 됐다."
+      },
+      "context": {
+        "en": "W+ joins the legacy of Swedish lighting pioneer Wästberg with the technical expertise of XAL Group, around a promise of “good light”. Stockholm Design Lab was asked to keep Wästberg’s equity, unite two histories in one identity and communicate the merger through a more open, inclusive positioning.",
+        "ko": "W+는 스웨덴 조명 브랜드 베스트베리의 유산과 XAL 그룹의 기술력을 ‘좋은 빛(good light)’이라는 약속 아래 합친 브랜드다. 스톡홀름 디자인 랩은 베스트베리의 자산을 지키면서 두 역사를 하나의 아이덴티티로 묶고, 합병의 의미를 더 열린 포지셔닝으로 전하는 과제를 맡았다."
+      },
+      "decisions": [
+        {
+          "en": "Concept of contrast and connection, mirroring the dark and light qualities of the products.",
+          "ko": "제품의 어둠과 빛을 닮은 ‘대비와 연결’을 콘셉트로 삼았다."
+        },
+        {
+          "en": "Logotype: one bold, dark element and one refined, light element together form “Wastberg+” or “W+”.",
+          "ko": "로고타입: 굵고 어두운 요소와 섬세하고 밝은 요소가 만나 ‘Wastberg+’ 또는 ‘W+’가 된다."
+        },
+        {
+          "en": "The plus stands for change, collaboration and added value; W+ is the distilled mark, while the Wastberg+ wordmark bridges past and future during the transition.",
+          "ko": "플러스는 변화·협업·부가가치를 뜻한다. W+가 압축된 브랜드 마크이고, 전환기에는 Wastberg+ 워드마크가 과거와 미래를 잇는다."
+        },
+        {
+          "en": "Typeface: Wastberg Grotesk, a functional sans rooted in early-20th-century grotesks, in four weights; Extra Bold and Light are paired to express dark and light.",
+          "ko": "서체: 20세기 초 그로테스크에 뿌리를 둔 기능적 산세리프 Wastberg Grotesk(4종 굵기). Extra Bold와 Light를 짝지어 명암을 표현한다."
+        },
+        {
+          "en": "Applications: a website with guided navigation and subtle interactive cues, and a three-room pop-up at 3daysofdesign 2026 built as “an invitation to interaction”.",
+          "ko": "적용: 안내형 내비게이션과 은은한 인터랙션의 웹사이트, 그리고 ‘상호작용으로의 초대’를 주제로 방 세 개를 꾸민 3daysofdesign 2026 팝업."
+        }
+      ],
+      "images": [
+        "https://cdn.sanity.io/images/6uvtz1ot/production/e3db9594f9daee2258409ee6963acbe4319fc6b1-2000x1252.jpg",
+        "https://cdn.sanity.io/images/6uvtz1ot/production/a0231a6929fff5839a4ba80a3f26fcba91f07bc0-1080x1350.png",
+        "https://cdn.sanity.io/images/6uvtz1ot/production/9fa5728c370c71a17f9c6ce5253a6db66114e122-1500x1875.png",
+        "https://cdn.sanity.io/images/6uvtz1ot/production/e3d71e52cc07f3fc7eb07a5b5392bbbdd6a8cb7e-1080x1350.jpg",
+        "https://cdn.sanity.io/images/6uvtz1ot/production/a4fb4dc0b0b95e166b52fadddf7d80597849327c-1080x1350.jpg",
+        "https://cdn.sanity.io/images/6uvtz1ot/production/55d9b59a31b6c54613672395be5be7c192fa448a-1080x1350.jpg"
+      ],
+      "video": {
+        "type": "mp4",
+        "src": "https://stream.mux.com/dU9uds7I01xjrU1DxEXCZ3qX2PV02wzyeaKcJ7U53w6as/low.mp4"
+      },
+      "embed": true,
+      "lang": "en",
+      "headline": "Essential Light",
+      "headlineLang": "en"
+    },
+    {
+      "id": "tn-adorish",
+      "studio": "tomandnick",
+      "brand": "Adorish",
+      "title": "Adorish",
+      "titleKo": "어도리쉬",
+      "url": "https://www.tomandnick.com/adorish",
+      "headline": null,
+      "headlineLang": null,
+      "date": {
+        "published": null,
+        "basis": "Tom&Nick project page shows no date",
+        "press": []
+      },
+      "sum": {
+        "en": "One idea, ‘tension’, joins support and comfort for a Korean underwear brand.",
+        "ko": "‘텐션’ 하나로 서포트와 컴포트를 묶은 언더웨어 브랜드 아이덴티티."
+      },
+      "context": {
+        "en": "Adorish is a Korean women’s underwear brand that built strong sales on Smart Store but had low awareness and little to set it apart, as comfort became the market norm. Tom&Nick’s research found demand for underwear that is both comfortable and gives natural volume, a space competitors had not claimed, and repositioned Adorish as a ‘tension underwear brand’.",
+        "ko": "어도리쉬는 스마트스토어 기반으로 탄탄한 판매력을 쌓았지만, 편안함이 시장의 기본값이 되면서 인지도와 차별점이 약했다. 탐앤닉은 리서치를 통해 편안하면서도 자연스러운 볼륨을 주는 제품에 대한 수요, 경쟁사가 차지하지 못한 빈자리를 찾았고, 어도리쉬를 ‘텐션 언더웨어 브랜드’로 다시 정의했다."
+      },
+      "decisions": [
+        {
+          "en": "Core value redefined as Support and Comfort, tied together by ‘tension’: a gentle, ideal hold rather than tightness.",
+          "ko": "핵심 가치를 서포트(Support)와 컴포트(Comfort)로 재정의하고, 이를 ‘텐션’으로 묶었다. 조이는 힘이 아니라 부드럽고 이상적인 지지력이다."
+        },
+        {
+          "en": "One message runs through brand definition and copy: comfort and support, completed by a single tension.",
+          "ko": "브랜드 정의부터 카피까지 ‘텐션 하나로 완성되는 컴포트와 서포트’라는 메시지 하나로 연결했다."
+        },
+        {
+          "en": "Wordmark and symbol are drawn from the curves and pull of stretched elastic fabric.",
+          "ko": "워드마크와 심볼은 텐션감 있는 원단을 늘렸을 때 생기는 곡선과 장력에서 가져왔다."
+        },
+        {
+          "en": "The same graphic motif extends to packaging, digital content and other touchpoints.",
+          "ko": "같은 그래픽 모티프를 패키지, 디지털 콘텐츠 등 접점 전반으로 확장했다."
+        },
+        {
+          "en": "Photography (direction by Fig.000) contrasts relaxed ‘comfort tension’ with taut ‘support tension’, with close-ups of stretching fabric.",
+          "ko": "사진(디렉션 Fig.000)은 편안한 ‘컴포트 텐션’과 팽팽한 ‘서포트 텐션’을 포즈와 오브제로 대비하고, 원단이 늘어나는 클로즈업으로 질감을 보여 준다."
+        }
+      ],
+      "images": [
+        "https://contents.sixshop.com/thumbnails/uploadedFiles/158797/default/image_1786000891877_1000.jpg",
+        "https://contents.sixshop.com/thumbnails/uploadedFiles/158797/default/image_1786000953169_1000.jpg",
+        "https://contents.sixshop.com/thumbnails/uploadedFiles/158797/default/image_1785982365270_1000.jpg",
+        "https://contents.sixshop.com/thumbnails/uploadedFiles/158797/default/image_1785982376848_1000.jpg",
+        "https://contents.sixshop.com/thumbnails/uploadedFiles/158797/default/image_1785982251303_1000.jpg"
+      ],
+      "embed": true,
+      "lang": "ko"
+    },
     {
       "id": "pentagram-esika",
       "studio": "pentagram",
@@ -441,56 +661,6 @@
       "headlineLang": "en"
     },
     {
-      "id": "koto-amazon",
-      "studio": "koto",
-      "brand": "Amazon",
-      "title": "Amazon",
-      "url": "https://koto.com/projects/amazon",
-      "date": {
-        "published": "2025",
-        "basis": "Year on Koto project page",
-        "press": []
-      },
-      "sum": {
-        "en": "The first logo update in over 20 years pulls 50+ sub-brands back to one smile, one orange and one typeface.",
-        "ko": "20여 년 만의 첫 로고 업데이트로, 50개 넘는 서브 브랜드를 하나의 스마일·오렌지·서체로 다시 묶었다."
-      },
-      "context": {
-        "en": "Amazon’s brand had splintered across 50+ sub-brands and 15+ markets, with teams making their own logos, colours and type. Koto spent 18 months building a shared system that keeps Amazon’s speed.",
-        "ko": "아마존 브랜드는 50개 넘는 서브 브랜드와 15개 넘는 시장으로 쪼개져, 팀마다 로고·컬러·서체를 따로 만들고 있었다. 코토는 18개월 동안 아마존의 속도를 해치지 않는 공통 시스템을 만들었다."
-      },
-      "decisions": [
-        {
-          "en": "The arrow is played down for a deeper smile; letterforms redrawn; Amazon Logo Sans builds every sub-brand logotype.",
-          "ko": "화살표는 줄이고 스마일을 더 깊게 했다. 글자를 다시 그렸고, Amazon Logo Sans라는 알파벳으로 모든 서브 브랜드 로고타입을 만든다."
-        },
-        {
-          "en": "Ember (built for Kindle) evolved into Ember Modern, covering 364 languages from billboard to UI.",
-          "ko": "킨들용으로 만든 Ember를 Ember Modern으로 발전시켜, 광고판부터 UI까지 364개 언어를 지원한다."
-        },
-        {
-          "en": "Many oranges become one “Smile Orange”; Prime moves to a more saturated digital-first blue; Grocery leans fresh green.",
-          "ko": "여러 오렌지를 ‘Smile Orange’ 하나로 통합했다. 프라임은 더 채도 높은 디지털용 블루로, 식료품은 신선한 그린으로 간다."
-        },
-        {
-          "en": "Fixed elements hold the family; tone flexes by cohort — Devices get premium packaging, Health avoids clinical settings.",
-          "ko": "고정 요소가 패밀리를 묶고, 분야별로 톤이 달라진다. 디바이스는 고급 패키지, 헬스케어는 병원 같은 장면을 피한다."
-        }
-      ],
-      "images": [
-        "https://cdn.sanity.io/images/sbsn7wuy/production/1215e875c046471acbe2215915a85be376b7583e-3840x2160.jpg?w=2000",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/fcb3565770b7f9c35e396b6ceb7b7ea569cec045-3840x2160.jpg?w=2000",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/5469f1244a6d80330a8b367db45c879733152922-3840x2160.jpg?w=2000",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/276e3a5cc544521938d8911f0c25045ed42727f0-2160x2700.jpg?w=1400",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/4e2275838d5c6e3fc46e450f94a7406f6a1c928b-2160x2700.jpg?w=1400",
-        "https://cdn.sanity.io/images/sbsn7wuy/production/927427f9b035a6d07dd5d1609a245e583ad01eac-2160x1296.jpg?w=2000"
-      ],
-      "embed": true,
-      "lang": "en",
-      "headline": "Global brand transformation",
-      "headlineLang": "en"
-    },
-    {
       "id": "koto-lyft",
       "studio": "koto",
       "brand": "Lyft",
@@ -535,60 +705,6 @@
       "lang": "en",
       "headline": "Your Lyft is arriving",
       "headlineLang": "en"
-    },
-    {
-      "id": "sdl-sigma",
-      "studio": "sdl",
-      "brand": "Sigma",
-      "title": "Sigma",
-      "url": "https://www.stockholmdesignlab.se/work/sigma",
-      "date": {
-        "published": "2025",
-        "basis": "Global launch in early 2025, per SDL page",
-        "press": []
-      },
-      "sum": {
-        "en": "A lens-like geometric sigma, a semi-serif with Japanese-inspired serifs, and craft-paper packaging at mass scale.",
-        "ko": "렌즈를 닮은 기하학 시그마, 일본 글씨에서 온 세리프의 세미세리프, 대량생산에도 통하는 크라프트지 패키지."
-      },
-      "context": {
-        "en": "Sigma, a family-owned Japanese camera and lens maker founded in 1961, builds everything at its Aizu factory. It wanted that obsession with quality to be visible across a more coherent brand and customer experience.",
-        "ko": "1961년 설립된 일본 가족 기업 시그마는 모든 제품을 아이즈 공장에서 만든다. 그 품질에 대한 집착이 더 일관된 브랜드·고객 경험 전반에서 보이길 원했다."
-      },
-      "decisions": [
-        {
-          "en": "The old Greek sigma is dropped; a new geometric sigma uses a circle twice to reference the lens.",
-          "ko": "기존의 그리스 문자 시그마를 버리고, 원을 두 번 써서 렌즈를 떠올리게 하는 새 기하학 시그마를 만들었다."
-        },
-        {
-          "en": "Custom Sigma Sans and Sigma Serif — a semi-serif on the Sans skeleton with serifs from Japanese lettering.",
-          "ko": "전용 서체 Sigma Sans와 Sigma Serif. 세리프 쪽은 Sans 골격에 일본 글씨에서 온 세리프를 단 세미세리프다."
-        },
-        {
-          "en": "Packaging: Japanese craft paper and premium print carry one colour and type system from outer box to manual and warranty, at mass-production scale.",
-          "ko": "패키지: 일본 크라프트지와 고급 인쇄로, 겉상자부터 설명서·보증서까지 같은 컬러·서체 체계를 이어간다. 대량생산 규모에서도 돌아가게 설계했다."
-        },
-        {
-          "en": "Characters “Light” and “Shadow” guide customers through support and repair.",
-          "ko": "‘빛’과 ‘그림자’라는 캐릭터가 고객지원과 수리 과정을 안내한다."
-        }
-      ],
-      "images": [
-        "https://cdn.sanity.io/images/6uvtz1ot/production/876a1117a15d94c395c57d9d2e3930ec722c2fb4-3840x2160.png?w=2000",
-        "https://cdn.sanity.io/images/6uvtz1ot/production/d41106ff9498baafd17869bfce2b543ebb5734d3-2880x2160.png?w=2000",
-        "https://cdn.sanity.io/images/6uvtz1ot/production/39ea05bf221d530dc4c3f509373fc5354701ffb4-1264x948.png",
-        "https://cdn.sanity.io/images/6uvtz1ot/production/628a8e925b13fb5ad2ed0b17681c807ecb192a31-2161x2160.png?w=1600",
-        "https://cdn.sanity.io/images/6uvtz1ot/production/478e70482240bc5a995dcb9a333db5ca5650bd0c-2270x1800.png?w=1600",
-        "https://cdn.sanity.io/images/6uvtz1ot/production/6f2c155a4e0425e5ab0d91f4f8c79a0e2efb2f2f-2528x3137.png?w=1400"
-      ],
-      "embed": true,
-      "lang": "en",
-      "headline": "The art of engineering. Engineering for art.",
-      "headlineLang": "en",
-      "video": {
-        "type": "mp4",
-        "src": "https://stream.mux.com/W301I1JWTDLd5JaypRRTPVRSZLDS00g5PeXbfxTSnpVvM/high.mp4"
-      }
     },
     {
       "id": "pr-tinder",
@@ -1969,61 +2085,6 @@
       }
     },
     {
-      "id": "pentagram-alpha-bank",
-      "studio": "pentagram",
-      "brand": "Alpha Bank",
-      "title": "Alpha Bank",
-      "url": "https://www.pentagram.com/work/alpha-bank",
-      "date": {
-        "published": null,
-        "basis": "Pentagram project page shows no date",
-        "press": []
-      },
-      "sum": {
-        "en": "A symbol from an ancient silver coin is redrawn, and everything — type, icons, signage — grows from it.",
-        "ko": "고대 은화에서 온 심볼을 다시 그리고, 서체·아이콘·사인까지 모두 그 심볼에서 뻗어 나오게 했다."
-      },
-      "context": {
-        "en": "Alpha Bank’s 1972 logo was inspired by the silver stater of Aegina (479–456 BCE) in the bank’s collection. Pentagram redrew the symbol and built a visual language that adapts to different audiences and services while staying human, contemporary and trustworthy. The first expression is the branch in Kolonaki, Athens.",
-        "ko": "알파은행의 1972년 로고는 은행이 소장한 아이기나 은화(기원전 479–456년)에서 왔다. 펜타그램은 이 심볼을 다시 그리고, 다양한 고객과 서비스에 맞춰 변주되면서도 사람 냄새 나고 신뢰감 있는 시각 언어를 만들었다. 첫 적용은 아테네 콜로나키 지점이다."
-      },
-      "decisions": [
-        {
-          "en": "The redrawn symbol keeps the simple central-axis detail of the silver stater.",
-          "ko": "다시 그린 심볼은 은화의 중심축 디테일을 그대로 살렸다."
-        },
-        {
-          "en": "A five-weight custom typeface in Greek and Latin is derived from the symbol.",
-          "ko": "심볼에서 파생한 5가지 굵기의 전용 서체를 그리스어와 라틴 문자로 만들었다."
-        },
-        {
-          "en": "Wordmark, icon suite, signage, floor numbers and patterns all stem from the symbol.",
-          "ko": "워드마크, 아이콘, 사인, 층수 표기, 패턴까지 모두 심볼에서 나온다."
-        },
-        {
-          "en": "The new retail experience launches first in the Kolonaki branch.",
-          "ko": "새 매장 경험은 콜로나키 지점에서 처음 선보였다."
-        }
-      ],
-      "images": [
-        "https://pentagram-production.imgix.net/57d866f8-d76d-4943-9c77-6e9932d6cccc/DL_AlphaBank_01B.jpg?auto=compress%2Cformat&crop=entropy&fit=crop&fm=jpg&h=470&q=80&rect=4%2C0%2C2992%2C1870&w=900&s=d7250449af158d98f8b8fbc2f692a28a",
-        "https://pentagram-production.imgix.net/15a9674d-6cc2-4596-ae42-4c40ebf37845/DL_AlphaBank_06.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C1920%2C1920&w=1500&crop=1&dpr=2&fit=crop&h=1500&s=d72f990b28b740247ce5a029d4f3dc32",
-        "https://pentagram-production.imgix.net/15a9674d-6cc2-4596-ae42-4c40ebf37845/DL_AlphaBank_08.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3000%2C1688&w=1500&crop=1&dpr=2&fit=crop&h=844&s=82808e4c00abf3a6694e307253a8d79e",
-        "https://pentagram-production.imgix.net/15a9674d-6cc2-4596-ae42-4c40ebf37845/DL_AlphaBank_11.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3840%2C2160&w=1500&crop=1&dpr=2&fit=crop&h=844&s=36b847a07f21d1531ca84676e8f7f4c1",
-        "https://pentagram-production.imgix.net/15a9674d-6cc2-4596-ae42-4c40ebf37845/DL_AlphaBank_12.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3840%2C2160&w=1500&crop=1&dpr=2&fit=crop&h=844&s=6a71fc46fbce651df054877ab6530869",
-        "https://pentagram-production.imgix.net/15a9674d-6cc2-4596-ae42-4c40ebf37845/DL_AlphaBank_05.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C1447%2C1091&w=740&dpr=2&s=8a9c54ac055350d702ed2b5721a6f822"
-      ],
-      "embed": false,
-      "lang": "en",
-      "headline": "A new brand identity for one of Greece’s oldest financial institutions.",
-      "headlineLang": "en",
-      "video": {
-        "type": "vimeo",
-        "id": "1245170593",
-        "ratio": 1.9189
-      }
-    },
-    {
       "id": "pentagram-poetry",
       "studio": "pentagram",
       "brand": "Poetry Foundation",
@@ -3097,56 +3158,6 @@
       "lang": "ko",
       "headline": null,
       "headlineLang": null
-    },
-    {
-      "id": "sam-reser",
-      "studio": "samseoul",
-      "brand": "RESER",
-      "title": "RESER",
-      "titleKo": "르세르",
-      "url": "https://samseoul.com/branding/reser",
-      "date": {
-        "published": "2024",
-        "basis": "Date field on SAM SEOUL project page",
-        "press": []
-      },
-      "sum": {
-        "en": "Slow ageing, not anti-ageing: a wordmark that visibly “subtracts” skincare steps.",
-        "ko": "안티에이징이 아니라 슬로우 에이징. 스킨케어 단계를 ‘덜어내는’ 과정을 워드마크로 그렸다."
-      },
-      "context": {
-        "en": "RESER is a skincare brand built on an “Equalizing System” that helps skin recover its own balance — oil and moisture, exfoliation and renewal, glycation and oxidation. Rather than more steps and ingredients, it proposes fewer, lighter steps, and SAM SEOUL carried that philosophy into the brand concept and visual identity.",
-        "ko": "르세르는 유수분, 각질과 재생, 당화와 산화 같은 피부 기전을 다뤄 피부 스스로 균형을 되찾게 하는 ‘이퀄라이징 시스템’을 바탕으로 한 스킨케어 브랜드다. 단계를 늘리기보다 가볍고 간결하게 덜어내는 방식을 제안하고, 샘서울이 이 철학을 브랜드 콘셉트와 비주얼 아이덴티티로 옮겼다."
-      },
-      "decisions": [
-        {
-          "en": "Positioning: healthy slow ageing to sustain today’s skin, not draining anti-ageing to return to the past.",
-          "ko": "포지셔닝: 과거로 돌아가려는 안티에이징이 아니라 오늘의 피부를 지키는 건강한 슬로우 에이징."
-        },
-        {
-          "en": "Brand idea: from heavy to light, from complex to simple.",
-          "ko": "브랜드 아이디어: 무거움에서 가벼움으로, 복잡함에서 간결함으로."
-        },
-        {
-          "en": "The wordmark expresses the act of taking away excess skincare steps.",
-          "ko": "워드마크는 과한 스킨케어 단계를 덜어내는 과정을 표현한다."
-        },
-        {
-          "en": "The visual system shows the skin’s balance and a sustainable cycle.",
-          "ko": "비주얼 시스템은 피부의 올바른 균형과 지속 가능한 순환을 시각화했다."
-        }
-      ],
-      "images": [
-        "https://framerusercontent.com/images/89TWGjLWB1BW9w5RyPsmPj7XuYA.jpg",
-        "https://framerusercontent.com/images/8Yqk8jMROvPR78Ni9Eq76leRuY.jpg",
-        "https://framerusercontent.com/images/Jwollfq7MTWVOgQHMpBexFX34Mc.jpg",
-        "https://framerusercontent.com/images/HVAOx6crLAstckNz6hRkq9ENNCY.jpg",
-        "https://framerusercontent.com/images/30R4ZRN5yAosrj9jlIL6TAJQ.jpg"
-      ],
-      "embed": true,
-      "lang": "ko",
-      "headline": "덜어냄 속에서 선명해지는 변화, 르세르",
-      "headlineLang": "ko"
     },
     {
       "id": "sam-pulmuone",
