@@ -237,6 +237,7 @@ function renderStudios() {
 async function renderCheck() {
   const rows = [];
   N.items.forEach(n => n.sources.forEach(s => rows.push({ n, s })));
+  P.projects.forEach(p => rows.push({ n: { title: { en: 'PROJECT ' + p.id } }, s: { outlet: p.studio, url: p.url, embed: false } }));
   $('#content').innerHTML = `<div class="pcard text"><h1>Embed check</h1><span class="ko">원문을 대시보드 안에 띄울 수 있는지 매체별 확인</span><ul id="chk"></ul></div>`;
   for (const { n, s } of rows) {
     const r = await frameable(s.url, s.embed);
