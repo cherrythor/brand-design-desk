@@ -243,7 +243,12 @@
       "embed": false,
       "lang": "en",
       "headline": "A striking new brand for a pioneering cancer immunotherapy nonprofit.",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "video": {
+        "type": "vimeo",
+        "id": "1248482343",
+        "ratio": 1.775
+      }
     },
     {
       "id": "pentagram-philharmonia",
@@ -293,7 +298,12 @@
       "embed": false,
       "lang": "en",
       "headline": "Brand identity for one of the world’s most recorded orchestras.",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "video": {
+        "type": "vimeo",
+        "id": "1247379725",
+        "ratio": 1.775
+      }
     },
     {
       "id": "koto-nubank",
@@ -354,7 +364,12 @@
       "embed": true,
       "lang": "en",
       "headline": "Effortless banking, everywhere",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "video": {
+        "type": "vimeo",
+        "id": "1238907986",
+        "ratio": 1.775
+      }
     },
     {
       "id": "mother-mlb",
@@ -560,7 +575,11 @@
       "embed": true,
       "lang": "en",
       "headline": "The art of engineering. Engineering for art.",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "video": {
+        "type": "mp4",
+        "src": "https://stream.mux.com/W301I1JWTDLd5JaypRRTPVRSZLDS00g5PeXbfxTSnpVvM/high.mp4"
+      }
     },
     {
       "id": "pr-tinder",
@@ -614,7 +633,11 @@
       "embed": true,
       "lang": "en",
       "headline": "Reigniting the flame of the world’s most popular dating app",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "video": {
+        "type": "mp4",
+        "src": "https://video.gumlet.io/691c9f27d854cacb98e883ba/6abbe81ea5cc0051908a7aef/main.mp4"
+      }
     },
     {
       "id": "pr-fursys",
@@ -813,7 +836,11 @@
       "embed": true,
       "lang": "en",
       "headline": "Rewriting sport’s playbook for billions of athletes",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "video": {
+        "type": "mp4",
+        "src": "https://videos.ctfassets.net/4rnblstkg79m/1NLrEDiKE9KkvlgBnmOAbY/422a5b601062c5312b8af15a920c48e8/DKT_CS_01_Header_Footage_3000x2000_1.mp4"
+      }
     },
     {
       "id": "wo-sandals",
@@ -913,7 +940,11 @@
       "embed": true,
       "lang": "en",
       "headline": "Turning a gaming giant into a global powerhouse",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "video": {
+        "type": "mp4",
+        "src": "https://player.vimeo.com/progressive_redirect/playback/1247944111/rendition/720p/file.mp4%20%28720p%29.mp4?loc=external&signature=4bf2e5b8dcfa5b7645bf8ea22e74b4346a6cdf06d59f47571e7cad38c3f46a35"
+      }
     },
     {
       "id": "saffron-newton",
@@ -959,7 +990,12 @@
       "embed": true,
       "lang": "en",
       "headline": "Not your average consultancy",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "video": {
+        "type": "vimeo",
+        "id": "1161851973",
+        "ratio": 1.7899
+      }
     },
     {
       "id": "mother-ms",
@@ -1059,7 +1095,12 @@
       "embed": true,
       "lang": "en",
       "headline": "The sensory screen: Giving shape, and type, to a transcendent experience",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "video": {
+        "type": "vimeo",
+        "id": "1239866533",
+        "ratio": 1.775
+      }
     },
     {
       "id": "ra-webbys",
@@ -1108,7 +1149,11 @@
       "embed": true,
       "lang": "en",
       "headline": "We made it",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "video": {
+        "type": "mp4",
+        "src": "https://cdn.sanity.io/files/6q3eaif3/production/7c710b7a1d88eba168cd136985e7dfa21712d893.mp4"
+      }
     },
     {
       "id": "ra-cotopaxi",
@@ -1156,7 +1201,11 @@
       "embed": true,
       "lang": "en",
       "headline": "Roll with it",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "video": {
+        "type": "mp4",
+        "src": "https://cdn.sanity.io/files/6q3eaif3/production/b224e887e90e6c21c121564e55b352df2466d5f2.mp4"
+      }
     },
     {
       "id": "cfc-keep-korea-green",
@@ -1206,7 +1255,12 @@
       ],
       "embed": true,
       "lang": "en",
-      "headline": null
+      "headline": null,
+      "video": {
+        "type": "vimeo",
+        "id": "1189940092",
+        "ratio": 1.775
+      }
     },
     {
       "id": "cfc-hanssem",
@@ -1256,7 +1310,12 @@
       ],
       "embed": true,
       "lang": "en",
-      "headline": null
+      "headline": null,
+      "video": {
+        "type": "vimeo",
+        "id": "1211273139",
+        "ratio": 1.775
+      }
     },
     {
       "id": "tn-biblian",
@@ -1513,7 +1572,12 @@
       "embed": true,
       "lang": "en",
       "headline": "ALTA Brand Identity Design",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "video": {
+        "type": "vimeo",
+        "id": "1156796874",
+        "ratio": 1.775
+      }
     },
     {
       "id": "hf-gymboxx",
@@ -1560,7 +1624,12 @@
       "embed": true,
       "lang": "en",
       "headline": "GYMBOXX Brand Identity",
-      "headlineLang": "en"
+      "headlineLang": "en",
+      "video": {
+        "type": "vimeo",
+        "id": "1111943245",
+        "ratio": 1.3667
+      }
     }
   ]
 }

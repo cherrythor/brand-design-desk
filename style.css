@@ -204,3 +204,7 @@ img{display:block;width:100%;height:100%;object-fit:cover;background:var(--tint)
 
 .why-line{font-size:16px;line-height:1.5;margin:10px 0 0}
 .why-line .mute{font-size:13px;margin-right:6px}
+.vid{position:absolute;inset:0;z-index:1;overflow:hidden;opacity:0;transition:opacity .5s ease;pointer-events:none}
+.vid.is-ready{opacity:1}
+.vid video{width:100%;height:100%;object-fit:cover;display:block}
+.vid iframe{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);border:0;max-width:none}

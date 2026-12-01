@@ -112,7 +112,7 @@ function card(p, i, opts = {}) {
   const ratio = opts.big ? (i % 2 ? '16/10' : '3/2') : RATIOS[i % RATIOS.length];
   return {
     href: '#p/' + p.id, big: !!opts.big, cls: (S.read || {})[p.id] ? 'is-read' : '',
-    html: `<div class="m-img" style="aspect-ratio:${ratio}">${badge(st, p)}<img src="${esc(p.images[0])}" alt="" loading="lazy"></div>
+    html: `<div class="m-img" style="aspect-ratio:${ratio}">${badge(st, p)}<img src="${esc(p.images[0])}" alt="" loading="lazy">${vid(p)}</div>
       <div class="m-cap"><span class="m-title">${esc(p.title)}</span>
       ${p.headline ? `<span class="m-desc" lang="${esc(p.headlineLang || 'en')}">${esc(p.headline)}</span>` : `<span class="m-desc">${esc(p.sum.ko)}</span>`}</div>`
   };
@@ -126,7 +126,7 @@ function renderHome() {
   const list = sorted(), hero = list[0];
   const st = byStudio[hero.studio];
   $('#content').innerHTML = `
-  <a class="pcard hero" href="#p/${hero.id}"><div class="hero__img">${badge(st, hero)}<img src="${esc(hero.images[0])}" alt=""></div>
+  <a class="pcard hero" href="#p/${hero.id}"><div class="hero__img">${badge(st, hero)}<img src="${esc(hero.images[0])}" alt="">${vid(hero)}</div>
     <div class="hero__cap"><div><p class="label">Latest confirmed project</p><h2>${esc(hero.title)}</h2><p class="hero__head" lang="${esc(hero.headline ? hero.headlineLang : 'ko')}">${esc(hero.headline || hero.sum.ko)}</p><span class="mute">${esc(dateLine(hero))}</span></div></div></a>
   <p class="sect">Earlier work from followed studios <span class="mute">· ${list.length - 1}</span></p>
   <div class="masonry" id="homeGrid"></div>`;
@@ -159,6 +159,48 @@ function originalBlocked(target, src, why) {
     <div class="actions" style="padding:16px 0 0"><button class="btn btn--dark" data-split="${esc(src.url)}">Open in Split View</button><a class="btn" href="${esc(src.url)}" target="_blank" rel="noopener">Open site</a></div></div>`;
 }
 
+/* ---------- video thumbnails ----------
+   Only projects whose own page leads with a video carry p.video. The cover image stays underneath;
+   the video loads only while the thumbnail is on screen, plays muted on loop, and pauses off screen. */
+const vid = p => p.video ? `<div class="vid" data-kind="${esc(p.video.type)}" data-src="${esc(p.video.type === 'vimeo' ? p.video.id : p.video.src)}" data-ratio="${esc(p.video.ratio || '')}"></div>` : '';
+const noMotion = matchMedia('(prefers-reduced-motion: reduce)').matches || (navigator.connection && navigator.connection.saveData);
+function fitFrame(box) {
+  const f = box.querySelector('iframe'); if (!f) return;
+  const r = +box.dataset.ratio || 16 / 9, W = box.clientWidth, H = box.clientHeight;
+  const w = Math.max(W, H * r), h = Math.max(H, W / r);
+  f.style.width = w + 'px'; f.style.height = h + 'px';
+}
+function startVid(box) {
+  if (box.dataset.on === '1') {
+    const v = box.querySelector('video'); if (v) v.play().catch(() => {});
+    const f = box.querySelector('iframe'); if (f) f.contentWindow.postMessage('{"method":"play"}', '*');
+    return;
+  }
+  box.dataset.on = '1';
+  if (box.dataset.kind === 'mp4') {
+    const v = document.createElement('video');
+    Object.assign(v, { muted: true, loop: true, playsInline: true, autoplay: true, preload: 'auto' });
+    v.setAttribute('muted', ''); v.setAttribute('playsinline', '');
+    v.addEventListener('playing', () => box.classList.add('is-ready'), { once: true });
+    v.src = box.dataset.src; box.appendChild(v); v.play().catch(() => {});
+  } else {
+    const f = document.createElement('iframe');
+    f.src = `https://player.vimeo.com/video/${encodeURIComponent(box.dataset.src)}?background=1&autoplay=1&muted=1&loop=1&dnt=1`;
+    f.allow = 'autoplay; fullscreen; picture-in-picture'; f.tabIndex = -1; f.title = '';
+    f.addEventListener('load', () => setTimeout(() => box.classList.add('is-ready'), 900), { once: true });
+    box.appendChild(f); fitFrame(box);
+  }
+}
+function stopVid(box) {
+  if (box.dataset.on !== '1') return;
+  const v = box.querySelector('video'); if (v) v.pause();
+  const f = box.querySelector('iframe'); if (f && f.contentWindow) f.contentWindow.postMessage('{"method":"pause"}', '*');
+}
+const vidIO = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? startVid(e.target) : stopVid(e.target)), { threshold: 0.35 }) : null;
+function watchVids(root = document) { if (noMotion || !vidIO) return; root.querySelectorAll('.vid:not([data-w])').forEach(b => { b.dataset.w = '1'; vidIO.observe(b); }); }
+new MutationObserver(() => watchVids()).observe(document.body, { childList: true, subtree: true });
+window.addEventListener('resize', () => document.querySelectorAll('.vid[data-on="1"]').forEach(fitFrame));
+
 /* ---------- project detail ---------- */
 async function markRead(id) { S.read = { ...(S.read || {}), [id]: Date.now() }; await store.set({ read: S.read }); }
 async function renderProject(id) {
@@ -166,7 +208,7 @@ async function renderProject(id) {
   const st = byStudio[p.studio];
   const press = p.date.press.map(x => `<a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.outlet)}${x.date ? ' · ' + fmt(x.date) : ''}</a>`).join('');
   $('#content').innerHTML = `<div class="stack">
-    <div class="pcard"><div class="hero__img">${badge(st)}<img src="${esc(p.images[0])}" alt=""></div></div>
+    <div class="pcard"><div class="hero__img">${badge(st, p)}<img src="${esc(p.images[0])}" alt="">${vid(p)}</div></div>
     <div class="pcard"><div class="text"><p class="label">요약 · Summary <span class="mute">— written for this dashboard</span></p>
       <h1>${esc(p.title)}</h1>${p.titleKo ? `<span class="ko ko--title">${esc(p.titleKo)}</span>` : '<span class="spacer"></span>'}
       <div class="lead-wrap">${bi(p.sum)}</div></div>
