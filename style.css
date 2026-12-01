@@ -217,3 +217,27 @@ img{display:block;width:100%;height:100%;object-fit:cover;background:var(--tint)
 .framedone{display:none;position:absolute;top:12px;right:12px;height:32px;padding:0 14px;border-radius:32px;border:0;background:#000;color:#fff;font-size:12px;cursor:pointer}
 .framewrap.is-live .frameshield{display:none}
 .framewrap.is-live .framedone{display:inline-flex;align-items:center}
+
+/* Brand New shortcut */
+.nav__row{gap:6px}
+.pill--bn{gap:8px;background:var(--tint)}
+.pill--bn img{width:16px;height:16px;border-radius:3px}
+/* daily brief */
+.card--brief{background:#141414;color:#fff;min-height:0;display:block}
+.card--brief:hover{background:#141414}
+.brief__label{font-size:12px;color:rgba(255,255,255,.55);margin:0 0 10px}
+.brief__label span{color:rgba(255,255,255,.35)}
+.brief__k{font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:rgba(255,255,255,.45);margin:10px 0 2px}
+.brief__t{font-size:14px;line-height:1.5;margin:0;color:rgba(255,255,255,.92)}
+.brief a,.brief__btn{color:#fff;text-decoration:underline;text-underline-offset:2px;background:none;border:0;padding:0;font:inherit;cursor:pointer}
+.brief__links{color:rgba(255,255,255,.6);font-size:13px}
+/* news categories */
+.newscats{display:flex;gap:6px;overflow-x:auto;padding:2px 0 4px;scrollbar-width:none}
+.newscats::-webkit-scrollbar{display:none}
+.chip{flex:none;height:30px;padding:0 12px;border-radius:30px;border:0;background:var(--card);font:inherit;font-size:12px;cursor:pointer;color:var(--ink)}
+.chip span{color:var(--mute)}
+.chip.is-on{background:#000;color:#fff}
+.chip.is-on span{color:rgba(255,255,255,.6)}
+.card__meta b{font-weight:500;color:var(--ink)}
+.lens{display:block;font-size:11px;color:var(--mute);margin-top:4px}
+.nav__left{display:flex;gap:6px;align-items:center}

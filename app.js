@@ -52,16 +52,33 @@ function alertCount() {
   return unread + P.projects.filter(isNew).length;
 }
 let moreNews = false;
+const PRIORITY = ['koto', 'portorocha', 'sdl', 'wolffolins', 'pentagram'];
+let newsCat = 'all';
+const catName = id => ((N.categories || []).find(c => c.id === id) || {}).name || '';
 function renderNav(activeId) {
-  const items = N.items;
+  const all = N.items;
+  const items = newsCat === 'all' ? all : all.filter(it => it.category === newsCat);
   const n = alertCount();
   let h = `<div class="card card--info"><div class="info__text"><div>Design news</div><div class="mute">Sources checked ${fmt(N.checked)}</div></div>
     <button class="pill pill--white" id="alertsBtn" type="button">Alerts <span class="mute">${n}</span></button></div>`;
+  const b = N.brief;
+  if (b) {
+    const link = id => { const it = all.find(x => x.id === id); return it ? `<a href="#n/${it.id}">${esc(it.brand || (it.headline || it.title.en).split(/[ ’']/)[0])}</a>` : ''; };
+    const prio = P.projects.filter(p => PRIORITY.includes(p.studio) && isRecent(p)).length;
+    h += `<div class="card card--brief"><div class="brief">
+      <p class="brief__label">Today’s brief · ${fmt(b.date)} <span>· written for this dashboard</span></p>
+      <p class="brief__k">Signal</p><p class="brief__t">${esc(b.signal.ko)}${(b.signalLinks || []).length ? ` <span class="brief__links">${b.signalLinks.map(link).filter(Boolean).join(' · ')}</span>` : ''}</p>
+      ${b.watch ? `<p class="brief__k">Watch</p><p class="brief__t">${esc(b.watch.ko)}${b.watchLink ? ` <a class="brief__more" href="${esc(b.watchLink)}">→</a>` : ''}</p>` : ''}
+      <p class="brief__k">Projects</p><p class="brief__t">${prio ? `Koto · PORTO ROCHA · SDL · Wolff Olins · Pentagram 새 작업 <button type="button" class="brief__btn" data-allnew>${prio}개</button>` : '우선 에이전시 5곳의 최근 30일 새 작업 없음'}</p>
+    </div></div>`;
+  }
+  const cats = (N.categories || []).filter(c => all.some(it => it.category === c.id));
+  if (cats.length) h += `<div class="newscats">${[{ id: 'all', name: 'All' }, ...cats].map(c => `<button type="button" class="chip${newsCat === c.id ? ' is-on' : ''}" data-ncat="${c.id}">${esc(c.name)}${c.id === 'all' ? '' : ` <span>${all.filter(it => it.category === c.id).length}</span>`}</button>`).join('')}</div>`;
   items.forEach((it, i) => {
     const read = (S.readNews || {})[it.id];
     h += `<a class="card${read ? ' is-read' : ''}${it.id === activeId ? ' is-active' : ''}${i >= 4 && !moreNews ? ' m-hide' : ''}" href="#n/${it.id}">
       <div class="card__img"><img src="${esc(it.thumb)}" alt="" loading="lazy"></div>
-      <div class="card__body"><div class="card__meta">${esc(it.sources.map(s => s.outlet).join(' · '))} · ${fmt(it.date)}</div><div class="card__title" lang="${esc(it.headlineLang || 'en')}">${esc(it.headline || it.title.en)}</div><span class="ko why">${esc(it.why || it.title.ko)}</span></div>
+      <div class="card__body"><div class="card__meta">${it.category ? `<b>${esc(catName(it.category))}</b> · ` : ''}${esc(it.sources.map(s => s.outlet).join(' · '))} · ${fmt(it.date)}</div><div class="card__title" lang="${esc(it.headlineLang || 'en')}">${esc(it.headline || it.title.en)}</div><span class="ko why">${esc(it.why || it.title.ko)}</span>${(it.lens || []).length ? `<span class="lens">${it.lens.map(esc).join(' · ')}</span>` : ''}</div>
       ${read ? '' : '<span class="dot" title="Unread"></span>'}</a>`;
   });
   if (!moreNews && items.length > 4) h += `<button class="card card--more" id="moreNews" type="button">More news · ${items.length - 4}</button>`;
@@ -309,7 +326,7 @@ function renderStudios() {
   const counts = {}; P.projects.forEach(p => counts[p.studio] = (counts[p.studio] || 0) + 1);
   $('#studioList').innerHTML = P.studios.map(s => `<div class="srow"><div><a href="${esc(s.work)}" target="_blank" rel="noopener">${esc(s.name)}</a> <span class="mute">· ${counts[s.id] || 0} in view</span>${s.note ? `<span class="ko">${esc(s.note)}</span>` : ''}</div>
     <button class="switch" role="switch" aria-checked="${(S.alerts || {})[s.id] !== false}" data-studio="${s.id}" aria-label="Alerts for ${esc(s.name)}"></button></div>`).join('');
-  $('#sourceNote').innerHTML = `Brand New subscriber feed: <b>not connected</b>. Subscriber-only reviews are linked but not summarised.<span class="ko">Brand New 구독 피드: 연결 안 됨. 구독자 전용 리뷰는 링크만 걸고 요약하지 않아요.</span>`;
+  $('#sourceNote').innerHTML = `Brand New is a shortcut only — it opens with your own subscriber login and is never summarised here.`;
 }
 
 /* ---------- embed check (#check) ---------- */
@@ -357,6 +374,8 @@ document.addEventListener('click', async e => {
   }
   if (e.target.closest('#alertsBtn')) { renderStudios(); $('#sheet').hidden = false; return; }
   if (e.target.closest('#moreNews')) { moreNews = true; renderNav(); return; }
+  if (e.target.closest('[data-allnew]')) { filter = 'new'; if (location.hash === '#all') renderAll(); else location.hash = '#all'; return; }
+  const nc = e.target.closest('[data-ncat]'); if (nc) { newsCat = nc.dataset.ncat; moreNews = false; renderNav((location.hash.match(/^#n\/(.+)/) || [])[1]); return; }
   if (e.target.closest('.sheet .srow[href]')) { $('#sheet').hidden = true; }
   const f = e.target.closest('[data-f]'); if (f) { filter = f.dataset.f; renderAll(); return; }
   const sw = e.target.closest('[data-studio]');
