@@ -164,7 +164,7 @@ async function frameable(url, fallback) {
 function originalFrame(target, src, open = false) {
   const [en] = LANG[src.lang || 'en'];
   target.innerHTML = `<div class="pcard orig${open ? ' is-open' : ''}"><div class="framebar"><span><b>Original</b> · ${esc(src.outlet)} · ${en}</span>
-    <span class="row"><button class="btn btn--icon" data-toggle-orig aria-label="Show or hide the original">${open ? '−' : '+'}</button><a class="btn btn--dark" href="${esc(src.url)}" target="_blank" rel="noopener">Open site</a></span></div>
+    <span class="row"><button class="btn btn--icon" data-toggle-orig aria-label="Show or hide the original">${open ? '−' : '+'}</button></span></div>
     <div class="framewrap" data-src="${esc(src.url)}" data-lang="${esc(src.lang || 'en')}"></div></div>`;
   if (open) mountFrame(target.querySelector('.framewrap'));
 }
@@ -176,7 +176,7 @@ function mountFrame(w) {
 function originalBlocked(target, src, why) {
   const [en, ko] = LANG[src.lang || 'en'];
   target.innerHTML = `<div class="pcard text orig--blocked"><h3>Original — ${esc(src.outlet)} · ${en}</h3>
-    <p class="k-main">이 사이트는 다른 페이지 안에 원문을 띄우는 것을 막아 두었어요. 위 요약을 보거나 분할 뷰로 원문을 여세요.</p>
+    <p class="k-main">이 사이트는 다른 페이지 안에 원문을 띄우는 것을 막아 두었어요. 위 요약을 보거나 새 탭에서 원문을 여세요.</p>
     <p class="e-sub">This site doesn’t allow its pages to be shown inside another page (${esc(why)}). Read the summary above, or open the original in a new tab.</p>
     <div class="actions" style="padding:16px 0 0"><a class="btn btn--dark" href="${esc(src.url)}" target="_blank" rel="noopener">Open site</a></div></div>`;
 }
@@ -273,25 +273,23 @@ async function renderNews(id) {
     </div>
     <div class="figs">${n.images.slice(1).map(s => `<div class="pcard"><img src="${esc(s)}" alt="" loading="lazy"></div>`).join('')}</div>
     <div class="pcard"><div class="text" style="padding-bottom:8px"><h3>Original sources</h3></div>
-      ${n.sources.map((s, i) => `<div class="src" data-i="${i}"><div>${esc(s.outlet)}${s.date ? ' · ' + fmt(s.date) : ''} <span class="mute">· ${LANG[s.lang || 'en'][0]}</span>${n.outletSummary && n.outletSummary.outlet === s.outlet ? `<span class="src__dek" lang="${esc(s.lang || 'en')}">“${esc(n.outletSummary.text)}”</span>` : ''}</div>
-      <div class="row" style="display:flex;gap:8px;flex-shrink:0"><a class="btn btn--dark" href="${esc(s.url)}" target="_blank" rel="noopener">Open site</a></div></div>`).join('')}
+      ${n.sources.map((s, i) => `<div class="srcitem orig" data-i="${i}"><div class="src"><div>${esc(s.outlet)}${s.date ? ' · ' + fmt(s.date) : ''} <span class="mute">· ${LANG[s.lang || 'en'][0]}</span>${n.outletSummary && n.outletSummary.outlet === s.outlet ? `<span class="src__dek" lang="${esc(s.lang || 'en')}">“${esc(n.outletSummary.text)}”</span>` : ''}</div>
+      <div class="row" style="display:flex;gap:8px;flex-shrink:0"><a class="btn btn--dark" href="${esc(s.url)}" target="_blank" rel="noopener">Open site</a></div></div>
+      <div class="framewrap" data-src="${esc(s.url)}" data-lang="${esc(s.lang || 'en')}"></div></div>`).join('')}
     </div>
-    <div id="embed"></div>
   </div>`;
   window.scrollTo(0, 0);
-  let embedded = false;
+  // Each source row gets a + / − that opens the original right underneath it, when the site allows embedding.
   for (const [i, s] of n.sources.entries()) {
-    const row = document.querySelector(`.src[data-i="${i}"]`);
+    const item = document.querySelector(`.srcitem[data-i="${i}"]`);
     const r = await frameable(s.url, s.embed);
-    if (!row || !row.isConnected) return;
+    if (!item || !item.isConnected) return;
     if (r && r.ok && !s.subscriber) {
-      const b = document.createElement('button'); b.className = 'btn'; b.textContent = 'Show below';
-      b.onclick = () => { originalFrame($('#embed'), s, true); $('#embed').scrollIntoView({ behavior: 'smooth', block: 'start' }); };
-      row.querySelector('.row').prepend(b);
-      if (!embedded) { originalFrame($('#embed'), s); embedded = true; }
+      const b = document.createElement('button'); b.className = 'btn btn--icon'; b.dataset.toggleOrig = ''; b.textContent = '+';
+      b.setAttribute('aria-label', 'Show or hide the original here');
+      item.querySelector('.row').prepend(b);
     }
   }
-  if (!embedded) originalBlocked($('#embed'), n.sources[0], 'embedding blocked');
 }
 
 /* ---------- all projects (masonry) ---------- */

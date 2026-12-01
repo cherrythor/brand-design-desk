@@ -280,3 +280,4 @@ body.en-off .text .e-sub{display:none}
 .src__dek{display:block;color:var(--mute);font-size:13px;margin-top:4px;max-width:46em}
 body.en-off .text ul{gap:14px}
 @media (max-width:760px){.text h1.h1--long{font-size:21px}}
+.srcitem.is-open .framewrap{border-top:1px solid rgba(0,0,0,.06)}
