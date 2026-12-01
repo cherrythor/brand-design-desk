@@ -284,7 +284,7 @@ function renderAll() {
     const st = byStudio[p.studio];
     if (filter === 'global' && st.region !== 'global') return false;
     if (filter === 'asia' && st.region !== 'asia') return false;
-    if (filter === 'new' && !isNew(p)) return false;
+    if (filter === 'new' && !isRecent(p)) return false;
     return !q || (p.title + ' ' + p.brand + ' ' + st.name + ' ' + (p.titleKo || '') + ' ' + p.sum.en + ' ' + p.sum.ko).toLowerCase().includes(q);
   });
   const box = $('#masonry');
