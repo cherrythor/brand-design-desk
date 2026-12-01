@@ -286,3 +286,5 @@ body.en-off .text ul{gap:14px}
 .labelrow__r{display:inline-flex;align-items:center;gap:8px;flex:none}
 .catpill{border:0;font:inherit;font-size:11px;height:28px;padding:0 12px;border-radius:28px;color:var(--ink);cursor:pointer}
 .cattag{display:inline-block;font-weight:400;font-size:11px;line-height:18px;padding:0 7px;border-radius:18px;margin-right:4px;color:var(--ink)}
+.why-line .mute{display:block;margin:0 0 4px;font-size:12px}
+.why-line p{font-weight:600;margin:0}

@@ -1,11 +1,11 @@
 {
   "manifest_version": 3,
-  "name": "Brand Design Desk",
-  "version": "0.3.3",
-  "description": "Opens the Brand Design Desk dashboard and gives it one-click Chrome Split View.",
+  "name": "LMNT Design Desk",
+  "version": "0.4.0",
+  "description": "Opens the LMNT Design Desk dashboard and checks which original pages can be shown inside it.",
   "minimum_chrome_version": "155",
   "action": {
-    "default_title": "Open Brand Design Desk",
+    "default_title": "Open LMNT Design Desk",
     "default_icon": {
       "16": "icons/icon16.png",
       "32": "icons/icon32.png"

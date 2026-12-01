@@ -1,7 +1,7 @@
 {
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-// The page runs on GitHub Pages. The "Brand Design Desk" Chrome extension injects a small bridge
+// The page runs on GitHub Pages. The "LMNT Design Desk" Chrome extension injects a small bridge
 // (extension/bridge.js) that marks <html data-desk-ext> and relays embed-check requests.
 const hasExt = () => document.documentElement.dataset.deskExt === '1';
 const EXT = false; // storage lives in this browser's localStorage
@@ -161,26 +161,11 @@ async function frameable(url, fallback) {
   return { ok: !!fallback, why: fallback ? 'checked 2026-12-01' : 'blocks embedding (checked 2026-12-01)' };
 }
 // The original page itself, live, in its own language. Nothing from it is copied into this site.
-// Collapsed by default: "+" loads and opens it, "−" folds it away. A transparent shield sits over the
-// page until it is clicked, so scrolling the dashboard never gets caught inside the embedded site.
-function originalFrame(target, src, open = false) {
-  const [en] = LANG[src.lang || 'en'];
-  target.innerHTML = `<div class="pcard orig${open ? ' is-open' : ''}"><div class="framebar"><span><b>Original</b> · ${esc(src.outlet)} · ${en}</span>
-    <span class="row"><button class="btn btn--icon" data-toggle-orig aria-label="Show or hide the original">${open ? '−' : '+'}</button></span></div>
-    <div class="framewrap" data-src="${esc(src.url)}" data-lang="${esc(src.lang || 'en')}"></div></div>`;
-  if (open) mountFrame(target.querySelector('.framewrap'));
-}
+// A shield sits over the page until it is clicked, so scrolling the dashboard never gets caught inside it.
 function mountFrame(w) {
   if (w.querySelector('iframe')) return;
   w.innerHTML = `<iframe class="frame" src="${esc(w.dataset.src)}" referrerpolicy="no-referrer" lang="${esc(w.dataset.lang)}"></iframe><button class="frameshield" type="button"><span>Click to scroll the original</span></button><button class="framedone" type="button">Done</button>`;
   w.addEventListener('mouseleave', () => w.classList.remove('is-live'));
-}
-function originalBlocked(target, src, why) {
-  const [en, ko] = LANG[src.lang || 'en'];
-  target.innerHTML = `<div class="pcard text orig--blocked"><h3>Original — ${esc(src.outlet)} · ${en}</h3>
-    <p class="k-main">이 사이트는 다른 페이지 안에 원문을 띄우는 것을 막아 두었어요. 위 요약을 보거나 새 탭에서 원문을 여세요.</p>
-    <p class="e-sub">This site doesn’t allow its pages to be shown inside another page (${esc(why)}). Read the summary above, or open the original in a new tab.</p>
-    <div class="actions" style="padding:16px 0 0"><a class="btn btn--dark" href="${esc(src.url)}" target="_blank" rel="noopener">Open site</a></div></div>`;
 }
 
 /* ---------- video thumbnails ----------
@@ -225,12 +210,33 @@ function watchVids(root = document) { if (noMotion || !vidIO) return; root.query
 new MutationObserver(() => watchVids()).observe(document.body, { childList: true, subtree: true });
 window.addEventListener('resize', () => document.querySelectorAll('.vid[data-on="1"]').forEach(fitFrame));
 
+/* ---------- original sources (shared by project and news pages) ----------
+   One row per source: "+" opens the original right underneath (only when the site allows embedding),
+   "Open site" always opens it in a new tab. */
+const sourcesCard = list => `<div class="pcard"><div class="text" style="padding-bottom:8px"><h3>Original sources</h3></div>
+  ${list.map((s, i) => `<div class="srcitem orig" data-i="${i}"><div class="src"><div>${esc(s.outlet)}${s.note ? ` <span class="mute">· ${esc(s.note)}</span>` : ''}${s.date ? ' · ' + fmt(s.date) : ''} <span class="mute">· ${LANG[s.lang || 'en'][0]}</span>${s.dek ? `<span class="src__dek" lang="${esc(s.lang || 'en')}">“${esc(s.dek)}”</span>` : ''}</div>
+    <div class="row" style="display:flex;gap:8px;flex-shrink:0"><a class="btn btn--dark" href="${esc(s.url)}" target="_blank" rel="noopener">Open site</a></div></div>
+    <div class="framewrap" data-src="${esc(s.url)}" data-lang="${esc(s.lang || 'en')}"></div></div>`).join('')}</div>`;
+async function wireSources(list) {
+  for (const [i, s] of list.entries()) {
+    const r = await frameable(s.url, s.embed);
+    const item = document.querySelector(`.srcitem[data-i="${i}"]`);
+    if (!item || !item.isConnected) return;
+    if (r && r.ok && !s.subscriber) {
+      const b = document.createElement('button'); b.className = 'btn btn--icon'; b.dataset.toggleOrig = ''; b.textContent = '+';
+      b.setAttribute('aria-label', 'Show or hide the original here');
+      item.querySelector('.row').prepend(b);
+    }
+  }
+}
+
 /* ---------- project detail ---------- */
 async function markRead(id) { S.read = { ...(S.read || {}), [id]: Date.now() }; await store.set({ read: S.read }); }
 async function renderProject(id) {
   const p = P.projects.find(x => x.id === id); if (!p) return renderHome();
   const st = byStudio[p.studio];
-  const press = p.date.press.map(x => `<a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.outlet)}${x.date ? ' · ' + fmt(x.date) : ''}</a>`).join('');
+  const srcs = [{ outlet: p.source === 'press' ? ((p.date.press[p.date.press.length - 1] || {}).outlet || 'Source') : st.name, note: p.source === 'press' ? '' : 'Studio page', url: p.url, lang: p.lang, embed: p.embed },
+    ...p.date.press.filter(x => x.url && x.url !== p.url).map(x => ({ outlet: x.outlet, date: x.date, url: x.url, lang: x.lang || (/design\.co\.kr|brandb|samseoul|plus-ex/.test(x.url) ? 'ko' : 'en'), embed: false }))];
   $('#content').innerHTML = `<div class="stack">
     <div class="pcard"><div class="hero__img">${badge(st, p)}<img src="${esc(p.images[0])}" alt="">${vid(p)}</div></div>
     <div class="pcard"><div class="text"><div class="labelrow"><p class="label">Summary</p>${langTog()}</div>
@@ -238,20 +244,16 @@ async function renderProject(id) {
       <div class="lead-wrap">${bi(p.sum)}</div></div>
       <div class="meta"><div><span>Brand</span>${esc(p.brand)}</div><div><span>Studio</span>${esc(st.name)}</div>
       <div><span>Published</span>${p.date.published ? fmt(p.date.published) : 'Not confirmed'}<span class="ko">${esc(p.date.basis)}</span></div>
-      <div><span>Reported</span>${p.date.press.length ? p.date.press.map(x => `${esc(x.outlet)} ${x.date ? fmt(x.date) : ''}`).join('<br>') : '—'}</div></div>
-      <div class="actions"><a class="btn btn--dark" href="${esc(p.url)}" target="_blank" rel="noopener">Open site</a>${press}</div></div>
+      <div><span>Reported</span>${p.date.press.length ? p.date.press.map(x => `${esc(x.outlet)} ${x.date ? fmt(x.date) : ''}`).join('<br>') : '—'}</div></div></div>
     <div class="two">
       <div class="pcard text"><h3>Background</h3>${bi(p.context)}</div>
       <div class="pcard text"><h3>Design decisions</h3><ul>${p.decisions.map(biLi).join('')}</ul></div>
     </div>
     <div class="figs">${p.images.slice(1).map((s, i) => `<div class="pcard${i % 3 === 2 ? ' wide' : ''}"><img src="${esc(s)}" alt="" loading="lazy"></div>`).join('')}</div>
-    <div id="orig"></div>
+    ${sourcesCard(srcs)}
   </div>`;
   markRead(p.id);
-  const src = { outlet: p.source === 'press' ? (p.date.press[p.date.press.length - 1] || {}).outlet || 'Source' : st.name, url: p.url, lang: p.lang };
-  const r = await frameable(p.url, p.embed);
-  const box = $('#orig'); if (!box) return;
-  r && r.ok ? originalFrame(box, src) : originalBlocked(box, src, r ? r.why : 'unknown');
+  wireSources(srcs);
 }
 
 /* ---------- news detail ---------- */
@@ -264,7 +266,7 @@ async function renderNews(id) {
     <div class="pcard"><div class="hero__img"><img src="${esc(n.images[0])}" alt=""></div></div>
     <div class="pcard"><div class="text">
       <div class="labelrow"><p class="label">${esc(n.sources.map(s => s.outlet).join(' · '))} · ${fmt(n.date)}</p><span class="labelrow__r">${catPill(n.category)}${langTog()}</span></div>
-      <h1 lang="${esc(n.headlineLang || 'en')}"${h1cls(n.headline || n.title.en)}>${esc(n.headline || n.title.en)}</h1>${n.why ? `<p class="why-line"><span class="mute">Why it matters</span> ${esc(n.why)}</p>` : `<span class="ko ko--title">${esc(n.title.ko)}</span>`}
+      <h1 lang="${esc(n.headlineLang || 'en')}"${h1cls(n.headline || n.title.en)}>${esc(n.headline || n.title.en)}</h1>${n.why ? `<div class="why-line"><span class="mute">Why it matters</span><p>${esc(n.why)}</p></div>` : `<span class="ko ko--title">${esc(n.title.ko)}</span>`}
       <h3 class="h3--gap">What happened</h3>${bi(n.happened)}
     </div></div>
     <div class="two">
@@ -274,24 +276,10 @@ async function renderNews(id) {
       ${rel ? `<p style="margin-top:20px"><a class="btn" href="#p/${rel.id}">Studio project: ${esc(rel.title)} · ${esc(byStudio[rel.studio].name)}</a></p>` : ''}</div>
     </div>
     <div class="figs">${n.images.slice(1).map(s => `<div class="pcard"><img src="${esc(s)}" alt="" loading="lazy"></div>`).join('')}</div>
-    <div class="pcard"><div class="text" style="padding-bottom:8px"><h3>Original sources</h3></div>
-      ${n.sources.map((s, i) => `<div class="srcitem orig" data-i="${i}"><div class="src"><div>${esc(s.outlet)}${s.date ? ' · ' + fmt(s.date) : ''} <span class="mute">· ${LANG[s.lang || 'en'][0]}</span>${n.outletSummary && n.outletSummary.outlet === s.outlet ? `<span class="src__dek" lang="${esc(s.lang || 'en')}">“${esc(n.outletSummary.text)}”</span>` : ''}</div>
-      <div class="row" style="display:flex;gap:8px;flex-shrink:0"><a class="btn btn--dark" href="${esc(s.url)}" target="_blank" rel="noopener">Open site</a></div></div>
-      <div class="framewrap" data-src="${esc(s.url)}" data-lang="${esc(s.lang || 'en')}"></div></div>`).join('')}
-    </div>
+    ${sourcesCard(n.sources.map(x => ({ ...x, dek: n.outletSummary && n.outletSummary.outlet === x.outlet ? n.outletSummary.text : '' })))}
   </div>`;
   window.scrollTo(0, 0);
-  // Each source row gets a + / − that opens the original right underneath it, when the site allows embedding.
-  for (const [i, s] of n.sources.entries()) {
-    const item = document.querySelector(`.srcitem[data-i="${i}"]`);
-    const r = await frameable(s.url, s.embed);
-    if (!item || !item.isConnected) return;
-    if (r && r.ok && !s.subscriber) {
-      const b = document.createElement('button'); b.className = 'btn btn--icon'; b.dataset.toggleOrig = ''; b.textContent = '+';
-      b.setAttribute('aria-label', 'Show or hide the original here');
-      item.querySelector('.row').prepend(b);
-    }
-  }
+  wireSources(n.sources);
 }
 
 /* ---------- all projects (masonry) ---------- */

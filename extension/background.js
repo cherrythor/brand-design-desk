@@ -1,8 +1,6 @@
-// Brand Design Desk — service worker
+// LMNT Design Desk — service worker
 // 1) Toolbar click opens (or focuses) the dashboard tab.
-// 2) "split": opens a URL in Chrome's native Split View next to the dashboard,
-//    reusing the existing right-hand tab when the dashboard is already split.
-// 3) "frameable": reads a page's response headers to tell whether it allows embedding.
+// 2) "frameable": reads a page's response headers to tell whether it allows embedding.
 
 const DASH = 'https://cherrythor.github.io/brand-design-desk/';
 
@@ -11,23 +9,6 @@ chrome.action.onClicked.addListener(async () => {
   if (t) { await chrome.tabs.update(t.id, { active: true }); await chrome.windows.update(t.windowId, { focused: true }); }
   else { await chrome.tabs.create({ url: DASH }); }
 });
-
-async function openSplit(dashTabId, url) {
-  const dash = await chrome.tabs.get(dashTabId);
-  const sid = dash.splitViewId;
-  if (typeof sid === 'number' && sid !== -1) {
-    const tabs = await chrome.tabs.query({ windowId: dash.windowId });
-    const partner = tabs.find(t => t.splitViewId === sid && t.id !== dash.id);
-    if (partner) { await chrome.tabs.update(partner.id, { url }); return { mode: 'reused', tabId: partner.id }; }
-  }
-  try {
-    const t = await chrome.tabs.create({ url, splitWithTabId: dash.id });
-    return { mode: 'split', tabId: t.id };
-  } catch (e) {
-    const t = await chrome.tabs.create({ url, index: dash.index + 1, windowId: dash.windowId });
-    return { mode: 'fallback', tabId: t.id, error: String(e && e.message || e) };
-  }
-}
 
 async function frameable(url) {
   const key = 'frame:' + url;
@@ -53,6 +34,5 @@ async function frameable(url) {
 }
 
 chrome.runtime.onMessage.addListener((msg, sender, reply) => {
-  if (msg.type === 'split') { openSplit(sender.tab.id, msg.url).then(reply, e => reply({ mode: 'error', error: String(e) })); return true; }
   if (msg.type === 'frameable') { frameable(msg.url).then(reply); return true; }
 });
