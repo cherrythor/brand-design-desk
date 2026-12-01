@@ -52,7 +52,7 @@ function renderNav(activeId) {
       ${read ? '' : '<span class="dot" title="Unread"></span>'}</a>`;
   }
   $('#newsCards').innerHTML = h;
-  $('#navFoot').innerHTML = `Content checked ${fmt(P.checked)}. This is a fixed snapshot — daily refresh is not set up yet.<span class="ko">콘텐츠 확인일 ${esc(P.checked)}. 고정 스냅샷이며, 매일 자동 갱신은 아직 설정되지 않았어요.</span>`;
+  $('#navFoot').innerHTML = `Content checked ${fmt(P.checked)}. Updated once a day around 09:00 KST by a scheduled task; between runs this is a snapshot.<span class="ko">콘텐츠 확인일 ${esc(P.checked)}. 매일 오전 9시 전후 예약 작업이 갱신하고, 그 사이에는 고정된 상태예요.</span>`;
 }
 
 /* ---------- home ---------- */
