@@ -2,7 +2,7 @@
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // The page runs on GitHub Pages. The "Brand Design Desk" Chrome extension injects a small bridge
-// (extension/bridge.js) that marks <html data-desk-ext> and relays split-view / embed-check requests.
+// (extension/bridge.js) that marks <html data-desk-ext> and relays embed-check requests.
 const hasExt = () => document.documentElement.dataset.deskExt === '1';
 const EXT = false; // storage lives in this browser's localStorage
 let reqId = 0; const pending = {};
@@ -161,7 +161,7 @@ async function frameable(url, fallback) {
 function originalFrame(target, src, open = false) {
   const [en] = LANG[src.lang || 'en'];
   target.innerHTML = `<div class="pcard orig${open ? ' is-open' : ''}"><div class="framebar"><span><b>Original</b> · ${esc(src.outlet)} · ${en}</span>
-    <span class="row"><button class="btn btn--icon" data-toggle-orig aria-label="Show or hide the original">${open ? '−' : '+'}</button><a class="btn" href="${esc(src.url)}" target="_blank" rel="noopener">Open site</a><button class="btn btn--dark" data-split="${esc(src.url)}">Open in Split View</button></span></div>
+    <span class="row"><button class="btn btn--icon" data-toggle-orig aria-label="Show or hide the original">${open ? '−' : '+'}</button><a class="btn btn--dark" href="${esc(src.url)}" target="_blank" rel="noopener">Open site</a></span></div>
     <div class="framewrap" data-src="${esc(src.url)}" data-lang="${esc(src.lang || 'en')}"></div></div>`;
   if (open) mountFrame(target.querySelector('.framewrap'));
 }
@@ -174,8 +174,8 @@ function originalBlocked(target, src, why) {
   const [en, ko] = LANG[src.lang || 'en'];
   target.innerHTML = `<div class="pcard text orig--blocked"><h3>Original — ${esc(src.outlet)} · ${en}</h3>
     <p class="k-main">이 사이트는 다른 페이지 안에 원문을 띄우는 것을 막아 두었어요. 위 요약을 보거나 분할 뷰로 원문을 여세요.</p>
-    <p class="e-sub">This site doesn’t allow its pages to be shown inside another page (${esc(why)}). Read the summary above, or open the original in Split View.</p>
-    <div class="actions" style="padding:16px 0 0"><button class="btn btn--dark" data-split="${esc(src.url)}">Open in Split View</button><a class="btn" href="${esc(src.url)}" target="_blank" rel="noopener">Open site</a></div></div>`;
+    <p class="e-sub">This site doesn’t allow its pages to be shown inside another page (${esc(why)}). Read the summary above, or open the original in a new tab.</p>
+    <div class="actions" style="padding:16px 0 0"><a class="btn btn--dark" href="${esc(src.url)}" target="_blank" rel="noopener">Open site</a></div></div>`;
 }
 
 /* ---------- video thumbnails ----------
@@ -234,7 +234,7 @@ async function renderProject(id) {
       <div class="meta"><div><span>Brand</span>${esc(p.brand)}</div><div><span>Studio</span>${esc(st.name)}</div>
       <div><span>Published</span>${p.date.published ? fmt(p.date.published) : 'Not confirmed'}<span class="ko">${esc(p.date.basis)}</span></div>
       <div><span>Reported</span>${p.date.press.length ? p.date.press.map(x => `${esc(x.outlet)} ${x.date ? fmt(x.date) : ''}`).join('<br>') : '—'}</div></div>
-      <div class="actions"><button class="btn btn--dark" data-split="${esc(p.url)}">Open in Split View</button>${press}</div></div>
+      <div class="actions"><a class="btn btn--dark" href="${esc(p.url)}" target="_blank" rel="noopener">Open site</a>${press}</div></div>
     <div class="two">
       <div class="pcard text"><h3>Background</h3>${bi(p.context)}</div>
       <div class="pcard text"><h3>Design decisions</h3><ul>${p.decisions.map(biLi).join('')}</ul></div>
@@ -272,7 +272,7 @@ async function renderNews(id) {
     <div class="figs">${n.images.slice(1).map(s => `<div class="pcard"><img src="${esc(s)}" alt="" loading="lazy"></div>`).join('')}</div>
     <div class="pcard"><div class="text" style="padding-bottom:8px"><h3>Original sources</h3></div>
       ${n.sources.map((s, i) => `<div class="src" data-i="${i}"><div>${esc(s.outlet)}${s.date ? ' · ' + fmt(s.date) : ''} <span class="mute">· ${LANG[s.lang || 'en'][0]}</span></div>
-      <div class="row" style="display:flex;gap:8px;flex-shrink:0"><button class="btn btn--dark" data-split="${esc(s.url)}">Open in Split View</button></div></div>`).join('')}
+      <div class="row" style="display:flex;gap:8px;flex-shrink:0"><a class="btn btn--dark" href="${esc(s.url)}" target="_blank" rel="noopener">Open site</a></div></div>`).join('')}
     </div>
     <div id="embed"></div>
   </div>`;
@@ -363,14 +363,6 @@ document.addEventListener('click', e => {
   const dn = e.target.closest('.framedone'); if (dn) dn.parentElement.classList.remove('is-live');
 });
 document.addEventListener('click', async e => {
-  const b = e.target.closest('[data-split]');
-  if (b) {
-    e.preventDefault();
-    const r = await ext('split', b.dataset.split);
-    if (!r) { window.open(b.dataset.split, '_blank', 'noopener'); toast('Split View needs the Brand Design Desk extension — opened in a new tab · 분할 뷰는 확장이 필요해 새 탭으로 열었어요'); return; }
-    toast(r.mode === 'split' ? 'Opened in Split View · 분할 뷰로 열었어요' : r.mode === 'reused' ? 'Loaded in the right-hand pane · 오른쪽 칸에서 열었어요' : 'Split View unavailable — opened as a tab next to this one · 분할 뷰를 쓸 수 없어 옆 탭으로 열었어요');
-    return;
-  }
   if (e.target.closest('#alertsBtn')) { renderStudios(); $('#sheet').hidden = false; return; }
   if (e.target.closest('#moreNews')) { moreNews = true; renderNav(); return; }
   if (e.target.closest('[data-allnew]')) { filter = 'new'; if (location.hash === '#all') renderAll(); else location.hash = '#all'; return; }
