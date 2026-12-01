@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Brand Design Desk</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrapper" id="wrapper">
+  <aside class="nav" id="nav">
+    <div class="nav__top">
+      <div class="nav__row">
+        <a class="pill" href="#all" id="showAll">Show all projects</a>
+        <button class="pill pill--quiet" id="studiosBtn" type="button">Studios</button>
+      </div>
+      <div class="nav__mid">
+        <a class="logo" href="#home">BRAND DESIGN DESK</a>
+        <div class="clock" id="clock"></div>
+      </div>
+    </div>
+    <div class="cards" id="newsCards"></div>
+    <p class="nav__foot" id="navFoot"></p>
+  </aside>
+  <main class="content" id="content"></main>
+</div>
+
+<div class="all" id="allView" hidden>
+  <div class="all__bar">
+    <label class="search"><input id="q" type="search" placeholder="I want to see…" autocomplete="off"></label>
+    <div class="all__filters" id="filters"></div>
+    <a class="close" href="#home" aria-label="Close">×</a>
+  </div>
+  <div class="masonry" id="masonry"></div>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="sheet__panel" role="dialog" aria-label="Studios">
+    <div class="sheet__head"><span>Studios &amp; alerts</span><button class="pill pill--quiet" id="sheetClose" type="button">Done</button></div>
+    <p class="sheet__note">New-work markers appear only for studios that are switched on.<span class="ko">켜 둔 스튜디오에서만 새 작업 표시가 나타나요.</span></p>
+    <div id="studioList"></div>
+    <p class="sheet__note" id="sourceNote"></p>
+  </div>
+</div>
+<div class="toast" id="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
