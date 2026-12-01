@@ -254,13 +254,13 @@ img{display:block;width:100%;height:100%;object-fit:cover;background:var(--tint)
 .pick.is-read img{opacity:.55}
 /* new-project badge on Show all projects */
 #showAll{position:relative}
-.pbadge{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;padding:0 5px;border-radius:20px;background:#F6E94A;color:#111;font-size:11px;font-weight:600;line-height:20px;text-align:center}
+.pbadge{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;padding:0 5px;border-radius:20px;background:#E8FFE0;color:#111;font-size:11px;font-weight:600;line-height:20px;text-align:center}
 .pbadge[hidden]{display:none}
 
 .picks__head{grid-column:1/-1;color:#fff;font-size:13px;line-height:1.2;padding:4px 2px 2px}
 /* lemon controls for the embedded original; chips wrap onto two lines */
-.frameshield span,.frameshield:hover span{background:#F6E94A;color:#111;box-shadow:0 2px 10px rgba(0,0,0,.18)}
-.framedone{background:#F6E94A;color:#111;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.frameshield span,.frameshield:hover span{background:#E8FFE0;color:#111;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.framedone{background:#E8FFE0;color:#111;box-shadow:0 2px 10px rgba(0,0,0,.18)}
 .newscats{flex-wrap:wrap;overflow:visible;row-gap:6px}
 /* reading hierarchy: KO first, EN optional */
 body.en-off .text .e-sub{display:none}
