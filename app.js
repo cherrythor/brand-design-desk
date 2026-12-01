@@ -105,7 +105,7 @@ function card(p, i, opts = {}) {
   const ratio = opts.big ? (i % 2 ? '16/10' : '3/2') : RATIOS[i % RATIOS.length];
   return {
     href: '#p/' + p.id, big: !!opts.big, cls: (S.read || {})[p.id] ? 'is-read' : '',
-    html: `<div class="m-img" style="aspect-ratio:${ratio}"><img src="${esc(p.images[0])}" alt="" loading="lazy"></div>
+    html: `<div class="m-img" style="aspect-ratio:${ratio}">${badge(st)}<img src="${esc(p.images[0])}" alt="" loading="lazy"></div>
       <div class="m-cap"><span class="m-title">${esc(p.title)}</span>${isNew(p) ? '<span class="new">New</span>' : ''} <span class="mute">${esc(st.name)}</span>
       ${opts.desc ? `<span class="m-desc">${esc(p.sum.en)}</span>` : (p.titleKo ? `<span class="ko">${esc(p.titleKo)}</span>` : '')}</div>`
   };
@@ -119,7 +119,7 @@ function renderHome() {
   const list = sorted(), hero = list[0];
   const st = byStudio[hero.studio];
   $('#content').innerHTML = `
-  <a class="pcard hero" href="#p/${hero.id}"><div class="hero__img"><img src="${esc(hero.images[0])}" alt=""></div>
+  <a class="pcard hero" href="#p/${hero.id}"><div class="hero__img">${badge(st)}<img src="${esc(hero.images[0])}" alt=""></div>
     <div class="hero__cap"><div><p class="label">Latest confirmed project${isNew(hero) ? '<span class="new">New</span>' : ''}</p><h2>${esc(hero.title)}</h2><span class="mute">${esc(st.name)} · ${esc(dateLine(hero))}</span>
     <span class="ko">${esc(hero.sum.ko)}</span></div></div></a>
   <p class="sect">Earlier work from followed studios <span class="mute">· ${list.length - 1}</span></p>
@@ -127,35 +127,62 @@ function renderHome() {
   layoutHome();
 }
 
-/* ---------- project detail ---------- */
-async function markRead(id) { S.read = { ...(S.read || {}), [id]: Date.now() }; await store.set({ read: S.read }); }
-function renderProject(id) {
-  const p = P.projects.find(x => x.id === id); if (!p) return renderHome();
-  const st = byStudio[p.studio];
-  const press = p.date.press.map(x => `<a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.outlet)}${x.date ? ' · ' + fmt(x.date) : ''}</a>`).join('');
-  $('#content').innerHTML = `<div class="stack">
-    <div class="pcard"><div class="hero__img"><img src="${esc(p.images[0])}" alt=""></div></div>
-    <div class="pcard"><div class="text"><h1>${esc(p.title)}</h1>${p.titleKo ? `<span class="ko ko--title">${esc(p.titleKo)}</span>` : ''}<p class="lead">${esc(p.sum.en)}</p><span class="ko ko--lead">${esc(p.sum.ko)}</span></div>
-      <div class="meta"><div><span>Brand</span>${esc(p.brand)}</div><div><span>Studio</span>${esc(st.name)}</div>
-      <div><span>Published</span>${p.date.published ? fmt(p.date.published) : 'Not confirmed'}<span class="ko">${esc(p.date.basis)}</span></div>
-      <div><span>Reported</span>${p.date.press.length ? p.date.press.map(x => `${esc(x.outlet)} ${x.date ? fmt(x.date) : ''}`).join('<br>') : '—'}</div></div>
-      <div class="actions"><button class="btn btn--dark" data-split="${esc(p.url)}">Open in Split View</button><a class="btn" href="${esc(p.url)}" target="_blank" rel="noopener">${p.source === 'press' ? 'Source article' : 'Studio page'}</a>${press}</div></div>
-    <div class="two">
-      <div class="pcard text"><h3>Background · 작업 배경</h3><p>${esc(p.context.en)}</p><span class="ko">${esc(p.context.ko)}</span></div>
-      <div class="pcard text"><h3>Design decisions · 디자인 결정</h3><ul>${p.decisions.map(d => `<li>${esc(d.en)}<span class="ko">${esc(d.ko)}</span></li>`).join('')}</ul></div>
-    </div>
-    <div class="figs">${p.images.slice(1).map((s, i) => `<div class="pcard${i % 3 === 2 ? ' wide' : ''}"><img src="${esc(s)}" alt="" loading="lazy"></div>`).join('')}</div>
-    <p class="sect">Images from the official ${p.source === 'press' ? 'press coverage' : 'studio page'}. <span class="ko">${p.source === 'press' ? '공식 보도 자료의 이미지' : '스튜디오 공식 페이지의 이미지'}입니다.</span></p>
-  </div>`;
-  markRead(p.id);
-}
-
-/* ---------- news detail ---------- */
+/* ---------- shared bits for detail pages ---------- */
+// Summaries (written for this dashboard): Korean leads, English follows smaller.
+const bi = (t) => `<p class="k-main">${esc(t.ko)}</p><p class="e-sub" lang="en">${esc(t.en)}</p>`;
+const biLi = (t) => `<li><span class="k-main">${esc(t.ko)}</span><span class="e-sub" lang="en">${esc(t.en)}</span></li>`;
+const LANG = { en: ['English', '영어 원문'], ko: ['한국어', '한국어 원문'] };
+const badge = (st) => `<span class="badge" style="background:${esc(st.color || '#eee')}">${esc(st.short || st.name)}</span>`;
 async function frameable(url, fallback) {
   const r = await ext('frameable', url);
   if (r) return r;
   return { ok: !!fallback, why: fallback ? 'checked 2026-12-01' : 'blocks embedding (checked 2026-12-01)' };
 }
+// The original page itself, live, in its own language. Nothing from it is copied into this site.
+function originalFrame(target, src) {
+  const [en, ko] = LANG[src.lang || 'en'];
+  target.innerHTML = `<div class="pcard orig"><div class="framebar"><span><b>Original</b> · ${esc(src.outlet)} · ${en} <span class="mute">· ${ko}</span></span>
+    <span class="row"><a class="btn" href="${esc(src.url)}" target="_blank" rel="noopener">Open site</a><button class="btn btn--dark" data-split="${esc(src.url)}">Open in Split View</button></span></div>
+    <iframe class="frame" src="${esc(src.url)}" referrerpolicy="no-referrer" loading="lazy" lang="${esc(src.lang || 'en')}"></iframe></div>`;
+}
+function originalBlocked(target, src, why) {
+  const [en, ko] = LANG[src.lang || 'en'];
+  target.innerHTML = `<div class="pcard text orig--blocked"><h3>원문 · Original — ${esc(src.outlet)} · ${en}</h3>
+    <p class="k-main">이 사이트는 다른 페이지 안에 원문을 띄우는 것을 막아 두었어요. 위 요약을 보거나 분할 뷰로 원문을 여세요.</p>
+    <p class="e-sub">This site doesn’t allow its pages to be shown inside another page (${esc(why)}). Read the summary above, or open the original in Split View.</p>
+    <div class="actions" style="padding:16px 0 0"><button class="btn btn--dark" data-split="${esc(src.url)}">Open in Split View</button><a class="btn" href="${esc(src.url)}" target="_blank" rel="noopener">Open site</a></div></div>`;
+}
+
+/* ---------- project detail ---------- */
+async function markRead(id) { S.read = { ...(S.read || {}), [id]: Date.now() }; await store.set({ read: S.read }); }
+async function renderProject(id) {
+  const p = P.projects.find(x => x.id === id); if (!p) return renderHome();
+  const st = byStudio[p.studio];
+  const press = p.date.press.map(x => `<a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.outlet)}${x.date ? ' · ' + fmt(x.date) : ''}</a>`).join('');
+  $('#content').innerHTML = `<div class="stack">
+    <div class="pcard"><div class="hero__img">${badge(st)}<img src="${esc(p.images[0])}" alt=""></div></div>
+    <div class="pcard"><div class="text"><p class="label">요약 · Summary <span class="mute">— written for this dashboard</span></p>
+      <h1>${esc(p.title)}</h1>${p.titleKo ? `<span class="ko ko--title">${esc(p.titleKo)}</span>` : '<span class="spacer"></span>'}
+      <div class="lead-wrap">${bi(p.sum)}</div></div>
+      <div class="meta"><div><span>Brand</span>${esc(p.brand)}</div><div><span>Studio</span>${esc(st.name)}</div>
+      <div><span>Published</span>${p.date.published ? fmt(p.date.published) : 'Not confirmed'}<span class="ko">${esc(p.date.basis)}</span></div>
+      <div><span>Reported</span>${p.date.press.length ? p.date.press.map(x => `${esc(x.outlet)} ${x.date ? fmt(x.date) : ''}`).join('<br>') : '—'}</div></div>
+      <div class="actions"><button class="btn btn--dark" data-split="${esc(p.url)}">Open in Split View</button>${press}</div></div>
+    <div class="two">
+      <div class="pcard text"><h3>작업 배경 · Background</h3>${bi(p.context)}</div>
+      <div class="pcard text"><h3>디자인 결정 · Design decisions</h3><ul>${p.decisions.map(biLi).join('')}</ul></div>
+    </div>
+    <div class="figs">${p.images.slice(1).map((s, i) => `<div class="pcard${i % 3 === 2 ? ' wide' : ''}"><img src="${esc(s)}" alt="" loading="lazy"></div>`).join('')}</div>
+    <div id="orig"></div>
+  </div>`;
+  markRead(p.id);
+  const src = { outlet: p.source === 'press' ? (p.date.press[p.date.press.length - 1] || {}).outlet || 'Source' : st.name, url: p.url, lang: p.lang };
+  const r = await frameable(p.url, p.embed);
+  const box = $('#orig'); if (!box) return;
+  r && r.ok ? originalFrame(box, src) : originalBlocked(box, src, r ? r.why : 'unknown');
+}
+
+/* ---------- news detail ---------- */
 async function renderNews(id) {
   const n = N.items.find(x => x.id === id); if (!n) return renderHome();
   S.readNews = { ...(S.readNews || {}), [n.id]: Date.now() }; store.set({ readNews: S.readNews });
@@ -166,18 +193,18 @@ async function renderNews(id) {
     <div class="pcard"><div class="text">
       <p class="label">${esc(n.sources.map(s => s.outlet).join(' · '))} · ${fmt(n.date)} · ${n.kind === 'rebrand' ? 'Rebrand' : 'Design practice'}</p>
       <h1>${esc(n.title.en)}</h1><span class="ko ko--title">${esc(n.title.ko)}</span>
-      ${n.outletSummary ? `<blockquote class="outlet">“${esc(n.outletSummary.text)}”<small>Outlet’s own summary — ${esc(n.outletSummary.outlet)} · 매체가 쓴 요약</small></blockquote>` : ''}
-      <h3>What happened · 무슨 일이 있었나 <span class="mute">— dashboard summary</span></h3><p>${esc(n.happened.en)}</p><span class="ko">${esc(n.happened.ko)}</span>
+      ${n.outletSummary ? `<blockquote class="outlet" lang="${esc((n.sources.find(s => s.outlet === n.outletSummary.outlet) || {}).lang || 'en')}">“${esc(n.outletSummary.text)}”<small>매체가 쓴 요약 · Outlet’s own summary — ${esc(n.outletSummary.outlet)}</small></blockquote>` : ''}
+      <h3>무슨 일이 있었나 · What happened <span class="mute">— 대시보드 요약</span></h3>${bi(n.happened)}
     </div></div>
     <div class="two">
-      <div class="pcard text"><h3>What changed · 구체적으로 무엇을 바꿨나</h3><ul>${n.changed.map(d => `<li>${esc(d.en)}<span class="ko">${esc(d.ko)}</span></li>`).join('')}</ul></div>
-      <div class="pcard text"><h3>Worth noticing as a design director · 디자인 디렉터로서 눈여겨볼 점 <span class="mute">— dashboard commentary</span></h3><p>${esc(n.notice.en)}</p><span class="ko">${esc(n.notice.ko)}</span>
-      ${n.debate ? `<h3 style="margin-top:20px">How the coverage differs · 매체별 관점</h3><p>${esc(n.debate.en)}</p><span class="ko">${esc(n.debate.ko)}</span>` : ''}
-      ${rel ? `<p style="margin-top:16px"><a class="btn" href="#p/${rel.id}">Studio project: ${esc(rel.title)} · ${esc(byStudio[rel.studio].name)}</a></p>` : ''}</div>
+      <div class="pcard text"><h3>구체적으로 무엇을 바꿨나 · What changed</h3><ul>${n.changed.map(biLi).join('')}</ul></div>
+      <div class="pcard text"><h3>디자인 디렉터로서 눈여겨볼 점 · Worth noticing <span class="mute">— 대시보드 해설</span></h3>${bi(n.notice)}
+      ${n.debate ? `<h3 style="margin-top:28px">매체별 관점 · How the coverage differs</h3>${bi(n.debate)}` : ''}
+      ${rel ? `<p style="margin-top:20px"><a class="btn" href="#p/${rel.id}">Studio project: ${esc(rel.title)} · ${esc(byStudio[rel.studio].name)}</a></p>` : ''}</div>
     </div>
     <div class="figs">${n.images.slice(1).map(s => `<div class="pcard"><img src="${esc(s)}" alt="" loading="lazy"></div>`).join('')}</div>
-    <div class="pcard"><div class="text" style="padding-bottom:8px"><h3>Original sources · 원문</h3></div>
-      ${n.sources.map((s, i) => `<div class="src" data-i="${i}"><div>${esc(s.outlet)}${s.date ? ' · ' + fmt(s.date) : ''}${s.subscriber ? `<span class="ko">Subscriber-only review. Your Brand New subscription isn’t connected here, so it isn’t summarised. · 구독자 전용 리뷰로, 아직 연결되지 않아 요약에 포함하지 않았어요.</span>` : ''}<span class="ko embedstate">Checking whether this page can be shown here… · 삽입 가능 여부 확인 중</span></div>
+    <div class="pcard"><div class="text" style="padding-bottom:8px"><h3>원문 · Original sources</h3></div>
+      ${n.sources.map((s, i) => `<div class="src" data-i="${i}"><div>${esc(s.outlet)}${s.date ? ' · ' + fmt(s.date) : ''} <span class="mute">· ${LANG[s.lang || 'en'][0]}</span>${s.subscriber ? `<span class="ko">구독자 전용 리뷰로, 아직 연결되지 않아 요약에 포함하지 않았어요. · Subscriber-only; not connected, so not summarised.</span>` : ''}<span class="ko embedstate">삽입 가능 여부 확인 중 · Checking…</span></div>
       <div class="row" style="display:flex;gap:8px;flex-shrink:0"><button class="btn btn--dark" data-split="${esc(s.url)}">Open in Split View</button></div></div>`).join('')}
     </div>
     <div id="embed"></div>
@@ -187,19 +214,17 @@ async function renderNews(id) {
   for (const [i, s] of n.sources.entries()) {
     const row = document.querySelector(`.src[data-i="${i}"]`);
     const r = await frameable(s.url, s.embed);
-    if (!row.isConnected) return;
+    if (!row || !row.isConnected) return;
     const st = row.querySelector('.embedstate');
     if (r && r.ok && !s.subscriber) {
-      st.textContent = 'Can be read inside the dashboard. · 대시보드 안에서 바로 읽을 수 있어요.';
-      const b = document.createElement('button'); b.className = 'btn'; b.textContent = 'Read here'; b.onclick = () => embed(s); row.querySelector('.row').prepend(b);
-      if (!embedded) { embed(s); embedded = true; }
+      st.textContent = '아래에서 원문을 그대로 읽을 수 있어요 · Original shown below';
+      const b = document.createElement('button'); b.className = 'btn'; b.textContent = 'Show below'; b.onclick = () => originalFrame($('#embed'), s); row.querySelector('.row').prepend(b);
+      if (!embedded) { originalFrame($('#embed'), s); embedded = true; }
     } else {
-      st.textContent = `This site blocks embedding (${r ? r.why : 'unknown'}). Use the summary above or Split View. · 이 사이트는 외부 삽입을 막아요. 위 요약이나 분할 뷰를 이용하세요.`;
+      st.textContent = s.subscriber ? '구독자 전용이라 삽입하지 않아요 · Not embedded (subscriber-only)' : `이 사이트는 삽입을 막아요 — 분할 뷰로 여세요 · Blocks embedding (${r ? r.why : 'unknown'})`;
     }
   }
-}
-function embed(s) {
-  $('#embed').innerHTML = `<div class="pcard"><div class="framebar"><span>${esc(s.outlet)} — original page</span><button class="btn" data-split="${esc(s.url)}">Open in Split View</button></div><iframe class="frame" src="${esc(s.url)}" referrerpolicy="no-referrer" loading="lazy"></iframe></div>`;
+  if (!embedded) originalBlocked($('#embed'), n.sources[0], 'embedding blocked');
 }
 
 /* ---------- all projects (masonry) ---------- */

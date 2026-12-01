@@ -19,7 +19,8 @@
      "outlet": "It’s Nice That",
      "date": "2026-11-30",
      "url": "https://www.itsnicethat.com/articles/fluoro-young-barbican-graphic-design-project-301126",
-     "embed": true
+     "embed": true,
+     "lang": "en"
     }
    ],
    "outletSummary": null,
@@ -75,20 +76,23 @@
      "outlet": "Creative Boom",
      "date": "2026-11-19",
      "url": "https://www.creativeboom.com/news/walsh-takes-a-bite-out-of-the-moon-for-insomnia-cookies/",
-     "embed": true
+     "embed": true,
+     "lang": "en"
     },
     {
      "outlet": "Brand New",
      "date": "2026-11-30",
      "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_insomnia_cookies_by_walsh.php",
      "subscriber": true,
-     "embed": false
+     "embed": false,
+     "lang": "en"
     },
     {
      "outlet": "Dieline",
      "date": null,
      "url": "https://thedieline.com/walsh-gives-insomnia-cookies-a-fresh-new-look-that-highlights-what-already-makes-the-brand-great-the-cookies/",
-     "embed": true
+     "embed": true,
+     "lang": "en"
     }
    ],
    "outletSummary": null,
@@ -149,7 +153,8 @@
      "outlet": "Design+",
      "date": "2026-11-30",
      "url": "https://design.co.kr/article/183416/",
-     "embed": true
+     "embed": true,
+     "lang": "ko"
     }
    ],
    "outletSummary": {
@@ -205,7 +210,8 @@
      "outlet": "The Brand Identity",
      "date": "2026-11-27",
      "url": "https://the-brandidentity.com/project/why-violaine-jérémy-gave-leather-goods-house-polène-a-serif-wordmark",
-     "embed": false
+     "embed": false,
+     "lang": "en"
     }
    ],
    "outletSummary": null,
@@ -258,7 +264,8 @@
      "outlet": "Creative Boom",
      "date": "2026-11-25",
      "url": "https://www.creativeboom.com/news/carlings-new-identity-is-a-badge-of-belonging-inspired-by-football-clubs/",
-     "embed": true
+     "embed": true,
+     "lang": "en"
     }
    ],
    "outletSummary": null,
@@ -310,13 +317,15 @@
      "outlet": "It’s Nice That",
      "date": "2026-11-24",
      "url": "https://www.itsnicethat.com/articles/base-design-visa-brand-refresh-graphic-design-project-241126",
-     "embed": true
+     "embed": true,
+     "lang": "en"
     },
     {
      "outlet": "Creative Boom",
      "date": "2026-11-24",
      "url": "https://www.creativeboom.com/news/visa-has-a-new-look-by-base-design-so-whats-actually-changed/",
-     "embed": true
+     "embed": true,
+     "lang": "en"
     }
    ],
    "outletSummary": {
@@ -380,7 +389,8 @@
      "outlet": "Creative Boom",
      "date": "2026-11-24",
      "url": "https://www.creativeboom.com/news/whats-the-answer-to-a-sea-of-lookalike-ai-brands-a-fossilised-typewriter-a-flight-delay-and-some-hand-drawn-cave-art-of-course/",
-     "embed": true
+     "embed": true,
+     "lang": "en"
     }
    ],
    "outletSummary": {
@@ -440,7 +450,8 @@
      "outlet": "Design Compass",
      "date": "2026-11-24",
      "url": "https://designcompass.org/2026/11/24/naver-membership-logo-redesign/",
-     "embed": true
+     "embed": true,
+     "lang": "ko"
     }
    ],
    "outletSummary": null,
@@ -488,7 +499,8 @@
      "outlet": "Design Compass",
      "date": "2026-11-24",
      "url": "https://designcompass.org/2026/11/24/nubank-rebrand-nu-sans/",
-     "embed": true
+     "embed": true,
+     "lang": "ko"
     }
    ],
    "outletSummary": null,
@@ -537,19 +549,22 @@
      "outlet": "Creative Boom",
      "date": "2026-11-19",
      "url": "https://www.creativeboom.com/news/turner-duckworth-dips-makers-marks-new-identity-in-red-wax/",
-     "embed": true
+     "embed": true,
+     "lang": "en"
     },
     {
      "outlet": "Dieline",
      "date": null,
      "url": "https://thedieline.com/turner-duckworth-londons-makers-mark-update-celebrates-the-brands-wax-dipped-handmade-tradition/",
-     "embed": true
+     "embed": true,
+     "lang": "en"
     },
     {
      "outlet": "Design Compass",
      "date": "2026-11-20",
      "url": "https://designcompass.org/2026/11/20/makers-mark-red-wax-brand-identity/",
-     "embed": true
+     "embed": true,
+     "lang": "ko"
     }
    ],
    "outletSummary": null,

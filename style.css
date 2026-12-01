@@ -170,3 +170,27 @@ img{display:block;width:100%;height:100%;object-fit:cover;background:var(--tint)
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 
 .nav__foot:empty{display:none}
+
+/* studio badge on thumbnails */
+.m-img,.hero__img{position:relative}
+.badge{position:absolute;top:10px;left:10px;z-index:2;display:inline-flex;align-items:center;height:24px;padding:0 10px;border-radius:24px;font-size:12px;line-height:1;color:#1a1a1a;letter-spacing:.01em;white-space:nowrap;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.hero__img .badge{top:14px;left:14px;height:28px;padding:0 12px;font-size:13px}
+
+/* summaries: Korean leads, English follows */
+.text .k-main{font-size:17px;line-height:1.65;color:var(--ink);margin:0;max-width:40em;word-break:keep-all;display:block}
+.text .e-sub{font-size:14px;line-height:1.55;color:var(--mute);margin:6px 0 0;max-width:46em;display:block}
+.text li .k-main{font-size:16.5px;line-height:1.6}
+.text li .e-sub{font-size:13.5px;margin-top:4px}
+.lead-wrap .k-main{font-size:20px;line-height:1.55}
+.lead-wrap .e-sub{font-size:15px}
+.spacer{display:block;height:18px}
+.text .label{margin-bottom:12px}
+.orig .framebar{gap:12px;flex-wrap:wrap}
+.orig .framebar .row{display:flex;gap:8px}
+.orig .framebar b{font-weight:500;color:var(--ink)}
+@media (max-width:768px){
+  .text .k-main{font-size:16px}
+  .lead-wrap .k-main{font-size:18px}
+  .text .e-sub{font-size:13.5px}
+  .badge{top:8px;left:8px;height:22px;padding:0 8px;font-size:11px}
+}

@@ -5,107 +5,141 @@
    "id": "pentagram",
    "name": "Pentagram",
    "region": "global",
-   "work": "https://www.pentagram.com/work"
+   "work": "https://www.pentagram.com/work",
+   "short": "Pentagram",
+   "color": "#FFD9CC"
   },
   {
    "id": "koto",
    "name": "Koto",
    "region": "global",
-   "work": "https://koto.com/work"
+   "work": "https://koto.com/work",
+   "short": "Koto",
+   "color": "#FFF4A8"
   },
   {
    "id": "wolffolins",
    "name": "Wolff Olins",
    "region": "global",
-   "work": "https://www.wolffolins.com/work"
+   "work": "https://www.wolffolins.com/work",
+   "short": "Wolff Olins",
+   "color": "#D6E6FF"
   },
   {
    "id": "sdl",
    "name": "Stockholm Design Lab",
    "region": "global",
-   "work": "https://www.stockholmdesignlab.se/work"
+   "work": "https://www.stockholmdesignlab.se/work",
+   "short": "SDL",
+   "color": "#D8F2E0"
   },
   {
    "id": "further",
    "name": "Further",
    "region": "global",
    "work": "https://www.further.group/work",
-   "note": "formerly DesignStudio"
+   "note": "formerly DesignStudio",
+   "short": "Further",
+   "color": "#E6DCFF"
   },
   {
    "id": "saffron",
    "name": "Saffron",
    "region": "global",
-   "work": "https://saffron-consultants.com/work"
+   "work": "https://saffron-consultants.com/work",
+   "short": "Saffron",
+   "color": "#FFE2A3"
   },
   {
    "id": "portorocha",
    "name": "PORTO ROCHA",
    "region": "global",
-   "work": "https://www.portorocha.com/all"
+   "work": "https://www.portorocha.com/all",
+   "short": "Porto Rocha",
+   "color": "#FFD1DC"
   },
   {
    "id": "mother",
    "name": "Mother Design",
    "region": "global",
-   "work": "https://www.motherdesign.com/work"
+   "work": "https://www.motherdesign.com/work",
+   "short": "Mother",
+   "color": "#CCF0EE"
   },
   {
    "id": "redantler",
    "name": "Red Antler",
    "region": "global",
-   "work": "https://www.redantler.com/work"
+   "work": "https://www.redantler.com/work",
+   "short": "Red Antler",
+   "color": "#FFC8BF"
   },
   {
    "id": "plusx",
    "name": "Plus X",
    "region": "asia",
    "work": "https://plus-ex.com/",
-   "note": "Official site is canvas-based; project read via Design+"
+   "note": "Official site is canvas-based; project read via Design+",
+   "short": "Plus X",
+   "color": "#E3F6BF"
   },
   {
    "id": "cfc",
    "name": "CFC",
    "region": "asia",
-   "work": "https://contentformcontext.com/work"
+   "work": "https://contentformcontext.com/work",
+   "short": "CFC",
+   "color": "#EFE2D0"
   },
   {
    "id": "huskyfox",
    "name": "HuskyFox",
    "region": "asia",
-   "work": "https://huskyfox.com/projects"
+   "work": "https://huskyfox.com/projects",
+   "short": "HuskyFox",
+   "color": "#D9DDFF"
   },
   {
    "id": "samseoul",
    "name": "SAM SEOUL",
    "region": "asia",
-   "work": "https://samseoul.com/branding"
+   "work": "https://samseoul.com/branding",
+   "short": "SAM SEOUL",
+   "color": "#FBDDF1"
   },
   {
    "id": "fnt",
    "name": "studio fnt",
    "region": "asia",
-   "work": "https://studiofnt.com/Projects"
+   "work": "https://studiofnt.com/Projects",
+   "short": "studio fnt",
+   "color": "#E4E4E0"
   },
   {
    "id": "named",
    "name": "named",
    "region": "asia",
    "work": "https://named-labs.com/",
-   "note": "Official site did not load on 2026-12-01; no project added"
+   "note": "Official site did not load on 2026-12-01; no project added",
+   "short": "named",
+   "color": "#D2EEFF"
   },
   {
    "id": "tomandnick",
    "name": "Tom&Nick",
    "region": "asia",
-   "work": "https://www.tomandnick.com/portfolio"
+   "work": "https://www.tomandnick.com/portfolio",
+   "short": "Tom&Nick",
+   "color": "#F7E5C4"
   },
   {
    "id": "okgo",
    "name": "STUDIO OKGO",
    "region": "asia",
    "work": "https://okgocorp.com/",
-   "note": "Official site links out to Behance only; no project added"
+   "note": "Official site links out to Behance only; no project added",
+   "short": "OKGO",
+   "color": "#FFE3E3"
   }
  ],
  "projects": [
@@ -158,7 +192,9 @@
     "https://pentagram-production.imgix.net/46f756b6-3422-4d63-bf81-062b5570ba94/MW_Esika_07.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3000%2C1687&w=1500&crop=1&dpr=2&fit=crop&h=844&s=b613198896caa43f865be32024d9cbd8",
     "https://pentagram-production.imgix.net/46f756b6-3422-4d63-bf81-062b5570ba94/MW_Esika_08.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C2000%2C2281&w=740&dpr=2&s=f6a1b59660f7fc701bc6f553ce2a3207",
     "https://pentagram-production.imgix.net/46f756b6-3422-4d63-bf81-062b5570ba94/MW_Esika_10.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3000%2C1687&w=1500&crop=1&dpr=2&fit=crop&h=844&s=9ea8e6874082465ef4eeb334c1996fdf"
-   ]
+   ],
+   "embed": false,
+   "lang": "en"
   },
   {
    "id": "pentagram-parker",
@@ -199,7 +235,9 @@
    ],
    "images": [
     "https://pentagram-production.imgix.net/4a7214ac-74ef-4dff-a8b6-03e970fac75c/WEB_03_Static.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C1920%2C1080&w=1500&crop=1&dpr=2&fit=crop&h=844&s=beb7ca6d139bddfe2bb2b0c7dd88a4e1"
-   ]
+   ],
+   "embed": false,
+   "lang": "en"
   },
   {
    "id": "pentagram-philharmonia",
@@ -245,7 +283,9 @@
     "https://pentagram-production.imgix.net/4c8fd37b-7ac6-4510-b7e5-a4a6078fa3a0/HP_Philharmonia_13.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C3200%2C1876&w=1500&crop=1&dpr=2&fit=crop&h=879&s=7776482f555dbc8cc64205e566112dd0",
     "https://pentagram-production.imgix.net/d76b31f9-27ce-4f56-a593-a27b35025fc7/HP_Philharmonia_16.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C2266%2C2560&w=740&dpr=2&s=b065939c416cc089f0172329f1269192",
     "https://pentagram-production.imgix.net/d76b31f9-27ce-4f56-a593-a27b35025fc7/HP_Philharmonia_17.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C2266%2C2596&w=740&dpr=2&s=bdbc444afb6a8263308afba6decbae89"
-   ]
+   ],
+   "embed": false,
+   "lang": "en"
   },
   {
    "id": "koto-nubank",
@@ -302,7 +342,9 @@
     "https://cdn.sanity.io/images/sbsn7wuy/production/6179b029f562c67e0d2816a9492d44c7d58211b3-2160x2700.jpg?w=1400",
     "https://cdn.sanity.io/images/sbsn7wuy/production/333d550c73c1bc23ccf16d42c6f491c8fe444527-2160x2700.jpg?w=1400",
     "https://cdn.sanity.io/images/sbsn7wuy/production/d8a9ecd80f3178d536b0e86cda7ce6ecca09121b-2160x1296.jpg?w=2000"
-   ]
+   ],
+   "embed": true,
+   "lang": "en"
   },
   {
    "id": "mother-mlb",
@@ -358,7 +400,9 @@
     "https://cdn.sanity.io/images/a7img0jk/production/73f1b0b24405448afec2e3b77d43577fa3eedcd0-5872x3303.png?w=2000",
     "https://cdn.sanity.io/images/a7img0jk/production/86151dd5a5c953535e8569b5e6f0ee2ccac3d95f-4613x2594.png?w=2000",
     "https://cdn.sanity.io/images/a7img0jk/production/9d1afc61897d5142bf2218fc48250f97b18ed1d5-5872x3303.png?w=2000"
-   ]
+   ],
+   "embed": true,
+   "lang": "en"
   },
   {
    "id": "koto-amazon",
@@ -404,7 +448,9 @@
     "https://cdn.sanity.io/images/sbsn7wuy/production/276e3a5cc544521938d8911f0c25045ed42727f0-2160x2700.jpg?w=1400",
     "https://cdn.sanity.io/images/sbsn7wuy/production/4e2275838d5c6e3fc46e450f94a7406f6a1c928b-2160x2700.jpg?w=1400",
     "https://cdn.sanity.io/images/sbsn7wuy/production/927427f9b035a6d07dd5d1609a245e583ad01eac-2160x1296.jpg?w=2000"
-   ]
+   ],
+   "embed": true,
+   "lang": "en"
   },
   {
    "id": "koto-lyft",
@@ -446,7 +492,9 @@
     "https://cdn.sanity.io/images/sbsn7wuy/production/48e86f4bf8f5a86945a9e5902504f4cf1720bbf9-2160x2700.jpg?w=1400",
     "https://cdn.sanity.io/images/sbsn7wuy/production/c39d74312f80444b7c6540481caf66653c245406-3840x2160.jpg?w=2000",
     "https://cdn.sanity.io/images/sbsn7wuy/production/8b56189395fe407a206a56f0487863a687b3d2aa-2160x2700.jpg?w=1400"
-   ]
+   ],
+   "embed": true,
+   "lang": "en"
   },
   {
    "id": "sdl-sigma",
@@ -492,7 +540,9 @@
     "https://cdn.sanity.io/images/6uvtz1ot/production/628a8e925b13fb5ad2ed0b17681c807ecb192a31-2161x2160.png?w=1600",
     "https://cdn.sanity.io/images/6uvtz1ot/production/478e70482240bc5a995dcb9a333db5ca5650bd0c-2270x1800.png?w=1600",
     "https://cdn.sanity.io/images/6uvtz1ot/production/6f2c155a4e0425e5ab0d91f4f8c79a0e2efb2f2f-2528x3137.png?w=1400"
-   ]
+   ],
+   "embed": true,
+   "lang": "en"
   },
   {
    "id": "pr-tinder",
@@ -542,7 +592,9 @@
     "https://images.prismic.io/portorocha/qaztxO6up8sylOzK_Tinder_CaseStudy_Butterflies.jpg?auto=format&w=1600",
     "https://images.prismic.io/portorocha/T52AI5i3g3Wt3wKD_Tinder_CaseStudy_Ropes.jpg?auto=format&w=1600",
     "https://images.prismic.io/portorocha/xe8fhkgMvmJpSqXi_Tinder_CaseStudy_Anthuriums.jpg?auto=format&w=1600"
-   ]
+   ],
+   "embed": true,
+   "lang": "en"
   },
   {
    "id": "pr-fursys",
@@ -588,7 +640,9 @@
     "https://images.prismic.io/portorocha/360jHkzGZNUh5iBv_Fursys_Factory.jpg?auto=format&w=1600",
     "https://images.prismic.io/portorocha/Hf7Ryi2fuZTqEtfh_2608_FURSYS_BUSINESS-HUB-SONGPA_FIN--B--4.jpg?auto=format&w=1600",
     "https://images.prismic.io/portorocha/i5zBIxFlS5OsciG__Fursys_CaseStudy_15_1.jpg?auto=format&w=1600"
-   ]
+   ],
+   "embed": true,
+   "lang": "en"
   },
   {
    "id": "pr-momaps1",
@@ -634,7 +688,9 @@
     "https://images.prismic.io/portorocha/6QJemSaustsAYSpP__MoMA_PS1_7.jpg?auto=format&w=1600",
     "https://images.prismic.io/portorocha/vN1ygQdGZuudde1S_21.jpg?auto=format&w=1600",
     "https://images.prismic.io/portorocha/7QFmR__bCHjmhSZR_1.jpg?auto=format&w=1600"
-   ]
+   ],
+   "embed": true,
+   "lang": "en"
   },
   {
    "id": "wo-blank-street",
@@ -680,7 +736,9 @@
     "https://images.ctfassets.net/4rnblstkg79m/3il870x9egoU6DLW1JVB1n/de79f0ba778e85dcfae6efb60bfb7967/Blank_Street_05.jpg?w=1600",
     "https://images.ctfassets.net/4rnblstkg79m/NyxZSrJzXN0XBoiPNh0Vu/d1d5bb60753ad612ca126e2decc10efa/Blank_Street_06.jpg?w=1600",
     "https://images.ctfassets.net/4rnblstkg79m/3HqM32h7IFACgTJsuMhgZP/c3efb2ccce1d0887dc9f65a7c85437ba/Blank_Street_08.jpg?w=1600"
-   ]
+   ],
+   "embed": true,
+   "lang": "en"
   },
   {
    "id": "wo-decathlon",
@@ -725,7 +783,9 @@
     "https://images.ctfassets.net/4rnblstkg79m/6atcBKmwaJWzm5vNgtnTcW/85abe4099aeec88bc77f060c9374d0ba/DKT_CS_14_Backback_KV_3000x2000.jpg?w=2000",
     "https://images.ctfassets.net/4rnblstkg79m/4AqdPGJ7u0RRku5REjRe11/e976c3f161f9df1da50d7d89b19fa1d4/DKT_CS_14_Move_Type_3000x2000.jpg?w=2000",
     "https://images.ctfassets.net/4rnblstkg79m/2OIhD5BQcvaVFMTyjsNsSL/04c2f13af3b7966f1c95c8288ba408d3/DKT_CS_30_TrailRunner_3000x2000.jpg?w=2000"
-   ]
+   ],
+   "embed": true,
+   "lang": "en"
   },
   {
    "id": "wo-sandals",
@@ -771,7 +831,9 @@
     "https://images.ctfassets.net/4rnblstkg79m/1PPXacYYQ81ieEbK1lWLJL/c5b030d9af298a806bc8b2c31b4c902e/WolffOlins_SandalsAndBeaches_05.png?w=1600",
     "https://images.ctfassets.net/4rnblstkg79m/41ZYCKL57EBLw0K1TkQ0XW/1518ed7c7b25f807dccc86dde9b8128a/WolffOlins_SandalsAndBeaches_08.png?w=1600",
     "https://images.ctfassets.net/4rnblstkg79m/1tkmn3edgHYNoVqC2odmty/b0668c706935fac523b3bfc0c32d848e/WolffOlins_SandalsAndBeaches_10.png?w=1600"
-   ]
+   ],
+   "embed": true,
+   "lang": "en"
   },
   {
    "id": "further-krafton",
@@ -817,7 +879,9 @@
     "https://further.b-cdn.net/Work%20CMS/Krafton/Krafton_21.png",
     "https://cdn.prod.website-files.com/6849da698cb78e39e81215c3/6afd7e2bf9d9dc48f37e3478_Krafton_24.png",
     "https://further.b-cdn.net/Work%20CMS/Krafton/Krafton_25%20coat.png"
-   ]
+   ],
+   "embed": true,
+   "lang": "en"
   },
   {
    "id": "saffron-newton",
@@ -859,7 +923,9 @@
     "https://saffron.imgix.net/Case-Studies/Newton_CS/Newton_Scaling_4.gif?w=1600&auto=format",
     "https://saffron.imgix.net/Case-Studies/Newton_CS/Newton_CS_Impact_1.png?w=1600&auto=format",
     "https://saffron.imgix.net/Case-Studies/Newton_CS/Newton_CS_Impact_2.png?w=1600&auto=format"
-   ]
+   ],
+   "embed": true,
+   "lang": "en"
   },
   {
    "id": "mother-ms",
@@ -905,7 +971,9 @@
     "https://cdn.sanity.io/images/a7img0jk/production/b7e04ff6f6177af622ab5a18a1a4384d7a4e3db0-7502x10000.jpg?w=1400",
     "https://cdn.sanity.io/images/a7img0jk/production/cb4524bb0e3a4585e2036b69c5c72cbbda811095-8330x8330.jpg?w=1400",
     "https://cdn.sanity.io/images/a7img0jk/production/82f5b00a7f3a508421479eb520d263a15e1fa720-8590x11451.jpg?w=1400"
-   ]
+   ],
+   "embed": true,
+   "lang": "en"
   },
   {
    "id": "mother-purplegarden",
@@ -951,7 +1019,9 @@
     "https://cdn.sanity.io/images/a7img0jk/production/6fd9bc7db038e69b6e3a8de4e35902edd35282e0-3732x2084.png?w=2000",
     "https://cdn.sanity.io/images/a7img0jk/production/b77a751801d9594dd65f2080ccaae4a63ced34a2-2784x1669.png?w=2000",
     "https://cdn.sanity.io/images/a7img0jk/production/fd4926c8f6f435004f468c41eaf02c4f463687fa-5632x3152.png?w=2000"
-   ]
+   ],
+   "embed": true,
+   "lang": "en"
   },
   {
    "id": "ra-webbys",
@@ -996,7 +1066,9 @@
     "https://cdn.sanity.io/images/6q3eaif3/production/690c6d15a88082f48757c2e4056ab1a9d34895b6-1856x2304.jpg?fm=webp&w=1400",
     "https://cdn.sanity.io/images/6q3eaif3/production/4edac5c910c11a4e1af3aa176483e7058c1b2ddf-4305x2422.jpg?fm=webp&w=2000",
     "https://cdn.sanity.io/images/6q3eaif3/production/675dc876cf2385b6c5980ceebb85e20ce278f32a-1920x1080.png?fm=webp&w=2000"
-   ]
+   ],
+   "embed": true,
+   "lang": "en"
   },
   {
    "id": "ra-cotopaxi",
@@ -1040,7 +1112,9 @@
     "https://cdn.sanity.io/images/6q3eaif3/production/5b84c6c75d423dab0896b1f6ce8c1b1e2866deec-959x1080.jpg?fm=webp&w=1200",
     "https://cdn.sanity.io/images/6q3eaif3/production/2c5789c18996c5a95bad8f44a626371338101fc2-961x1080.jpg?fm=webp&w=1200",
     "https://cdn.sanity.io/images/6q3eaif3/production/d71362bc605229c7157babd4ec1c36ae03ab955e-959x1080.jpg?fm=webp&w=1200"
-   ]
+   ],
+   "embed": true,
+   "lang": "en"
   },
   {
    "id": "cfc-keep-korea-green",
@@ -1087,7 +1161,9 @@
     "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/c072b9f7-9053-47cc-9354-b50297df2a52_rw_1920.gif?h=9d69bad7d23bee5d01831c7901cee153",
     "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/da17216c-9cd7-4635-bc73-c6835570e514_rw_1920.jpg?h=3c4a7addf569a2a3363c98b707338b7c",
     "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/a0f759a9-a3e9-4185-bc42-a9e8c289db63_rw_3840.png?h=b1418dfaa2a57f9d5129e8b6f7c6face"
-   ]
+   ],
+   "embed": true,
+   "lang": "en"
   },
   {
    "id": "cfc-hanssem",
@@ -1134,7 +1210,9 @@
     "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/b86e7da7-4efd-4b6f-a095-8f5dc2820460_rw_1920.jpg?h=8ab96458527ea6522372a9b981ddbdce",
     "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/e803d25b-af9a-40d7-aec8-36bd41854980_rw_1920.jpg?h=9e76c8463eb7d439ab41bfebba6be23f",
     "https://cdn.myportfolio.com/76581287-86db-44ce-b522-e5db83ade7fb/812a10db-3a9a-4e2a-bd92-9c14257ce297_rw_1920.jpg?h=7e57cd0a48e22258f42f82c6a2a3d913"
-   ]
+   ],
+   "embed": true,
+   "lang": "en"
   },
   {
    "id": "tn-biblian",
@@ -1177,7 +1255,9 @@
     "https://contents.sixshop.com/thumbnails/uploadedFiles/158797/default/image_1791439061636_1000.png",
     "https://contents.sixshop.com/uploadedFiles/158797/default/image_1791441806808.gif",
     "https://contents.sixshop.com/thumbnails/uploadedFiles/158797/default/image_1791433745015_1000.png"
-   ]
+   ],
+   "embed": true,
+   "lang": "en"
   },
   {
    "id": "sam-usimsa",
@@ -1224,7 +1304,9 @@
     "https://framerusercontent.com/images/v03PjG3hdjkekf19VGRwwpuk.png?width=1600",
     "https://framerusercontent.com/images/J28cRtlmqdKdKxxmMOFFFBH44c.png?width=1600",
     "https://framerusercontent.com/images/lucoYMk3qE17jKp2wuA7sAt3Q.png?width=1600"
-   ]
+   ],
+   "embed": true,
+   "lang": "ko"
   },
   {
    "id": "px-unni",
@@ -1277,7 +1359,9 @@
    ],
    "images": [
     "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/08/12114515/20260812024514-20260812_024514.jpg"
-   ]
+   ],
+   "embed": true,
+   "lang": "ko"
   },
   {
    "id": "fnt-63",
@@ -1331,7 +1415,9 @@
    ],
    "images": [
     "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/08/07152311/20260807062308-web_DSC00167.jpg"
-   ]
+   ],
+   "embed": true,
+   "lang": "ko"
   },
   {
    "id": "hf-alta",
@@ -1373,7 +1459,9 @@
     "https://huskyfox.com/wp/wp-content/uploads/2026/06/06.gif",
     "https://huskyfox.com/wp/wp-content/uploads/2026/06/07.jpg",
     "https://huskyfox.com/wp/wp-content/uploads/2026/06/08.jpg"
-   ]
+   ],
+   "embed": true,
+   "lang": "en"
   },
   {
    "id": "hf-gymboxx",
@@ -1415,7 +1503,9 @@
     "https://huskyfox.com/wp/wp-content/uploads/2026/05/06.jpg",
     "https://huskyfox.com/wp/wp-content/uploads/2026/05/07.gif",
     "https://huskyfox.com/wp/wp-content/uploads/2026/05/08.jpg"
-   ]
+   ],
+   "embed": true,
+   "lang": "en"
   }
  ]
 }
