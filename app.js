@@ -63,11 +63,11 @@ function renderNav(activeId) {
     <button class="pill pill--white" id="alertsBtn" type="button">Alerts <span class="mute">${n}</span></button></div>`;
   const b = N.brief;
   if (b) {
-    const link = id => { const it = all.find(x => x.id === id); return it ? `<a href="#n/${it.id}">${esc(it.brand || (it.headline || it.title.en).split(/[ ’']/)[0])}</a>` : ''; };
+    const link = l => { const id = l.id || l; const it = all.find(x => x.id === id); return it ? `<a href="#n/${it.id}">${esc(l.label || it.title.en)}</a>` : ''; };
     const prio = P.projects.filter(p => PRIORITY.includes(p.studio) && isRecent(p)).length;
     h += `<div class="card card--brief"><div class="brief">
       <p class="brief__label">Today’s brief · ${fmt(b.date)} <span>· written for this dashboard</span></p>
-      <p class="brief__k">Signal</p><p class="brief__t">${esc(b.signal.ko)}${(b.signalLinks || []).length ? ` <span class="brief__links">${b.signalLinks.map(link).filter(Boolean).join(' · ')}</span>` : ''}</p>
+      <p class="brief__k">Signal</p><p class="brief__t">${esc(b.signal.ko)}${(b.signalLinks || []).length ? ` <span class="brief__links">→ ${b.signalLinks.map(link).filter(Boolean).join(' · ')}</span>` : ''}</p>
       ${b.watch ? `<p class="brief__k">Watch</p><p class="brief__t">${esc(b.watch.ko)}${b.watchLink ? ` <a class="brief__more" href="${esc(b.watchLink)}">→</a>` : ''}</p>` : ''}
       <p class="brief__k">Projects</p><p class="brief__t">${prio ? `Koto · PORTO ROCHA · SDL · Wolff Olins · Pentagram 새 작업 <button type="button" class="brief__btn" data-allnew>${prio}개</button>` : '우선 에이전시 5곳의 최근 30일 새 작업 없음'}</p>
     </div></div>`;
