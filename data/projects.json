@@ -2,7 +2,7 @@
   "checked": "2026-12-01",
   "target": {
     "global": 33,
-    "asia": 19
+    "asia": 27
   },
   "studios": [
     {
@@ -2914,6 +2914,436 @@
       ],
       "embed": true,
       "lang": "ko",
+      "headline": null,
+      "headlineLang": null
+    },
+    {
+      "id": "px-worxphere",
+      "studio": "plusx",
+      "brand": "Worxphere",
+      "title": "Worxphere",
+      "titleKo": "웍스피어",
+      "url": "https://www.plus-ex.com/source/iframe/portfolio/worxphere.html",
+      "date": {
+        "published": null,
+        "basis": "Plus X project page shows no publish date",
+        "press": []
+      },
+      "sum": {
+        "en": "JobKorea’s parent becomes Worxphere — Work, Experience, Sphere — with a logo of repeating circles.",
+        "ko": "잡코리아 운영사가 ‘웍스피어’가 됐다. Work·Experience·Sphere를 담은 이름과 반복되는 원형 로고."
+      },
+      "context": {
+        "en": "Worxphere is the new corporate name of JobKorea LLC, positioned as the No.1 HR-tech platform group. The name says the company covers every area of work beyond hiring, innovates the whole experience of work, and builds a new ecosystem of work culture.",
+        "ko": "웍스피어는 No.1 HR 테크 플랫폼 그룹을 지향하는 ‘잡코리아 유한책임회사’의 새 이름이다. 채용을 넘어 일의 모든 영역(Work), 일의 모든 경험을 혁신(Experience), 새로운 일 문화의 생태계(Sphere)를 만든다는 뜻을 담았다."
+      },
+      "decisions": [
+        {
+          "en": "Naming: Work + Experience + Sphere, from hiring platform to a whole ecosystem of work.",
+          "ko": "네이밍: Work + Experience + Sphere. 채용 플랫폼에서 일의 생태계 전체로 범위를 넓혔다."
+        },
+        {
+          "en": "Core values: Discover Potential, Connect Opportunity, Create Experience.",
+          "ko": "핵심 가치: Discover Potential, Connect Opportunity, Create Experience."
+        },
+        {
+          "en": "The logo’s repeating circular structure and curves stand for connected experiences; lowercase letters keep it friendly.",
+          "ko": "로고의 반복되는 원형 구조와 곡선은 연결된 경험을, 소문자 조합은 친근하고 혁신적인 인상을 준다."
+        },
+        {
+          "en": "Dark navy and black base with “glow” accent colours, as if discovering an opportunity.",
+          "ko": "다크 네이비와 블랙을 바탕으로, 기회를 발견한 듯한 글로우 컬러를 포인트로 썼다."
+        },
+        {
+          "en": "Google Flex Sans as the typeface, with matched weights and greyness across Korean and English.",
+          "ko": "서체는 원형 곡선이 느껴지는 Google Flex Sans로, 국문·영문의 굵기와 회색도를 맞췄다."
+        },
+        {
+          "en": "Core graphic “Sphere” collects illustrations of many kinds of work into one connected world.",
+          "ko": "코어 그래픽 ‘Sphere’ 안에 다양한 일의 형태를 그린 일러스트를 모아 하나의 연결된 생태계로 표현했다."
+        }
+      ],
+      "images": [
+        "https://storage.plus-ex.com/pr/img/experience/detail/worxphere/img_1_Main.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/worxphere/img_2_Logotype.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/worxphere/img_4_Logotype_Sphere.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/worxphere/img_3_Logotype_Sketch.jpg"
+      ],
+      "embed": true,
+      "lang": "ko",
+      "headline": null,
+      "headlineLang": null
+    },
+    {
+      "id": "px-pledis",
+      "studio": "plusx",
+      "brand": "Pledis Entertainment",
+      "title": "Pledis Entertainment",
+      "titleKo": "플레디스",
+      "url": "https://www.plus-ex.com/source/iframe/portfolio/pledis.html",
+      "date": {
+        "published": null,
+        "basis": "Plus X project page shows no publish date",
+        "press": []
+      },
+      "sum": {
+        "en": "SEVENTEEN’s label gets its own identity: “Performance becomes the Pulse”, GT Alpina italic and Pledis Red.",
+        "ko": "세븐틴 소속사 플레디스가 회사 자체의 얼굴을 갖췄다. ‘Performance becomes the Pulse’, GT Alpina 이탤릭, 플레디스 레드."
+      },
+      "context": {
+        "en": "Pledis is the K-pop company behind SEVENTEEN, who sold over 16 million albums in 2023. Fans knew the artists well, but the company itself had no clear image, so Plus X defined an identity staff could share and designed consistent touchpoints across logo, colour, type and key visuals.",
+        "ko": "플레디스는 2023년 앨범 1,600만 장 이상을 판 세븐틴의 소속사다. 아티스트 인지도는 높았지만 회사 자체의 이미지와 정체성은 흐릿해서, Plus X가 구성원이 공감할 정체성을 정의하고 로고·컬러·서체·키비주얼 전반의 접점을 일관되게 설계했다."
+      },
+      "decisions": [
+        {
+          "en": "Brand core “Performance becomes the Pulse” — making the world’s heart beat through Pledis’s movement and rhythm.",
+          "ko": "브랜드 코어 ‘Performance becomes the Pulse’: 플레디스의 움직임과 리듬으로 온 세상을 두근거리게."
+        },
+        {
+          "en": "Type pairs a serif italic, GT Alpina, with a sans roman, GT America, for rhythm and contrast.",
+          "ko": "서체는 세리프 이탤릭 GT Alpina와 산세리프 로만 GT America를 짝지어 리듬과 대비를 만든다."
+        },
+        {
+          "en": "Primary colour Pledis Red for potential and passion; contrasting secondary colours make the red stand out.",
+          "ko": "프라이머리 컬러 ‘플레디스 레드’는 잠재력과 열정을, 대비되는 세컨더리 컬러가 레드를 더 돋보이게 한다."
+        },
+        {
+          "en": "Key visual type “Logo Expansion” combines parts of the logo with content to vouch for Pledis-produced work.",
+          "ko": "키비주얼 ‘Logo Expansion’ 타입은 로고 일부를 콘텐츠와 결합해 플레디스가 직접 만든 콘텐츠임을 보증한다."
+        },
+        {
+          "en": "“Key Layout” type uses a strict modular layout and line graphics to signal high standards.",
+          "ko": "‘Key Layout’ 타입은 정제된 모듈 레이아웃과 라인 그래픽으로 높은 기준을 보여 준다."
+        }
+      ],
+      "images": [
+        "https://storage.plus-ex.com/pr/img/experience/detail/pledis/video1.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/pledis/video3.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/pledis/4_logo.png",
+        "https://storage.plus-ex.com/pr/img/experience/detail/pledis/06_1.png"
+      ],
+      "embed": true,
+      "lang": "ko",
+      "headline": null,
+      "headlineLang": null,
+      "video": {
+        "type": "mp4",
+        "src": "https://player.vimeo.com/progressive_redirect/playback/1109581558/rendition/1080p/file.mp4?loc=external&signature=2a0d629c761fd71abb71d0cf33515eee19b07b96a7561cb3cfb0c524d1fac696"
+      }
+    },
+    {
+      "id": "px-dorco",
+      "studio": "plusx",
+      "brand": "DORCO",
+      "title": "DORCO",
+      "titleKo": "도루코",
+      "url": "https://www.plus-ex.com/source/iframe/portfolio/dorco.html",
+      "date": {
+        "published": null,
+        "basis": "Plus X project page shows no publish date",
+        "press": []
+      },
+      "sum": {
+        "en": "“Leading-Edge”: DORCO’s identity is built on a single, precisely drawn line — the perfect cut.",
+        "ko": "‘Leading-Edge’: 도루코의 아이덴티티를 정교하게 그은 한 줄, 즉 ‘완벽한 절삭’ 위에 세웠다."
+      },
+      "context": {
+        "en": "Founded in Korea in 1955, DORCO was fourth in the world in system razors by 2024 and launched the world’s first seven-blade razor in 2014. Selling in 130+ countries under its own brand and private labels, it worked with Plus X to re-imprint its technology and 70 years of sincerity on the global market after COVID-19.",
+        "ko": "1955년 설립된 도루코는 2024년 시스템 면도기 세계 점유율 4위, 2014년 세계 최초 7중날 면도기를 낸 기업이다. 130여 개국에 자체 브랜드와 PB로 진출해 있으며, 코로나 이후 글로벌 시장에 기술력과 70년의 진정성을 다시 각인시키려 Plus X와 ‘도루코다움’을 정립했다."
+      },
+      "decisions": [
+        {
+          "en": "Brand core “Leading-Edge”: technology no one can easily match, plus the spirit to keep challenging.",
+          "ko": "브랜드 코어 ‘Leading-Edge’: 쉽게 범접할 수 없는 기술력과 멈추지 않는 도전 정신."
+        },
+        {
+          "en": "An extended-width logo signals global ambition; fine details come from the idea of the perfect cut.",
+          "ko": "넓게 펼친 Extended 스타일 로고로 글로벌 포부를, ‘완벽한 절삭’에서 온 디테일로 섬세함을 담았다."
+        },
+        {
+          "en": "Key visual from “drawing a stroke” (획을 긋다): one fine line stands for DORCO and the boundary others can’t cross.",
+          "ko": "키비주얼은 ‘획을 긋다’에서 출발했다. 섬세한 한 줄이 도루코 자체이자 타 브랜드가 넘볼 수 없는 경계다."
+        },
+        {
+          "en": "Heritage red used since 1955, renewed and paired with a metallic grey scale.",
+          "ko": "1955년부터 쓴 레드를 현대적으로 다듬고, 금속을 떠올리는 그레이 스케일을 더했다."
+        },
+        {
+          "en": "GT America for multilingual consistency; line icons from the key visual mark product USPs on packs.",
+          "ko": "다국어를 지원하는 GT America로 통일하고, 키비주얼 선에서 나온 라인 아이콘으로 패키지에 제품 특징을 표시했다."
+        },
+        {
+          "en": "A sub-brand modifier system and an optional colourful palette for product lines and seasons.",
+          "ko": "하위 브랜드 모디파이어 시스템과 제품군·시즌용 옵셔널 컬러 팔레트를 따로 두었다."
+        }
+      ],
+      "images": [
+        "https://storage.plus-ex.com/pr/img/experience/detail/dorco/img_1_Main.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/dorco/img_2_Industry_1.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/dorco/img_4_Logo.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/dorco/img_2_Industry_2.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/dorco/img_2_Industry_3.jpg"
+      ],
+      "embed": true,
+      "lang": "ko",
+      "headline": null,
+      "headlineLang": null
+    },
+    {
+      "id": "sam-reser",
+      "studio": "samseoul",
+      "brand": "RESER",
+      "title": "RESER",
+      "titleKo": "르세르",
+      "url": "https://samseoul.com/branding/reser",
+      "date": {
+        "published": "2024",
+        "basis": "Date field on SAM SEOUL project page",
+        "press": []
+      },
+      "sum": {
+        "en": "Slow ageing, not anti-ageing: a wordmark that visibly “subtracts” skincare steps.",
+        "ko": "안티에이징이 아니라 슬로우 에이징. 스킨케어 단계를 ‘덜어내는’ 과정을 워드마크로 그렸다."
+      },
+      "context": {
+        "en": "RESER is a skincare brand built on an “Equalizing System” that helps skin recover its own balance — oil and moisture, exfoliation and renewal, glycation and oxidation. Rather than more steps and ingredients, it proposes fewer, lighter steps, and SAM SEOUL carried that philosophy into the brand concept and visual identity.",
+        "ko": "르세르는 유수분, 각질과 재생, 당화와 산화 같은 피부 기전을 다뤄 피부 스스로 균형을 되찾게 하는 ‘이퀄라이징 시스템’을 바탕으로 한 스킨케어 브랜드다. 단계를 늘리기보다 가볍고 간결하게 덜어내는 방식을 제안하고, 샘서울이 이 철학을 브랜드 콘셉트와 비주얼 아이덴티티로 옮겼다."
+      },
+      "decisions": [
+        {
+          "en": "Positioning: healthy slow ageing to sustain today’s skin, not draining anti-ageing to return to the past.",
+          "ko": "포지셔닝: 과거로 돌아가려는 안티에이징이 아니라 오늘의 피부를 지키는 건강한 슬로우 에이징."
+        },
+        {
+          "en": "Brand idea: from heavy to light, from complex to simple.",
+          "ko": "브랜드 아이디어: 무거움에서 가벼움으로, 복잡함에서 간결함으로."
+        },
+        {
+          "en": "The wordmark expresses the act of taking away excess skincare steps.",
+          "ko": "워드마크는 과한 스킨케어 단계를 덜어내는 과정을 표현한다."
+        },
+        {
+          "en": "The visual system shows the skin’s balance and a sustainable cycle.",
+          "ko": "비주얼 시스템은 피부의 올바른 균형과 지속 가능한 순환을 시각화했다."
+        }
+      ],
+      "images": [
+        "https://framerusercontent.com/images/89TWGjLWB1BW9w5RyPsmPj7XuYA.jpg",
+        "https://framerusercontent.com/images/8Yqk8jMROvPR78Ni9Eq76leRuY.jpg",
+        "https://framerusercontent.com/images/Jwollfq7MTWVOgQHMpBexFX34Mc.jpg",
+        "https://framerusercontent.com/images/HVAOx6crLAstckNz6hRkq9ENNCY.jpg",
+        "https://framerusercontent.com/images/30R4ZRN5yAosrj9jlIL6TAJQ.jpg"
+      ],
+      "embed": true,
+      "lang": "ko",
+      "headline": "덜어냄 속에서 선명해지는 변화, 르세르",
+      "headlineLang": "ko"
+    },
+    {
+      "id": "sam-pulmuone",
+      "studio": "samseoul",
+      "brand": "Pulmuone",
+      "title": "Pulmuone",
+      "titleKo": "풀무원",
+      "url": "https://samseoul.com/branding/pulmuone",
+      "date": {
+        "published": "2025",
+        "basis": "Date field on SAM SEOUL project page",
+        "press": []
+      },
+      "sum": {
+        "en": "“Right food” redefined from product attributes to the value of choosing — a customer-facing identity system.",
+        "ko": "‘바른먹거리’를 제품의 속성에서 ‘선택의 가치’로. 고객이 알아보는 브랜드 아이덴티티 체계를 새로 만들었다."
+      },
+      "context": {
+        "en": "Pulmuone’s “바른먹거리” (right food) has long set the standard in Korean food — it first promoted organic food and introduced nutrition labelling. Today the idea spans convenience food, plant-based eating, animal welfare, food tech and sustainability, so SAM SEOUL built a Brand Identity System that lets customers recognise this changed identity.",
+        "ko": "풀무원의 ‘바른먹거리’는 유기농을 처음 알리고 영양성분 표시를 도입하는 등 오랫동안 식품 업계의 기준이었다. 이제 바른먹거리는 간편식, 식물성, 동물복지, 푸드테크, 지속가능성까지 넓어져 ‘선택’의 문제가 됐고, 샘서울은 바뀐 정체성을 고객이 직관적으로 알아볼 수 있는 BIS를 구축했다."
+      },
+      "decisions": [
+        {
+          "en": "Moves “right food” from what the product is to how it was made and what future it leads to.",
+          "ko": "바른먹거리의 의미를 ‘무엇을 먹느냐’에서 ‘어떻게 만들어졌고 어떤 미래로 이어지느냐’로 넓혔다."
+        },
+        {
+          "en": "Perception of “Pulmuone-ness” was tested from several angles and fed into both verbal and visual systems.",
+          "ko": "‘풀무원다움’에 대한 인식을 여러 각도로 검증해 언어와 시각 체계에 반영했다."
+        },
+        {
+          "en": "A graphic motif rooted in the Pulmuone symbol keeps internal communication consistent and efficient.",
+          "ko": "풀무원 심볼에서 뿌리를 둔 그래픽 모티프로 내부 커뮤니케이션의 효율과 일관성을 높였다."
+        },
+        {
+          "en": "Illustration, photography and applications make a trusted food company feel friendlier and more fun.",
+          "ko": "일러스트·사진·애플리케이션에서 전통 식품기업의 신뢰는 지키되 더 친근하고 즐겁게 보이도록 했다."
+        }
+      ],
+      "images": [
+        "https://framerusercontent.com/assets/7cR5dZNrNUvghE2y95HNKUH0I.jpg",
+        "https://framerusercontent.com/images/cO0EpPptdqk1CJaWplEQ7R5gho.jpg"
+      ],
+      "embed": true,
+      "lang": "ko",
+      "headline": "바른먹거리, 풀무원",
+      "headlineLang": "ko",
+      "video": {
+        "type": "vimeo",
+        "id": "1153999843",
+        "ratio": 1.6083
+      }
+    },
+    {
+      "id": "sam-teamcj",
+      "studio": "samseoul",
+      "brand": "TEAM CJ",
+      "title": "TEAM CJ",
+      "url": "https://samseoul.com/branding/team-cj",
+      "date": {
+        "published": "2025",
+        "basis": "Date field on SAM SEOUL project page",
+        "press": []
+      },
+      "sum": {
+        "en": "CJ’s sports sponsorship brand gets one dynamic identity across swimming, golf, skating and snowboarding.",
+        "ko": "CJ그룹 스포츠 후원 브랜드 TEAM CJ가 수영·골프·스케이팅·스노보드를 하나로 묶는 역동적인 아이덴티티를 얻었다."
+      },
+      "context": {
+        "en": "TEAM CJ is CJ Group’s sports sponsorship brand, backing athletes in swimming, golf, speed skating, snowboarding and more on the world stage. SAM SEOUL built a visual identity that carries their passion and challenge as one consistent experience and makes the vision of becoming global No.1 in sport clearer.",
+        "ko": "TEAM CJ는 수영, 골프, 스피드스케이팅, 스노보드 등 여러 종목 선수와 함께 세계 무대에 도전하는 CJ그룹의 스포츠 후원 브랜드다. 샘서울은 선수들의 열정과 도전을 하나의 일관된 경험으로 전하고 ‘스포츠 글로벌 No.1’ 비전을 선명하게 보여 주는 비주얼 아이덴티티를 만들었다."
+      },
+      "decisions": [
+        {
+          "en": "The system is built around athletes’ movement and ever-expanding possibility.",
+          "ko": "비주얼 시스템을 선수들의 움직임과 계속 확장되는 가능성을 중심으로 짰다."
+        },
+        {
+          "en": "CJ’s own brand assets are extended into a dynamic visual language specific to TEAM CJ.",
+          "ko": "CJ의 고유 브랜드 자산을 TEAM CJ만의 역동적인 시각 언어로 확장했다."
+        },
+        {
+          "en": "One identity links different sports and athletes while staying recognisable in match and content settings.",
+          "ko": "서로 다른 종목과 선수를 하나의 정체성으로 묶어, 경기장과 콘텐츠 어디서든 알아보이게 했다."
+        },
+        {
+          "en": "Scope covered design strategy, visual identity, applications and content design.",
+          "ko": "디자인 전략, 비주얼 아이덴티티, 애플리케이션, 콘텐츠 디자인까지 맡았다."
+        }
+      ],
+      "images": [
+        "https://framerusercontent.com/assets/bl86Mj082YnXjng2ouwL3wcX1s.jpg",
+        "https://framerusercontent.com/images/Bh5sUUE9J1V24hua2ctrcCOB4KY.jpg",
+        "https://framerusercontent.com/images/NtdCH5Woh9R23BNOXy9mI97m0NQ.jpg",
+        "https://framerusercontent.com/images/G5QfLLNCOvKb5tpF2Tazfea2g.jpg"
+      ],
+      "embed": true,
+      "lang": "ko",
+      "headline": "가능성에 대한 꿈과 도전, TEAM CJ",
+      "headlineLang": "ko",
+      "video": {
+        "type": "vimeo",
+        "id": "1168816071",
+        "ratio": 1.775
+      }
+    },
+    {
+      "id": "okgo-lbox",
+      "studio": "okgo",
+      "brand": "LBOX",
+      "title": "LBOX",
+      "titleKo": "엘박스",
+      "url": "https://okgocorp.com/works/x3ati6u5or9flv0i8para1c1",
+      "date": {
+        "published": null,
+        "basis": "STUDIO OKGO project page shows no publish date",
+        "press": []
+      },
+      "sum": {
+        "en": "A legal-tech platform’s “L” becomes two planes meeting at a point, in a transparent material for open information.",
+        "ko": "리걸테크 엘박스의 ‘L’을 두 면이 만나는 교차점으로, 투명한 소재로 법과 정보의 투명성을 표현했다."
+      },
+      "context": {
+        "en": "LBOX was founded in 2019 to tackle information asymmetry in Korea’s legal market with data, launching a court-decision research service in 2020 and growing into the country’s leading legal-tech platform. STUDIO OKGO rebranded it to signal technical strength while feeling trustworthy.",
+        "ko": "엘박스는 법률 정보의 비대칭을 데이터로 풀겠다며 2019년 설립돼, 2020년 판결문 리서치 서비스를 시작으로 한국 대표 리걸테크 플랫폼이 됐다. 스튜디오 오케이고는 기술력을 상징하면서도 신뢰가 느껴지도록 리브랜딩했다."
+      },
+      "decisions": [
+        {
+          "en": "In-depth interviews with about 20 people, staff and lawyer clients, led to the slogan “Where Law Meets People”.",
+          "ko": "내부 구성원과 고객 변호사 등 20여 명을 깊이 인터뷰해 ‘법과 사람이 만나는 곳(Where Law Meets People)’이라는 슬로건을 정했다."
+        },
+        {
+          "en": "The symbol reinterprets the L as two sides meeting at an intersection that points to a new place — technology meeting people.",
+          "ko": "심볼은 L을 두 면이 교차점에서 만나 새 지점을 가리키는 형태로 재해석해, 기술과 사람의 만남을 표현했다."
+        },
+        {
+          "en": "A transparent material stands for the transparency of law and information.",
+          "ko": "투명한 소재로 법과 정보의 투명성을 상징했다."
+        },
+        {
+          "en": "A motion version of the symbol works as a flexible tool for the brand’s technology anywhere.",
+          "ko": "모션을 입힌 심볼을 어디서든 기술력을 보여 주는 도구로 쓰게 했다."
+        }
+      ],
+      "images": [
+        "https://sgp1.digitaloceanspaces.com/okgo-v2-storage/Lbox_02_ca3a5ed966.jpg",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/Lbox_03_d1b697e736.png",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/Lbox_05_42b0d1b350.png",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/Lbox_06_44265eab21.png",
+        "https://okgo-v2-storage.sgp1.digitaloceanspaces.com/Lbox_07_4c148fef91.png"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": null,
+      "headlineLang": null,
+      "video": {
+        "type": "mp4",
+        "src": "https://player.vimeo.com/progressive_redirect/playback/1012622602/rendition/1080p/file.mp4?loc=external&signature=34557f80369f39ab2f9a0dca96c8e2f6892e282dfb6a9d2ff36b734d59391c37"
+      }
+    },
+    {
+      "id": "tn-therawave",
+      "studio": "tomandnick",
+      "brand": "THERAWAVE",
+      "title": "THERAWAVE",
+      "titleKo": "테라웨이브",
+      "url": "https://www.tomandnick.com/therawave",
+      "date": {
+        "published": null,
+        "basis": "Tom&Nick page shows project period 2025 Nov – 2026 Jul, not a publish date",
+        "press": []
+      },
+      "sum": {
+        "en": "A beauty device stops selling emotion and numbers, and sells how precisely its ultrasound is engineered.",
+        "ko": "감성적인 아름다움도, 스펙 숫자 경쟁도 아닌 ‘초음파를 얼마나 정밀하게 설계했는가’로 홈 뷰티 디바이스를 다시 세웠다."
+      },
+      "context": {
+        "en": "THERAWAVE (Therapy + Wave) is a home beauty device with its own Continuous Cross Ultrasound technology and Korea’s only official certification in its category. Its communication had leaned on abstract, emotional beauty, so customers missed its technical edge; Tom&Nick redefined its strengths and positioning from a competitive analysis.",
+        "ko": "테라웨이브(Therapy+Wave)는 독자 기술 ‘컨티뉴어스 교차 초음파’와 국내 유일의 공식 인증을 가진 홈 뷰티 디바이스다. 그런데 커뮤니케이션이 추상적·감성적 아름다움에 머물러 소비자가 기술 우위를 알아보지 못했고, 탐앤닉은 경쟁 분석을 바탕으로 강점과 포지셔닝을 다시 정의했다."
+      },
+      "decisions": [
+        {
+          "en": "Competitors fight on specs — number of frequencies, modes, run time — which hides real efficacy differences.",
+          "ko": "경쟁 브랜드는 주파수 개수·모드·사용 시간 같은 스펙 숫자로 싸우고 있어, 실제 효능 차이는 가려진다는 점을 짚었다."
+        },
+        {
+          "en": "New USP: multiple frequencies are the baseline; what matters is how precisely they are engineered and delivered.",
+          "ko": "새 USP: 여러 주파수는 기본일 뿐, 중요한 건 그 주파수를 얼마나 정밀하게 설계하고 전달하느냐다."
+        },
+        {
+          "en": "Positioned on a sophisticated ultrasound architecture that induces measurable skin responses.",
+          "ko": "측정 가능한 피부 반응을 이끌어 내는 정교한 초음파 설계를 중심으로 포지셔닝했다."
+        },
+        {
+          "en": "Brand identity developed to make the technology legible rather than abstract.",
+          "ko": "추상적인 이미지 대신 기술이 읽히도록 브랜드 아이덴티티를 개발했다."
+        }
+      ],
+      "images": [
+        "https://contents.sixshop.com/thumbnails/uploadedFiles/158797/default/image_1783555830322_2500.png",
+        "https://contents.sixshop.com/thumbnails/uploadedFiles/158797/default/image_1783556819890_2500.png",
+        "https://contents.sixshop.com/thumbnails/uploadedFiles/158797/default/image_1783555904456_2500.png",
+        "https://contents.sixshop.com/thumbnails/uploadedFiles/158797/default/image_1783555922185_2500.png"
+      ],
+      "embed": true,
+      "lang": "en",
       "headline": null,
       "headlineLang": null
     }
