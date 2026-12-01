@@ -147,6 +147,9 @@ function renderHome() {
 /* ---------- shared bits for detail pages ---------- */
 // Summaries (written for this dashboard): Korean leads, English follows smaller.
 const bi = (t) => `<p class="k-main">${esc(t.ko)}</p><p class="e-sub" lang="en">${esc(t.en)}</p>`;
+const langTog = () => `<span class="langtog" role="group" aria-label="Text language"><button type="button" data-lang="ko" class="${S.en ? '' : 'is-on'}">KO</button><button type="button" data-lang="en" class="${S.en ? 'is-on' : ''}">KO+EN</button></span>`;
+const applyLang = () => document.body.classList.toggle('en-off', !S.en);
+const h1cls = t => (t || '').length > 70 ? ' class="h1--long"' : '';
 const biLi = (t) => `<li><span class="k-main">${esc(t.ko)}</span><span class="e-sub" lang="en">${esc(t.en)}</span></li>`;
 const LANG = { en: ['English', '영어 원문'], ko: ['한국어', '한국어 원문'] };
 const badge = (st, p) => `<span class="badges"><span class="badge" style="background:${esc(st.color || '#eee')}">${esc(st.short || st.name)}</span>${p && isRecent(p) ? '<span class="badge badge--new">New</span>' : ''}</span>`;
@@ -228,8 +231,8 @@ async function renderProject(id) {
   const press = p.date.press.map(x => `<a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.outlet)}${x.date ? ' · ' + fmt(x.date) : ''}</a>`).join('');
   $('#content').innerHTML = `<div class="stack">
     <div class="pcard"><div class="hero__img">${badge(st, p)}<img src="${esc(p.images[0])}" alt="">${vid(p)}</div></div>
-    <div class="pcard"><div class="text"><p class="label">Summary</p>
-      <h1>${esc(p.title)}</h1>${p.titleKo ? `<span class="ko ko--title">${esc(p.titleKo)}</span>` : '<span class="spacer"></span>'}
+    <div class="pcard"><div class="text"><div class="labelrow"><p class="label">Summary</p>${langTog()}</div>
+      <h1${h1cls(p.title)}>${esc(p.title)}</h1>${p.titleKo ? `<span class="ko ko--title">${esc(p.titleKo)}</span>` : '<span class="spacer"></span>'}
       <div class="lead-wrap">${bi(p.sum)}</div></div>
       <div class="meta"><div><span>Brand</span>${esc(p.brand)}</div><div><span>Studio</span>${esc(st.name)}</div>
       <div><span>Published</span>${p.date.published ? fmt(p.date.published) : 'Not confirmed'}<span class="ko">${esc(p.date.basis)}</span></div>
@@ -258,20 +261,19 @@ async function renderNews(id) {
   $('#content').innerHTML = `<div class="stack">
     <div class="pcard"><div class="hero__img"><img src="${esc(n.images[0])}" alt=""></div></div>
     <div class="pcard"><div class="text">
-      <p class="label">${esc(n.sources.map(s => s.outlet).join(' · '))} · ${fmt(n.date)} · ${esc(catName(n.category) || (n.kind === 'rebrand' ? 'Rebrand' : 'Design practice'))}</p>
-      <h1 lang="${esc(n.headlineLang || 'en')}">${esc(n.headline || n.title.en)}</h1>${n.why ? `<p class="why-line"><span class="mute">Why it matters</span> ${esc(n.why)}</p>` : `<span class="ko ko--title">${esc(n.title.ko)}</span>`}
-      ${n.outletSummary ? `<blockquote class="outlet" lang="${esc((n.sources.find(s => s.outlet === n.outletSummary.outlet) || {}).lang || 'en')}">“${esc(n.outletSummary.text)}”<small>Outlet’s summary — ${esc(n.outletSummary.outlet)}</small></blockquote>` : ''}
-      <h3>What happened</h3>${bi(n.happened)}
+      <div class="labelrow"><p class="label">${esc(n.sources.map(s => s.outlet).join(' · '))} · ${fmt(n.date)} · ${esc(catName(n.category) || (n.kind === 'rebrand' ? 'Rebrand' : 'Design practice'))}</p>${langTog()}</div>
+      <h1 lang="${esc(n.headlineLang || 'en')}"${h1cls(n.headline || n.title.en)}>${esc(n.headline || n.title.en)}</h1>${n.why ? `<p class="why-line"><span class="mute">Why it matters</span> ${esc(n.why)}</p>` : `<span class="ko ko--title">${esc(n.title.ko)}</span>`}
+      <h3 class="h3--gap">What happened</h3>${bi(n.happened)}
     </div></div>
     <div class="two">
       <div class="pcard text"><h3>What changed</h3><ul>${n.changed.map(biLi).join('')}</ul></div>
-      <div class="pcard text"><h3>Worth noticing</h3>${bi(n.notice)}
+      <div class="pcard text notice"><h3>Worth noticing</h3>${bi(n.notice)}
       ${n.debate ? `<h3 style="margin-top:28px">How the coverage differs</h3>${bi(n.debate)}` : ''}
       ${rel ? `<p style="margin-top:20px"><a class="btn" href="#p/${rel.id}">Studio project: ${esc(rel.title)} · ${esc(byStudio[rel.studio].name)}</a></p>` : ''}</div>
     </div>
     <div class="figs">${n.images.slice(1).map(s => `<div class="pcard"><img src="${esc(s)}" alt="" loading="lazy"></div>`).join('')}</div>
     <div class="pcard"><div class="text" style="padding-bottom:8px"><h3>Original sources</h3></div>
-      ${n.sources.map((s, i) => `<div class="src" data-i="${i}"><div>${esc(s.outlet)}${s.date ? ' · ' + fmt(s.date) : ''} <span class="mute">· ${LANG[s.lang || 'en'][0]}</span></div>
+      ${n.sources.map((s, i) => `<div class="src" data-i="${i}"><div>${esc(s.outlet)}${s.date ? ' · ' + fmt(s.date) : ''} <span class="mute">· ${LANG[s.lang || 'en'][0]}</span>${n.outletSummary && n.outletSummary.outlet === s.outlet ? `<span class="src__dek" lang="${esc(s.lang || 'en')}">“${esc(n.outletSummary.text)}”</span>` : ''}</div>
       <div class="row" style="display:flex;gap:8px;flex-shrink:0"><a class="btn btn--dark" href="${esc(s.url)}" target="_blank" rel="noopener">Open site</a></div></div>`).join('')}
     </div>
     <div id="embed"></div>
@@ -363,6 +365,8 @@ document.addEventListener('click', e => {
   const dn = e.target.closest('.framedone'); if (dn) dn.parentElement.classList.remove('is-live');
 });
 document.addEventListener('click', async e => {
+  const lb = e.target.closest('[data-lang]');
+  if (lb) { S.en = lb.dataset.lang === 'en'; store.set({ en: S.en }); applyLang(); document.querySelectorAll('[data-lang]').forEach(x => x.classList.toggle('is-on', x.dataset.lang === lb.dataset.lang)); return; }
   if (e.target.closest('#alertsBtn')) { renderStudios(); $('#sheet').hidden = false; return; }
   if (e.target.closest('#moreNews')) { moreNews = true; renderNav(); return; }
   if (e.target.closest('[data-allnew]')) { filter = 'new'; if (location.hash === '#all') renderAll(); else location.hash = '#all'; return; }
@@ -385,6 +389,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape' && location.h
   [P, N] = await Promise.all([fetch('data/projects.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.json()), fetch('data/news.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.json())]);
   P.studios.forEach(s => byStudio[s.id] = s);
   S = await store.get() || {};
+  applyLang();
   const fs = { ...(S.firstSeen || {}) }, first = !S.firstSeen, today = new Date().toISOString().slice(0, 10);
   for (const p of P.projects) if (!fs[p.id]) {
     const d = eff(p);

@@ -262,3 +262,21 @@ img{display:block;width:100%;height:100%;object-fit:cover;background:var(--tint)
 .frameshield span,.frameshield:hover span{background:#F6E94A;color:#111;box-shadow:0 2px 10px rgba(0,0,0,.18)}
 .framedone{background:#F6E94A;color:#111;box-shadow:0 2px 10px rgba(0,0,0,.18)}
 .newscats{flex-wrap:wrap;overflow:visible;row-gap:6px}
+/* reading hierarchy: KO first, EN optional */
+body.en-off .text .e-sub{display:none}
+.text .k-main{font-weight:500}
+.text li .k-main{font-weight:500}
+.why-line{font-weight:600;font-size:17px;margin:14px 0 0}
+.why-line .mute{font-weight:400}
+.notice .k-main{font-weight:600}
+.text .e-sub{margin-top:8px}
+.text h3.h3--gap{margin-top:32px}
+.text h1.h1--long{font-size:26px;line-height:1.18;max-width:30em}
+.labelrow{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.labelrow .label{margin-bottom:12px}
+.langtog{display:inline-flex;flex:none;background:#fff;border-radius:28px;padding:2px}
+.langtog button{border:0;background:transparent;font:inherit;font-size:11px;height:24px;padding:0 10px;border-radius:24px;color:var(--mute);cursor:pointer}
+.langtog button.is-on{background:#000;color:#fff}
+.src__dek{display:block;color:var(--mute);font-size:13px;margin-top:4px;max-width:46em}
+body.en-off .text ul{gap:14px}
+@media (max-width:760px){.text h1.h1--long{font-size:21px}}
