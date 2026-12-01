@@ -2,7 +2,7 @@
   "checked": "2026-12-01",
   "target": {
     "global": 33,
-    "asia": 17
+    "asia": 19
   },
   "studios": [
     {
@@ -82,8 +82,8 @@
       "id": "plusx",
       "name": "Plus X",
       "region": "asia",
-      "work": "https://plus-ex.com/",
-      "note": "Official site is canvas-based; project read via Design+",
+      "work": "https://www.plus-ex.com/experience",
+      "note": "Project list at /experience (links like /experience#essenherb); each case study is readable at https://www.plus-ex.com/source/iframe/portfolio/<slug>.html",
       "short": "Plus X",
       "color": "#E3F6BF"
     },
@@ -2807,6 +2807,115 @@
         "id": "1231566199",
         "ratio": 1.0
       }
+    },
+    {
+      "id": "px-essenherb",
+      "studio": "plusx",
+      "brand": "Essenherb",
+      "title": "Essenherb",
+      "titleKo": "에센허브",
+      "url": "https://www.plus-ex.com/source/iframe/portfolio/essenherb.html",
+      "date": {
+        "published": null,
+        "basis": "Plus X project page shows no date",
+        "press": []
+      },
+      "sum": {
+        "en": "A vegan skincare brand heading to the US swaps an ingredient-led look for “Energy Skincare”.",
+        "ko": "미국 진출을 앞둔 비건 스킨케어 브랜드가 원료 중심 이미지를 버리고 ‘Energy Skincare’로 다시 섰다."
+      },
+      "context": {
+        "en": "Essenherb is a Korean vegan skincare brand known for its “Botanical Skincare” slogan. Ahead of a 2026 push into the US and global markets, Plus X judged that its static, ingredient-led image would not stand out in the K-beauty wave, and rebuilt the brand core and visual identity.",
+        "ko": "에센허브는 ‘Botanical Skincare’ 슬로건으로 알려진 국내 비건 스킨케어 브랜드다. 2026년 미국 중심의 글로벌 진출을 앞두고, Plus X는 원료 중심의 정적인 이미지로는 K-뷰티 흐름 속에서 빠르게 각인되기 어렵다고 보고 브랜드 코어와 비주얼 아이덴티티를 새로 만들었다."
+      },
+      "decisions": [
+        {
+          "en": "Brand core “Energy Skincare”: nature’s vitality turned into skin vitality, linking ingredients, product, efficacy and customer.",
+          "ko": "브랜드 코어 ‘Energy Skincare’: 자연의 생명력을 피부의 활력으로 바꾼다는 개념으로 원료·제품·효능·고객 경험을 하나로 이었다."
+        },
+        {
+          "en": "The logo mixes flowing curves with firm straight lines — natural energy plus technical precision.",
+          "ko": "로고는 유려한 곡선과 견고한 직선을 섞어 자연의 에너지와 정교한 기술력을 함께 보여 준다."
+        },
+        {
+          "en": "Letters sit as if aligned to the top, a distinctive structure that signals high standards.",
+          "ko": "글자가 위쪽으로 정렬된 듯한 독특한 배치로 타협하지 않는 품질 기준을 표현했다."
+        },
+        {
+          "en": "The same top-aligned structure drives a modular grid for graphics and photography across formats.",
+          "ko": "로고의 상단 정렬 구조를 모듈 그리드에 그대로 적용해, 다양한 판형의 그래픽·사진에 일관되게 쓴다."
+        },
+        {
+          "en": "Applications use logo, colour and type boldly and densely, from key visuals to packaging and goods.",
+          "ko": "키비주얼, 패키지, 굿즈까지 로고·컬러·서체를 대담하고 밀도 있게 써서 브랜드다운 인상을 만든다."
+        }
+      ],
+      "images": [
+        "https://storage.plus-ex.com/pr/img/experience/detail/essenherb/img_1_main.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/essenherb/img_6_logo.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/essenherb/img_12_kv.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/essenherb/img_19_package%20all.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/essenherb/img_10_color%20system.jpg"
+      ],
+      "embed": true,
+      "lang": "ko",
+      "headline": null,
+      "headlineLang": null
+    },
+    {
+      "id": "px-kt",
+      "studio": "plusx",
+      "brand": "KT",
+      "title": "KT Visual Identity",
+      "titleKo": "KT 비주얼 아이덴티티",
+      "url": "https://www.plus-ex.com/source/iframe/portfolio/kt.html",
+      "date": {
+        "published": null,
+        "basis": "Plus X project page shows no date",
+        "press": []
+      },
+      "sum": {
+        "en": "“Intelligent Flow”: KT’s flag logo becomes a flowing system for its turn into an AI company.",
+        "ko": "‘Intelligent Flow’: KT의 깃발 로고를, AI 기업으로 전환하는 흐름의 시스템으로 풀었다."
+      },
+      "context": {
+        "en": "KT has connected Korea through its telecom network for 40 years. As it declared a shift to becoming an AI company, it needed a visual language that keeps its heritage while expressing endless expansion. Plus X found that essence in the flag of the CI and turned it into the principle “Intelligent Flow”.",
+        "ko": "KT는 40년간 통신망으로 사회와 사람을 이어 온 기업이다. AI 기업으로의 대전환을 선언하면서, 헤리티지를 이어가되 미래로의 확장을 담을 새 시각 언어가 필요했다. Plus X는 CI의 깃발(Flag)에서 끝없는 변화와 연결의 흐름(Flow)을 찾아 ‘Intelligent Flow’라는 원칙으로 정립했다."
+      },
+      "decisions": [
+        {
+          "en": "The flag’s crossing straight and curved lines stand for “Connecting Flow”; the K’s diagonal turning outward stands for “Transforming Flow”.",
+          "ko": "깃발의 직선·곡선 교차는 ‘연결의 흐름’, K의 사선획에서 방향을 바꿔 뻗는 인상은 ‘전환의 흐름’을 상징한다."
+        },
+        {
+          "en": "Core graphics use curving lines and planes with soft gradients and light — named “Ambient Texture”.",
+          "ko": "코어 그래픽은 선과 면의 곡선 흐름에 부드러운 그라데이션과 빛이 맺힌 물성을 더한 ‘Ambient Texture’로 표현했다."
+        },
+        {
+          "en": "Colour: group Red as primary with Purple, Blue and Teal matching colours, each in Pale/Bright/Basic/Dark/Deep steps.",
+          "ko": "컬러: 그룹을 상징하는 Red를 중심으로 Purple·Blue·Teal을 매칭 컬러로 두고, 각각 Pale·Bright·Basic·Dark·Deep 단계로 확장했다."
+        },
+        {
+          "en": "KT Flow Sans, a new group typeface by Sandoll, has squarish counters mixing straight and curve to match the CI.",
+          "ko": "산돌이 새로 만든 그룹 전용 서체 KT Flow Sans는 직선과 곡선이 섞인 스퀘어리시한 속공간으로 CI와 일체감을 준다."
+        },
+        {
+          "en": "3D AI icons for each sub-service use Ambient Texture with service colours, plus an in-house icon generation system.",
+          "ko": "하위 서비스별 3D AI 아이콘에 Ambient Texture와 서비스 고유 컬러를 입히고, 내부에서 직접 돌리는 아이콘 생성 시스템을 만들었다."
+        }
+      ],
+      "images": [
+        "https://storage.plus-ex.com/pr/img/experience/detail/ktvi/main_hero.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/ktvi/img01.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/ktvi/img02.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/ktvi/img04.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/ktvi/img12.jpg",
+        "https://storage.plus-ex.com/pr/img/experience/detail/ktvi/img13.jpg"
+      ],
+      "embed": true,
+      "lang": "ko",
+      "headline": null,
+      "headlineLang": null
     }
   ]
 }
