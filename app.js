@@ -247,15 +247,15 @@ async function trToggle(btn) {
   } catch (e) { toast('Translation unavailable · 번역을 쓸 수 없어요'); btn.textContent = 'Translate'; return; }
   if (!item.classList.contains('is-open')) { item.classList.add('is-open'); const tg = item.querySelector('[data-toggle-orig]'); if (tg) tg.textContent = '−'; mountFrame(wrap); }
   wrap.dataset.trs = 'on'; btn.textContent = 'Translating…'; btn.classList.add('is-on');
-  trSend(wrap, true);
-  const f = wrap.querySelector('iframe'); f.addEventListener('load', () => { if (wrap.dataset.trs === 'on') setTimeout(() => trSend(wrap, true), 300); }, { once: true });
+  // Send once: now if the page inside is already listening, otherwise when it says "ready".
+  const f = wrap.querySelector('iframe'); if (f && f.dataset.ready === '1') trSend(wrap, true);
 }
 window.addEventListener('message', e => {
   if (!e.data || e.data.desk !== 'tr-status') return;
   const f = [...document.querySelectorAll('.framewrap iframe')].find(x => x.contentWindow === e.source); if (!f) return;
   const wrap = f.closest('.framewrap'), btn = wrap.closest('.srcitem').querySelector('[data-trbtn]'); if (!btn) return;
   const st = e.data.state;
-  if (st === 'ready' && wrap.dataset.trs === 'on') trSend(wrap, true);
+  if (st === 'ready') { f.dataset.ready = '1'; if (wrap.dataset.trs === 'on') trSend(wrap, true); }
   if (st === 'working') btn.textContent = 'Translating…';
   if (st === 'done') btn.textContent = 'Show original';
   if (st === 'unsupported' || st === 'error') { wrap.dataset.trs = 'off'; btn.textContent = 'Translate'; btn.classList.remove('is-on'); toast('This page couldn’t be translated here — use Open site and Chrome’s translate · 여기서는 번역이 안 돼요. Open site에서 크롬 번역을 써 주세요'); }
