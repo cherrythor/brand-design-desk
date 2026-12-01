@@ -1,6 +1,6 @@
 {
   "name": "LMNT Design Desk",
-  "short_name": "LMNT Desk",
+  "short_name": "Design Desk",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
