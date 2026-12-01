@@ -58,7 +58,7 @@ function renderNav(activeId) {
   const all = N.items;
   const items = newsCat === 'all' ? all : all.filter(it => it.category === newsCat);
   const n = alertCount();
-  let h = `<div class="card card--info"><div class="info__text"><div>Design news</div><div class="mute">Sources checked ${fmt(N.checked)}</div></div>
+  let h = `<div class="card card--info"><div class="info__text"><div>Settings</div><div class="mute">Sources checked ${fmt(N.checked)}</div></div>
     <button class="pill pill--white" id="alertsBtn" type="button">Alerts <span class="mute">${n}</span></button></div>`;
   // Three picks from today's news, shown as small square thumbnails.
   const picks = ((N.brief || {}).picks || []).map(id => all.find(x => x.id === id)).filter(Boolean).slice(0, 3);
