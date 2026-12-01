@@ -2,7 +2,7 @@
 // 1) Toolbar click opens (or focuses) the dashboard tab.
 // 2) "frameable": reads a page's response headers to tell whether it allows embedding.
 
-const DASH = 'https://cherrythor.github.io/brand-design-desk/';
+const DASH = 'https://cherrythor.github.io/lmnt-design-desk/';
 
 chrome.action.onClicked.addListener(async () => {
   const [t] = await chrome.tabs.query({ url: DASH + '*' });
