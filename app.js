@@ -62,7 +62,7 @@ function renderNav(activeId) {
     <button class="pill pill--white" id="alertsBtn" type="button">Alerts <span class="mute">${n}</span></button></div>`;
   // Three picks from today's news, shown as small square thumbnails.
   const picks = ((N.brief || {}).picks || []).map(id => all.find(x => x.id === id)).filter(Boolean).slice(0, 3);
-  if (picks.length) h += `<div class="card card--picks">${picks.map(it => `<a class="pick${(S.readNews || {})[it.id] ? ' is-read' : ''}" href="#n/${it.id}" title="${esc(it.headline || it.title.en)}"><img src="${esc(it.thumb)}" alt="" loading="lazy"><span>${esc(it.headline || it.title.en)}</span></a>`).join('')}</div>`;
+  if (picks.length) h += `<div class="card card--picks"><div class="picks__head">Recommended</div>${picks.map(it => `<a class="pick${(S.readNews || {})[it.id] ? ' is-read' : ''}" href="#n/${it.id}" title="${esc(it.headline || it.title.en)}"><img src="${esc(it.thumb)}" alt="" loading="lazy"><span>${esc(it.headline || it.title.en)}</span></a>`).join('')}</div>`;
   const cats = (N.categories || []).filter(c => all.some(it => it.category === c.id));
   if (cats.length) h += `<div class="newscats">${[{ id: 'all', name: 'All' }, ...cats].map(c => `<button type="button" class="chip${newsCat === c.id ? ' is-on' : ''}" data-ncat="${c.id}">${esc(c.name)}${c.id === 'all' ? '' : ` <span>${all.filter(it => it.category === c.id).length}</span>`}</button>`).join('')}</div>`;
   items.forEach((it, i) => {
@@ -258,7 +258,7 @@ async function renderNews(id) {
   $('#content').innerHTML = `<div class="stack">
     <div class="pcard"><div class="hero__img"><img src="${esc(n.images[0])}" alt=""></div></div>
     <div class="pcard"><div class="text">
-      <p class="label">${esc(n.sources.map(s => s.outlet).join(' · '))} · ${fmt(n.date)} · ${n.kind === 'rebrand' ? 'Rebrand' : 'Design practice'}</p>
+      <p class="label">${esc(n.sources.map(s => s.outlet).join(' · '))} · ${fmt(n.date)} · ${esc(catName(n.category) || (n.kind === 'rebrand' ? 'Rebrand' : 'Design practice'))}</p>
       <h1 lang="${esc(n.headlineLang || 'en')}">${esc(n.headline || n.title.en)}</h1>${n.why ? `<p class="why-line"><span class="mute">Why it matters</span> ${esc(n.why)}</p>` : `<span class="ko ko--title">${esc(n.title.ko)}</span>`}
       ${n.outletSummary ? `<blockquote class="outlet" lang="${esc((n.sources.find(s => s.outlet === n.outletSummary.outlet) || {}).lang || 'en')}">“${esc(n.outletSummary.text)}”<small>Outlet’s summary — ${esc(n.outletSummary.outlet)}</small></blockquote>` : ''}
       <h3>What happened</h3>${bi(n.happened)}
