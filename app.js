@@ -164,7 +164,7 @@ async function frameable(url, fallback) {
 // A shield sits over the page until it is clicked, so scrolling the dashboard never gets caught inside it.
 function mountFrame(w) {
   if (w.querySelector('iframe')) return;
-  w.innerHTML = `<iframe class="frame" src="${esc(w.dataset.src)}" referrerpolicy="no-referrer" lang="${esc(w.dataset.lang)}"></iframe><button class="frameshield" type="button"><span>Click to scroll the original</span></button><button class="framedone" type="button">Done</button>`;
+  w.innerHTML = `<iframe class="frame" src="${esc(w.dataset.src)}" referrerpolicy="no-referrer" allow="translator" lang="${esc(w.dataset.lang)}"></iframe><button class="frameshield" type="button"><span>Click to scroll the original</span></button><button class="framedone" type="button">Done</button>`;
   w.addEventListener('mouseleave', () => w.classList.remove('is-live'));
 }
 
@@ -226,9 +226,40 @@ async function wireSources(list) {
       const b = document.createElement('button'); b.className = 'btn btn--icon'; b.dataset.toggleOrig = ''; b.textContent = '+';
       b.setAttribute('aria-label', 'Show or hide the original here');
       item.querySelector('.row').prepend(b);
+      // Translate the embedded original in place (needs the extension and Chrome's on-device translator).
+      if (hasExt() && 'Translator' in self && (s.lang || 'en') !== 'ko') {
+        const t = document.createElement('button'); t.className = 'btn btn--tr'; t.dataset.tr = s.lang || 'en'; t.textContent = 'Translate';
+        b.after(t);
+      }
     }
   }
 }
+// ---- in-frame translation ----
+const trSend = (wrap, on) => { const f = wrap.querySelector('iframe'); if (f && f.contentWindow) f.contentWindow.postMessage({ desk: 'tr', on, from: wrap.dataset.lang || 'en', to: 'ko' }, '*'); };
+async function trToggle(btn) {
+  const item = btn.closest('.srcitem'), wrap = item.querySelector('.framewrap');
+  if (wrap.dataset.tr === 'on') { wrap.dataset.tr = 'off'; trSend(wrap, false); btn.textContent = 'Translate'; btn.classList.remove('is-on'); return; }
+  try {
+    const opt = { sourceLanguage: btn.dataset.tr, targetLanguage: 'ko' };
+    const a = await Translator.availability(opt);
+    if (a === 'unavailable') { toast('This language can’t be translated on this computer · 이 언어는 번역할 수 없어요'); return; }
+    if (a !== 'available') { btn.textContent = 'Downloading…'; await Translator.create(opt); }
+  } catch (e) { toast('Translation unavailable · 번역을 쓸 수 없어요'); btn.textContent = 'Translate'; return; }
+  if (!item.classList.contains('is-open')) { item.classList.add('is-open'); const tg = item.querySelector('[data-toggle-orig]'); if (tg) tg.textContent = '−'; mountFrame(wrap); }
+  wrap.dataset.tr = 'on'; btn.textContent = 'Translating…'; btn.classList.add('is-on');
+  trSend(wrap, true);
+  const f = wrap.querySelector('iframe'); f.addEventListener('load', () => { if (wrap.dataset.tr === 'on') setTimeout(() => trSend(wrap, true), 300); }, { once: true });
+}
+window.addEventListener('message', e => {
+  if (!e.data || e.data.desk !== 'tr-status') return;
+  const f = [...document.querySelectorAll('.framewrap iframe')].find(x => x.contentWindow === e.source); if (!f) return;
+  const wrap = f.closest('.framewrap'), btn = wrap.closest('.srcitem').querySelector('[data-tr]'); if (!btn) return;
+  const st = e.data.state;
+  if (st === 'ready' && wrap.dataset.tr === 'on') trSend(wrap, true);
+  if (st === 'working') btn.textContent = 'Translating…';
+  if (st === 'done') btn.textContent = 'Show original';
+  if (st === 'unsupported' || st === 'error') { wrap.dataset.tr = 'off'; btn.textContent = 'Translate'; btn.classList.remove('is-on'); toast('This page couldn’t be translated here — use Open site and Chrome’s translate · 여기서는 번역이 안 돼요. Open site에서 크롬 번역을 써 주세요'); }
+});
 
 /* ---------- project detail ---------- */
 async function markRead(id) { S.read = { ...(S.read || {}), [id]: Date.now() }; await store.set({ read: S.read }); }
@@ -353,8 +384,9 @@ document.addEventListener('click', e => {
   const dn = e.target.closest('.framedone'); if (dn) dn.parentElement.classList.remove('is-live');
 });
 document.addEventListener('click', async e => {
-  const lb = e.target.closest('[data-lang]');
-  if (lb) { S.en = lb.dataset.lang === 'en'; store.set({ en: S.en }); applyLang(); document.querySelectorAll('[data-lang]').forEach(x => x.classList.toggle('is-on', x.dataset.lang === lb.dataset.lang)); return; }
+  const trb = e.target.closest('[data-tr]'); if (trb) { trToggle(trb); return; }
+  const lb = e.target.closest('.langtog [data-lang]');
+  if (lb) { S.en = lb.dataset.lang === 'en'; store.set({ en: S.en }); applyLang(); document.querySelectorAll('.langtog [data-lang]').forEach(x => x.classList.toggle('is-on', x.dataset.lang === lb.dataset.lang)); return; }
   if (e.target.closest('#alertsBtn')) { renderStudios(); $('#sheet').hidden = false; return; }
   if (e.target.closest('#moreNews')) { moreNews = true; renderNav(); return; }
   if (e.target.closest('[data-allnew]')) { filter = 'new'; if (location.hash === '#all') renderAll(); else location.hash = '#all'; return; }
