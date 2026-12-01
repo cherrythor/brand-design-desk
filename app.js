@@ -106,8 +106,8 @@ function card(p, i, opts = {}) {
   return {
     href: '#p/' + p.id, big: !!opts.big, cls: (S.read || {})[p.id] ? 'is-read' : '',
     html: `<div class="m-img" style="aspect-ratio:${ratio}">${badge(st)}<img src="${esc(p.images[0])}" alt="" loading="lazy"></div>
-      <div class="m-cap"><span class="m-title">${esc(p.title)}</span>${isNew(p) ? '<span class="new">New</span>' : ''} <span class="mute">${esc(st.name)}</span>
-      ${opts.desc ? `<span class="m-desc">${esc(p.sum.en)}</span>` : (p.titleKo ? `<span class="ko">${esc(p.titleKo)}</span>` : '')}</div>`
+      <div class="m-cap"><span class="m-title">${esc(p.title)}</span>${isNew(p) ? '<span class="new">New</span>' : ''}
+      <span class="m-desc">${esc(p.sum.ko)}</span></div>`
   };
 }
 const homeCols = () => innerWidth <= 768 ? 1 : innerWidth <= 1100 ? 2 : 3;
@@ -120,8 +120,7 @@ function renderHome() {
   const st = byStudio[hero.studio];
   $('#content').innerHTML = `
   <a class="pcard hero" href="#p/${hero.id}"><div class="hero__img">${badge(st)}<img src="${esc(hero.images[0])}" alt=""></div>
-    <div class="hero__cap"><div><p class="label">Latest confirmed project${isNew(hero) ? '<span class="new">New</span>' : ''}</p><h2>${esc(hero.title)}</h2><span class="mute">${esc(st.name)} · ${esc(dateLine(hero))}</span>
-    <span class="ko">${esc(hero.sum.ko)}</span></div></div></a>
+    <div class="hero__cap"><div><p class="label">Latest confirmed project${isNew(hero) ? '<span class="new">New</span>' : ''}</p><h2>${esc(hero.title)}</h2><p class="hero__head">${esc(hero.sum.ko)}</p><span class="mute">${esc(dateLine(hero))}</span></div></div></a>
   <p class="sect">Earlier work from followed studios <span class="mute">· ${list.length - 1}</span></p>
   <div class="masonry" id="homeGrid"></div>`;
   layoutHome();
