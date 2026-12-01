@@ -238,7 +238,7 @@ window.addEventListener('hashchange', route);
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && location.hash === '#all') location.hash = '#home'; });
 
 (async () => {
-  [P, N] = await Promise.all([fetch('data/projects.json').then(r => r.json()), fetch('data/news.json').then(r => r.json())]);
+  [P, N] = await Promise.all([fetch('data/projects.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.json()), fetch('data/news.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.json())]);
   P.studios.forEach(s => byStudio[s.id] = s);
   S = await store.get() || {};
   const fs = { ...(S.firstSeen || {}) }, first = !S.firstSeen, today = new Date().toISOString().slice(0, 10);
