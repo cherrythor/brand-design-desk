@@ -289,3 +289,7 @@ body.en-off .text ul{gap:14px}
 .why-line .mute{display:block;margin:0 0 4px;font-size:12px}
 .why-line p{font-weight:600;margin:0}
 .btn--tr.is-on{background:#E8FFE0;border-color:#E8FFE0}
+
+/* news issue: Latest / Previous toggle (same pill as KO / KO+EN) */
+.card--issue{display:flex;justify-content:space-between;align-items:center;min-height:0;padding:10px 12px 10px 16px;font-size:13px}
+.card--issue:hover{background:var(--card)}

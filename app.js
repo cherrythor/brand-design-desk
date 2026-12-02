@@ -52,18 +52,28 @@ function alertCount() {
   return unread + P.projects.filter(isNew).length;
 }
 let moreNews = false;
+// News comes out as issues (Mon & Thu). news.json holds the latest issue and, under "previous", the one before.
+// The toggle always starts on Latest; it is not remembered between visits.
+let issue = 'latest';
+const ISS = () => (issue === 'previous' && N.previous) ? N.previous : N;
+const issueOf = id => N.items.some(x => x.id === id) ? 'latest' : (N.previous && N.previous.items.some(x => x.id === id)) ? 'previous' : null;
+const findNews = id => N.items.find(x => x.id === id) || (N.previous ? N.previous.items.find(x => x.id === id) : null);
+const issueDate = d => { if (!d) return ''; const t = new Date(d + 'T00:00:00'); return `${['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][t.getDay()]} ${t.getDate()} ${MON[t.getMonth()]}`; };
+const issueTog = () => N.previous ? `<span class="langtog issuetog" role="group" aria-label="News issue"><button type="button" data-issue="latest" class="${issue === 'latest' ? 'is-on' : ''}">Latest</button><button type="button" data-issue="previous" class="${issue === 'previous' ? 'is-on' : ''}">Previous</button></span>` : '';
 let newsCat = 'all';
 const catColor = id => ((N.categories || []).find(c => c.id === id) || {}).color || '';
 const catPill = id => id ? `<button type="button" class="catpill" data-ncat="${esc(id)}" style="background:${esc(catColor(id))}">${esc(catName(id))}</button>` : '';
 const catName = id => ((N.categories || []).find(c => c.id === id) || {}).name || '';
 function renderNav(activeId) {
-  const all = N.items;
+  const cur = ISS(), all = cur.items;
+  if (newsCat !== 'all' && !all.some(it => it.category === newsCat)) newsCat = 'all';
   const items = newsCat === 'all' ? all : all.filter(it => it.category === newsCat);
   const n = alertCount();
   let h = `<div class="card card--info"><div class="info__text"><div>Settings</div><div class="mute">Sources checked ${fmt(N.checked)}</div></div>
     <button class="pill pill--white" id="alertsBtn" type="button">Alerts <span class="mute">${n}</span></button></div>`;
+  h += `<div class="card card--issue"><div>Design news <span class="mute">· ${esc(issueDate(cur.issue || (cur.brief || {}).date || cur.checked))}</span></div>${issueTog()}</div>`;
   // Three picks from today's news, shown as small square thumbnails.
-  const picks = ((N.brief || {}).picks || []).map(id => all.find(x => x.id === id)).filter(Boolean).slice(0, 3);
+  const picks = ((cur.brief || {}).picks || []).map(id => all.find(x => x.id === id)).filter(Boolean).slice(0, 3);
   if (picks.length) h += `<div class="card card--picks"><div class="picks__head">Recommended</div>${picks.map(it => `<a class="pick${(S.readNews || {})[it.id] ? ' is-read' : ''}" href="#n/${it.id}" title="${esc(it.headline || it.title.en)}"><img src="${esc(it.thumb)}" alt="" loading="lazy"><span>${esc(it.headline || it.title.en)}</span></a>`).join('')}</div>`;
   const cats = (N.categories || []).filter(c => all.some(it => it.category === c.id));
   if (cats.length) h += `<div class="newscats">${[{ id: 'all', name: 'All' }, ...cats].map(c => `<button type="button" class="chip${newsCat === c.id ? ' is-on' : ''}" data-ncat="${c.id}"${c.color && newsCat !== c.id ? ` style="background:${esc(c.color)}"` : ''}>${esc(c.name)}${c.id === 'all' ? '' : ` <span>${all.filter(it => it.category === c.id).length}</span>`}</button>`).join('')}</div>`;
@@ -289,7 +299,8 @@ async function renderProject(id) {
 
 /* ---------- news detail ---------- */
 async function renderNews(id) {
-  const n = N.items.find(x => x.id === id); if (!n) return renderHome();
+  const n = findNews(id); if (!n) return renderHome();
+  issue = issueOf(id) || 'latest';
   S.readNews = { ...(S.readNews || {}), [n.id]: Date.now() }; store.set({ readNews: S.readNews });
   renderNav(n.id);
   const rel = n.project ? P.projects.find(p => p.id === n.project) : null;
@@ -371,7 +382,7 @@ function route() {
   const MOVED = { 'n/visa': 'p/base-visa', 'n/nubank-nusans': 'p/koto-nubank' };
   if (MOVED[h]) { location.replace('#' + MOVED[h]); return; }
   if (h.startsWith('p/') && !P.projects.some(p => p.id === h.slice(2))) { location.replace('#home'); return; }
-  if (h.startsWith('n/') && !N.items.some(n => n.id === h.slice(2))) { location.replace('#home'); return; }
+  if (h.startsWith('n/') && !findNews(h.slice(2))) { location.replace('#home'); return; }
   if (h.startsWith('p/')) { renderNav(); renderProject(h.slice(2)); window.scrollTo(0, 0); return; }
   if (h.startsWith('n/')) { renderNews(h.slice(2)); return; }
   if (h === 'check') { renderNav(); renderCheck(); return; }
@@ -388,6 +399,8 @@ document.addEventListener('click', async e => {
   const lb = e.target.closest('.langtog [data-lang]');
   if (lb) { S.en = lb.dataset.lang === 'en'; store.set({ en: S.en }); applyLang(); document.querySelectorAll('.langtog [data-lang]').forEach(x => x.classList.toggle('is-on', x.dataset.lang === lb.dataset.lang)); return; }
   if (e.target.closest('#alertsBtn')) { renderStudios(); $('#sheet').hidden = false; return; }
+  const ib = e.target.closest('[data-issue]');
+  if (ib) { if (issue !== ib.dataset.issue) { issue = ib.dataset.issue; newsCat = 'all'; moreNews = false; if (/^#n\//.test(location.hash)) location.hash = '#home'; else renderNav(); } return; }
   if (e.target.closest('#moreNews')) { moreNews = true; renderNav(); return; }
   if (e.target.closest('[data-allnew]')) { filter = 'new'; if (location.hash === '#all') renderAll(); else location.hash = '#all'; return; }
   const nc = e.target.closest('[data-ncat]'); if (nc) { newsCat = nc.dataset.ncat; moreNews = false; renderNav((location.hash.match(/^#n\/(.+)/) || [])[1]); return; }
