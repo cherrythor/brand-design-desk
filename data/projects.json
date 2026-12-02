@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "target": {
     "global": 41,
     "asia": 27
@@ -201,6 +201,64 @@
       "embed": false,
       "lang": "en",
       "headline": "Art installation for the Red List, showing 6,000 species of plant, insect and animal in critical danger of extinction.",
+      "headlineLang": "en"
+    },
+    {
+      "id": "pr-tom-of-finland",
+      "studio": "portorocha",
+      "brand": "Tom of Finland Foundation",
+      "title": "Tom of Finland Foundation",
+      "url": "https://www.portorocha.com/tom-of-finland",
+      "date": {
+        "published": null,
+        "basis": "PORTO ROCHA project page shows no date",
+        "press": []
+      },
+      "sum": {
+        "en": "A new identity, website and archive framework for the Tom of Finland Foundation, built from Tom's own advertising-era logos and symbols.",
+        "ko": "톰 오브 핀란드 재단의 새 아이덴티티·웹사이트·디지털 아카이브 틀. 톰이 광고 일러스트레이터 시절 만든 로고와 기호에서 출발했다."
+      },
+      "context": {
+        "en": "The Tom of Finland Foundation is a nonprofit founded in 1984 by the artist Touko Laaksonen (Tom of Finland) and Durk Dehner to preserve queer art and support LGBTQIA+ creators. PORTO ROCHA (creative direction Leo Porto and Felipe Rocha) designed its visual identity and website, and built a framework for the Foundation's digitised archive as a public resource.",
+        "ko": "톰 오브 핀란드 재단은 1984년 작가 투코 락소넨(톰 오브 핀란드)과 더크 데너가 세운 비영리 단체로, 퀴어 아트를 보존하고 LGBTQIA+ 창작자를 지원한다. 포르투 로샤(크리에이티브 디렉션 레오 포르투·펠리피 로샤)가 시각 아이덴티티와 웹사이트를 만들고, 재단의 디지털 아카이브를 공공 자료로 여는 틀도 짰다."
+      },
+      "decisions": [
+        {
+          "en": "The system draws on Tom's own logos, symbols and graphic artefacts from his advertising years rather than inventing a new language.",
+          "ko": "새 언어를 만들기보다 톰이 광고 일을 하던 시절의 로고·기호·그래픽 유물에서 시스템을 끌어왔다."
+        },
+        {
+          "en": "A bold, 1970s-inspired slab serif — Tom Slab by Formagari — carries the wordmark, with Signal (Production Type) and Globe (Dominic Baron Chartrand) alongside.",
+          "ko": "1970년대풍 굵은 슬랩 세리프 Tom Slab(Formagari)이 워드마크를 맡고, Signal(Production Type)과 Globe(Dominic Baron Chartrand)를 함께 쓴다."
+        },
+        {
+          "en": "An interlocking TOM monogram works as the compact mark, stamped in silver on black.",
+          "ko": "글자가 맞물린 TOM 모노그램을 축약 마크로 쓰고, 검정 바탕에 은색으로 찍었다."
+        },
+        {
+          "en": "Leather and metal textures: black leather business cards with silver type and metal eyelets, and a black presentation box.",
+          "ko": "가죽과 금속 질감: 은색 글자와 금속 아일릿을 단 검정 가죽 명함, 검정 프레젠테이션 박스."
+        },
+        {
+          "en": "The website uses oversized type and full-width imagery; a separate Archives sub-brand and mobile list view open the digitised collection.",
+          "ko": "웹사이트는 큰 글자와 화면 폭 전체 이미지로 구성하고, 별도의 Archives 서브브랜드와 모바일 목록 화면으로 디지털 소장품을 연다."
+        },
+        {
+          "en": "Merchandise and print — a 2027–2028 calendar, stacked TOM wordmark tees, signature details — extend the identity into fundraising.",
+          "ko": "2027–2028 달력, TOM 워드마크를 쌓은 티셔츠, 서명 디테일 등 굿즈와 인쇄물로 아이덴티티를 모금 활동까지 넓혔다."
+        }
+      ],
+      "images": [
+        "https://images.prismic.io/portorocha/DQ5vJY3I8QyjMCNM_26-11-23_PortoRocha_ToFFoundation15344.jpg?auto=format&w=1800",
+        "https://images.prismic.io/portorocha/1bT-vM5fl2A2uKwf_26-11-23_PortoRocha_ToFFoundation15379.jpg?auto=format&w=1600",
+        "https://images.prismic.io/portorocha/cXrVpV18D3LdhT2p_26-11-23_PortoRocha_ToFFoundation15362NEW.jpg?auto=format&w=1600",
+        "https://images.prismic.io/portorocha/Y1wNbsHxBMqd4Rk7_26-11-23_PortoRocha_ToFFoundation15636-Edit--1-.jpg?auto=format&w=1600",
+        "https://images.prismic.io/portorocha/0Ut0AMtnx4vtvyDt_pr-toff_06a.jpg?auto=format&w=1600",
+        "https://images.prismic.io/portorocha/BMxgYgZgB4onYU-G_26-11-23_PortoRocha_ToFFoundation13874New.jpg?auto=format&w=1600"
+      ],
+      "embed": true,
+      "lang": "en",
+      "headline": "Drawing from the source to carry queer art forward",
       "headlineLang": "en"
     },
     {
@@ -2302,60 +2360,6 @@
       "lang": "en",
       "headline": "Staying ahead of Seoul",
       "headlineLang": "en"
-    },
-    {
-      "id": "pr-robinhood",
-      "studio": "portorocha",
-      "brand": "Robinhood",
-      "title": "Robinhood",
-      "url": "https://www.portorocha.com/robinhood",
-      "date": {
-        "published": null,
-        "basis": "PORTO ROCHA project page shows no date",
-        "press": []
-      },
-      "sum": {
-        "en": "From disruptive trading app to trusted wealth platform: sharper type, technical illustration, artful imagery.",
-        "ko": "파격적인 트레이딩 앱에서 믿을 수 있는 자산관리 플랫폼으로. 더 날카로운 서체, 기술 일러스트, 예술적인 이미지."
-      },
-      "context": {
-        "en": "Robinhood democratised investing, but as new offerings piled up the brand felt fragmented among look-alike fintechs. PORTO ROCHA needed to signal its move from startup trading app to full-service wealth platform that seasoned investors can trust.",
-        "ko": "로빈후드는 투자를 대중화했지만, 서비스가 늘면서 비슷비슷한 핀테크 사이에서 브랜드가 흩어져 보였다. 포르투 로샤는 스타트업 트레이딩 앱에서 노련한 투자자도 믿을 수 있는 종합 자산관리 플랫폼으로 넘어갔다는 신호가 필요했다."
-      },
-      "decisions": [
-        {
-          "en": "Core brand assets were refined rather than replaced.",
-          "ko": "핵심 브랜드 자산은 버리지 않고 다듬었다."
-        },
-        {
-          "en": "New elements added: technical illustration, elevated typography and artful imagery.",
-          "ko": "기술 일러스트, 한층 정제된 타이포그래피, 예술적인 이미지를 새로 더했다."
-        },
-        {
-          "en": "The system is designed to scale across a growing product range.",
-          "ko": "늘어나는 상품군에 맞춰 확장되도록 시스템을 설계했다."
-        },
-        {
-          "en": "Tone shifts from disruption to enduring trust.",
-          "ko": "‘파괴’보다 ‘오래가는 신뢰’로 브랜드 톤을 옮겼다."
-        }
-      ],
-      "images": [
-        "https://images.prismic.io/portorocha/aNG0HZ5xUNkB0_Zz_1.jpg",
-        "https://images.prismic.io/portorocha/aNG0P55xUNkB0_Z3_2.jpg",
-        "https://images.prismic.io/portorocha/aNG0TZ5xUNkB0_Z4_3.jpg",
-        "https://images.prismic.io/portorocha/aNG0dJ5xUNkB0_Z9_4.jpg",
-        "https://images.prismic.io/portorocha/aNG0iJ5xUNkB0_Z__5.jpg",
-        "https://images.prismic.io/portorocha/aNKTw55xUNkB1BBC_10.jpg"
-      ],
-      "embed": true,
-      "lang": "en",
-      "headline": "Leveling up a fintech pioneer to lead the next stage of growth",
-      "headlineLang": "en",
-      "video": {
-        "type": "mp4",
-        "src": "https://video.gumlet.io/691c9f27d854cacb98e883ba/69669fefb25141dfa4b81d76/download.mp4"
-      }
     },
     {
       "id": "mother-keen",
